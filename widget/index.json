@@ -55,6 +55,7 @@
 "caifanes-2026-2":"eventos/caifanes-2026-2.json",
 "call-of-duty-2028":"eventos/call-of-duty-2028.json",
 "call-of-duty-modern-warfare-4-2026":"eventos/call-of-duty-modern-warfare-4-2026.json",
+"camilo-2027":"eventos/camilo-2027.json",
 "canelo-vs-mbilli-2026":"eventos/canelo-vs-mbilli-2026.json",
 "cannes-film-festival-2027-2027":"eventos/cannes-film-festival-2027-2027.json",
 "carabao-cup":"eventos/carabao-cup.json",
@@ -1231,6 +1232,7 @@
 "eventos/caifanes-2026.json":"889932ef836682d27b119a70af726f28d84ed2f3df8e026d1c241e260516e3a5",
 "eventos/call-of-duty-2028.json":"df1bebf66c48140fd09a24feaeb13cb32bfe3bbbb53fcd695a5cd1dd1ebf4bb5",
 "eventos/call-of-duty-modern-warfare-4-2026.json":"6656eeb92f9c123a7abbf06f83d5139041ec717829f00f59f6f89658f63a64c5",
+"eventos/camilo-2027.json":"5d5ad8a8d291d86af62b7d3c712701fbe56cdf15ba31fd1e5619d6cff2f8d3ba",
 "eventos/canelo-vs-mbilli-2026.json":"6023444b949220877bf39bf3b2a791291ba369695dc1082c899c425351a27b47",
 "eventos/cannes-film-festival-2027-2027.json":"bd71a4727328ea726e5e62f972f865c7767266292e0afc306f5c30f450e30fda",
 "eventos/carabao-cup.json":"306a6f34d4ebd3d834931ad354872dba2956441f801002169a9f5d354e77694e",
@@ -1629,7 +1631,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"412a998742dd46fcf6300119698731624813619f9e36c7fcafee80476f5fbb04",
-"ventana.json":"0d081fa128783338aaf4f0742724f2ab1485136ddaef385c6264e3579b1d752f"
+"ventana.json":"06f50e57646dafebad4867992e597d53d97fe17760fe0961adc3fcf6f6f73438"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2094,4 +2096,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-11-29","version":419,"window":{"from":"2026-11-28","to":"2026-12-09"}}
+},"updatedAt":"2026-11-29","version":420,"window":{"from":"2026-11-28","to":"2026-12-09"}}
