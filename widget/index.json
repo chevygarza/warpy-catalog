@@ -384,6 +384,7 @@
 "the-conjuring-first-communion-2027":"eventos/the-conjuring-first-communion-2027.json",
 "the-debut-2026":"eventos/the-debut-2026.json",
 "the-duskbloods-2026":"eventos/the-duskbloods-2026.json",
+"the-eminence-in-shadow-phantom-echoes-2027":"eventos/the-eminence-in-shadow-phantom-echoes-2027.json",
 "the-exorcist-martyrs-2027":"eventos/the-exorcist-martyrs-2027.json",
 "the-families-stone-2027":"eventos/the-families-stone-2027.json",
 "the-game-awards-2026":"eventos/the-game-awards-2026.json",
@@ -1562,6 +1563,7 @@
 "eventos/the-conjuring-first-communion-2027.json":"4e79dde565016d024cc1cf7c157f44f22f836dde23b4a9377a773ba4c373e8d8",
 "eventos/the-debut-2026.json":"13af8e0ad907be9d635660b0408deef220eb9727570b73a4ebb349c2d92742ff",
 "eventos/the-duskbloods-2026.json":"070ba34a047f64ff6ff4bbaf56d36dd33ff6e2968bc4b2e0304096fac347b6a0",
+"eventos/the-eminence-in-shadow-phantom-echoes-2027.json":"9a86db2cfb9a9c563c509136eb738095f19af7d03672dfc30ceaa6a5eeca0ff2",
 "eventos/the-exorcist-martyrs-2027.json":"d75106ccd59067afb7ba3c0a0106e849b0245559f389c40d4ab15f3a867cd877",
 "eventos/the-families-stone-2027.json":"81e67ab829dad24311a1f60f50c03460005ad64af1270837be257a2f4c712a2e",
 "eventos/the-game-awards-2026.json":"491d525cad4ca94634be03b9b23ac44506498849cbe1afb054100dae9e089ff9",
@@ -1633,7 +1635,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"3b75d2ff049d39c814af94a017a696f9e53620ed3977578a60dec0e48742350a",
-"ventana.json":"71243537c97b5a164f45e48cc4e3e064f4657ff9cd18865be5b74dfd58b6f868"
+"ventana.json":"5295628345011a912224247f22041381cfd60a7fc6c30d086880d53f68ccc795"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2086,4 +2088,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-11-30","version":424,"window":{"from":"2026-11-29","to":"2026-12-10"}}
+},"updatedAt":"2026-11-30","version":425,"window":{"from":"2026-11-29","to":"2026-12-10"}}
