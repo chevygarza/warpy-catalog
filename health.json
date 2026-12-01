@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-11-30T23:09:36.156596+00:00",
-  "status": "ok",
+  "checkedAt": "2026-12-01T13:09:48.519719+00:00",
+  "status": "degraded",
   "sources": {
     "f1": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -13,9 +13,9 @@
       "overrideDecisions": []
     },
     "mlb": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -25,9 +25,9 @@
       "overrideDecisions": []
     },
     "lmb": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -35,9 +35,9 @@
       "overrideDecisions": []
     },
     "nfl": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -45,9 +45,9 @@
       "overrideDecisions": []
     },
     "nba": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -55,9 +55,9 @@
       "overrideDecisions": []
     },
     "liga-mx": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [
         "anuncio ap2026-cuartos-toluca-atlas-ida: pasó su día (2026-11-25) sin que ESPN lo listara; se quita",
         "anuncio ap2026-cuartos-rayados-america-ida: pasó su día (2026-11-25) sin que ESPN lo listara; se quita",
@@ -66,7 +66,11 @@
         "anuncio ap2026-cuartos-atlas-toluca-vuelta: pasó su día (2026-11-28) sin que ESPN lo listara; se quita",
         "anuncio ap2026-cuartos-america-rayados-vuelta: pasó su día (2026-11-28) sin que ESPN lo listara; se quita",
         "anuncio ap2026-cuartos-chivas-pachuca-vuelta: pasó su día (2026-11-29) sin que ESPN lo listara; se quita",
-        "anuncio ap2026-cuartos-cruz-azul-leon-vuelta: pasó su día (2026-11-29) sin que ESPN lo listara; se quita"
+        "anuncio ap2026-cuartos-cruz-azul-leon-vuelta: pasó su día (2026-11-29) sin que ESPN lo listara; se quita",
+        "anuncio ap2026-semis-toluca-cruz-azul-ida: ESPN ya lo lista (2026-12-02 20:00); sale el de ESPN, quitarlo de anuncios.json",
+        "anuncio ap2026-semis-rayados-chivas-ida: ESPN ya lo lista (2026-12-03 21:00); sale el de ESPN, quitarlo de anuncios.json",
+        "anuncio ap2026-semis-cruz-azul-toluca-vuelta: ESPN ya lo lista (2026-12-05 21:00); sale el de ESPN, quitarlo de anuncios.json",
+        "anuncio ap2026-semis-chivas-rayados-vuelta: ESPN ya lo lista (2026-12-06 20:07); sale el de ESPN, quitarlo de anuncios.json"
       ],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -74,9 +78,9 @@
       "overrideDecisions": []
     },
     "la-liga": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -84,9 +88,9 @@
       "overrideDecisions": []
     },
     "premier-league": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -94,9 +98,9 @@
       "overrideDecisions": []
     },
     "champions-league": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -104,9 +108,9 @@
       "overrideDecisions": []
     },
     "mls": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -114,9 +118,9 @@
       "overrideDecisions": []
     },
     "leagues-cup": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -124,9 +128,9 @@
       "overrideDecisions": []
     },
     "concachampions": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -134,9 +138,9 @@
       "overrideDecisions": []
     },
     "copa-del-rey": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -144,9 +148,9 @@
       "overrideDecisions": []
     },
     "supercopa-espana": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -154,9 +158,9 @@
       "overrideDecisions": []
     },
     "uefa-super-cup": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -164,9 +168,9 @@
       "overrideDecisions": []
     },
     "campeones-cup": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -174,9 +178,9 @@
       "overrideDecisions": []
     },
     "campeon-de-campeones": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -184,9 +188,9 @@
       "overrideDecisions": []
     },
     "carabao-cup": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -194,9 +198,9 @@
       "overrideDecisions": []
     },
     "europa-league": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -204,9 +208,9 @@
       "overrideDecisions": []
     },
     "fa-cup": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -214,9 +218,9 @@
       "overrideDecisions": []
     },
     "club-world-cup": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -224,9 +228,9 @@
       "overrideDecisions": []
     },
     "selecciones": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [
         "anuncio nl-2026-cuartos-jam-mex-ida: pasó su día (2026-11-14) sin que ESPN lo listara; se quita",
         "anuncio nl-2026-cuartos-mex-jam-vuelta: pasó su día (2026-11-17) sin que ESPN lo listara; se quita"
@@ -237,28 +241,37 @@
       "overrideDecisions": []
     },
     "conciertos-monterrey": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "Earth, Wind & Fire Experience 2026-12-09: ya publicado por una orden de José; se respeta",
+        "Caifanes 2026-12-11: ya publicado por una orden de José; se respeta",
+        "Caifanes 2026-12-12: ya publicado por una orden de José; se respeta",
+        "Mon Laferte 2026-12-15: ya publicado por una orden de José; se respeta",
+        "Mon Laferte 2026-12-16: ya publicado por una orden de José; se respeta",
+        "Enjambre 2026-12-17: ya publicado por una orden de José; se respeta",
+        "Hermanos De Leche 2026-12-05: ya publicado por una orden de José; se respeta",
+        "no entró: a más de 90 días en recinto de menos de 15000: 5",
+        "no entró: letra C · Pablo Preciado · 2026-12-04 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Morenito de Fuego · 2026-12-05 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Natalia Lacunza · 2026-12-10 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Charlie Rod & Sam Vazquez · 2026-12-11 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Bohemio · 2026-12-12 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Acoustic 4 vs Zona Roja · 2027-01-30 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Tributo a Pink Floyd · 2027-02-06 · Foro Corona Monterrey, Monterrey",
+        "no entró: letra C · Finde · 2027-02-26 · Foro Corona Monterrey, Monterrey",
+        "no entró: recinto chico · José Madero · 2027-03-06 · Estadio Banorte, Monterrey",
+        "no entró: recinto chico · Vilma Palma e Vampiros · 2027-03-11 · Escenario GNP Seguros, Monterrey",
+        "no entró: recinto chico · Anuel AA · 2027-04-08 · Estadio Banorte, Monterrey",
+        "no entró: recinto chico · Gipsy Kings by André Reyes · 2027-05-07 · Escenario GNP Seguros, Monterrey",
+        "no entró: recinto chico · Midnight Generation · 2027-05-27 · Escenario GNP Seguros, Monterrey",
+        "2 de JamBase son el mismo concierto que otra fecha; se queda la de Ticketmaster o la primera"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": [
-        {
-          "occId": "jb-16947323",
-          "subject": "conciertos-monterrey · Yandel",
-          "kept": {
-            "date": "2026-11-30",
-            "time": "21:00"
-          },
-          "source": {
-            "date": "2026-11-30",
-            "time": "19:00"
-          },
-          "since": "2026-11-30",
-          "ready": false
-        },
         {
           "occId": "jb-16174588",
           "subject": "conciertos-monterrey · Morat",
@@ -271,34 +284,416 @@
             "time": "20:30"
           },
           "since": "2026-11-30",
-          "ready": false
+          "ready": true
         }
       ]
     },
     "conciertos-cdmx": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "Arts & Theatre: 1122 eventos, más de 1000 por consulta; se pide por meses",
+        "Gorillaz 2026-12-11: ya publicado por una orden de José; se respeta",
+        "Kenshi Yonezu 2027-02-09: ya publicado por una orden de José; se respeta",
+        "sede sin aforo conocido: Teatro Tepeyac (México); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: Foro La Paz (Ciudad de México); letra C",
+        "sede sin aforo conocido: Velodromo (Ciudad de México); letra C",
+        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro de la Ciudad Esperanza Iris (Mexico); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
+        "sede sin aforo conocido: Teatro de la Ciudad Esperanza Iris (Mexico); letra C",
+        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
+        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: Teatro Tepeyac (México); letra C",
+        "sede sin aforo conocido: Teatro Xola Julio Prieto (México); letra C",
+        "sede sin aforo conocido: Foro Teambro (Ciudad de México); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
+        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
+        "sede sin aforo conocido: Sala Pepsi Black (Ciudad de México); letra C",
+        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
+        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro Milán (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro Milán (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Torre Cuarzo (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
+        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro San Jerónimo Independencia (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: FORO A POCO NO (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro Milán (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro Ferrocarrilero (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
+        "sede sin aforo conocido: Foro Lucerna (México); letra C",
+        "sede sin aforo conocido: Foro Red Access (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
+        "sede sin aforo conocido: Centro Cultural Teatro II (México); letra C",
+        "sede sin aforo conocido: Centro Cultural Teatro II (México); letra C",
+        "no entró: a más de 90 días en recinto de menos de 15000: 61",
+        "no entró: letra C · Eslabon Armado · 2026-12-02 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Moenia · 2026-12-02 · La Maraka, Ciudad de México",
+        "no entró: letra C · Daphne Michelle · 2026-12-03 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Kalimba · 2026-12-03 · La Maraka, Ciudad de México",
+        "no entró: letra C · LIT Killah · 2026-12-04 · Foro Puebla, Ciudad de México",
+        "no entró: letra C · Germaín y Maurizio Ruiz juntos por última vez, ex Ángeles Negros · 2026-12-04 · Teatro Tepeyac, México",
+        "no entró: letra C · La Esfinge · 2026-12-04 · Pabellón del Palacio de los Deportes, Ciudad de México",
+        "no entró: letra C · Junior Klan · 2026-12-04 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Kalimba · 2026-12-04 · La Maraka, Ciudad de México",
+        "no entró: letra C · Rafael Jorge Negrete · 2026-12-05 · Foro Red Access, México",
+        "no entró: letra C · Natalia Lacunza · 2026-12-05 · Foro Puebla, Ciudad de México",
+        "no entró: letra C · La Esfinge · 2026-12-05 · Pabellón del Palacio de los Deportes, Ciudad de México",
+        "no entró: letra C · Kalimba · 2026-12-05 · La Maraka, Ciudad de México",
+        "no entró: letra C · Insulini y los Espantasuegras · 2026-12-06 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · The Big Band Experience ¨Tributo a Ray Conniff y Gleen Miller¨ · 2026-12-06 · La Maraka, Ciudad de México",
+        "no entró: letra C · Yuki Chiba · 2026-12-06 · Foro La Paz, Ciudad de México",
+        "no entró: letra C · LIT Killah · 2026-12-07 · Foro Puebla, Ciudad de México",
+        "no entró: letra C · ATARASHII GAKKO! · 2026-12-08 · Velodromo, Ciudad de México",
+        "no entró: letra C · Tony Vega · 2026-12-08 · La Maraka, Ciudad de México",
+        "no entró: letra C · Pink Floyd Pulse be Pulse of The Moon · 2026-12-09 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Tony Vega · 2026-12-09 · La Maraka, Ciudad de México",
+        "no entró: letra C · Aterciopelados · 2026-12-10 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Leyendas el show · 2026-12-10 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
+        "no entró: letra C · Rosy Arango · 2026-12-11 · Teatro de la Ciudad Esperanza Iris, Mexico",
+        "no entró: letra C · Vico Sanz · 2026-12-11 · Foro Red Access, México",
+        "no entró: letra C · Francisco Cespedes · 2026-12-11 · La Maraka, Ciudad de México",
+        "no entró: letra C · Jorge Muñiz · 2026-12-11 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Mercurio · 2026-12-12 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Ricardo Balderas · 2026-12-12 · El Cantoral , Mexico",
+        "no entró: letra C · Motel · 2026-12-12 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Los Terricolas De Nestor Daniel · 2026-12-12 · La Maraka, Ciudad de México",
+        "no entró: letra C · Los Panchos · 2026-12-13 · La Maraka, Ciudad de México",
+        "no entró: letra C · San Venus · 2026-12-13 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Los Van Van · 2026-12-14 · La Maraka, Ciudad de México",
+        "no entró: letra C · Coro Gay Ciudad de México · 2026-12-15 · Teatro de la Ciudad Esperanza Iris, Mexico",
+        "no entró: letra C · Edgar Oceransky · 2026-12-15 · El Cantoral , Mexico",
+        "no entró: letra C · Clubz · 2026-12-15 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Moenia · 2026-12-15 · La Maraka, Ciudad de México",
+        "no entró: letra C · Paulina Goto · 2026-12-16 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Piano Bar · 2026-12-16 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
+        "no entró: letra C · Maelo Ruiz · 2026-12-17 · La Maraka, Ciudad de México",
+        "no entró: letra C · Fernando Delgadillo · 2026-12-18 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · San Francisco Disco Band · 2026-12-18 · Foro Red Access, México",
+        "no entró: letra C · Nicho Hinojosa · 2026-12-18 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
+        "no entró: letra C · Maelo Ruiz · 2026-12-18 · La Maraka, Ciudad de México",
+        "no entró: letra C · Sonido Gallo Negro · 2026-12-19 · Auditorio BB, Ciudad de México",
+        "no entró: letra C · The King Experience · 2026-12-19 · Foro Red Access, México",
+        "no entró: letra C · Fernando Delgadillo y Alejandro Filio · 2026-12-19 · La Maraka, Ciudad de México",
+        "no entró: letra C · Deja Vu Retro Experience · 2026-12-19 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Navidad con The Beatles · 2026-12-20 · Teatro Tepeyac, México",
+        "no entró: letra C · Javiera Mena · 2026-12-20 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · El Gran Showman · 2026-12-23 · Teatro Xola Julio Prieto, México",
+        "no entró: letra C · Esto Sí es Despecho · 2026-12-31 · La Maraka, Ciudad de México",
+        "no entró: letra C · A*Teens · 2027-01-14 · La Maraka, Ciudad de México",
+        "no entró: letra C · El Haragan · 2027-01-16 · La Maraka, Ciudad de México",
+        "no entró: letra C · Freya Skye · 2027-01-18 · Auditorio BB, Ciudad de México",
+        "no entró: letra C · Milk Love · 2027-01-20 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Transmetal · 2027-01-23 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Eugenia Leon · 2027-01-24 · La Maraka, Ciudad de México",
+        "no entró: letra C · Strangehuman · 2027-01-24 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Kaia Lana · 2027-01-28 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Rey Ruiz · 2027-01-28 · La Maraka, Ciudad de México",
+        "no entró: letra C · Mono Blanco · 2027-01-29 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Lori Meyers · 2027-01-29 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Los Amigos Invisibles · 2027-01-29 · La Maraka, Ciudad de México",
+        "no entró: letra C · Pate De Fua · 2027-01-30 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Chucho Rivas · 2027-01-30 · Pabellón del Palacio de los Deportes, Ciudad de México",
+        "no entró: letra C · TrendLine · 2027-01-30 · Foro Red Access, México",
+        "no entró: letra C · Los Yonics · 2027-01-31 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Benditos · 2027-02-01 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Saint Levant · 2027-02-02 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Santiago Cruz · 2027-02-04 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Paula Mattheus · 2027-02-04 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Andres Suarez · 2027-02-05 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Ana Sofi W · 2027-02-05 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Gustavo Lara · 2027-02-05 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
+        "no entró: letra C · Eme Malafe · 2027-02-05 · La Maraka, Ciudad de México",
+        "no entró: letra C · Pastilla · 2027-02-06 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Ernesto D´Alessio · 2027-02-06 · El Cantoral , Mexico",
+        "no entró: letra C · Los Planetas · 2027-02-06 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Lorenzo Antonio · 2027-02-06 · La Maraka, Ciudad de México",
+        "no entró: letra C · HESSE KASSEL · 2027-02-10 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Alberto Barros · 2027-02-10 · La Maraka, Ciudad de México",
+        "no entró: letra C · Fernando Delgadillo · 2027-02-11 · Sala Pepsi Black, Ciudad de México",
+        "no entró: letra C · Starship · 2027-02-11 · La Maraka, Ciudad de México",
+        "no entró: letra C · Manoella Torres · 2027-02-12 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Aleks Syntek · 2027-02-12 · La Maraka, Ciudad de México",
+        "no entró: letra C · Yolanda Del Rio · 2027-02-13 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Chacho Gaytán · 2027-02-13 · El Cantoral , Mexico",
+        "no entró: letra C · Kabah · 2027-02-13 · La Maraka, Ciudad de México",
+        "no entró: letra C · Susana Zabaleta · 2027-02-17 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · JET · 2027-02-17 · Foro Puebla, Ciudad de México",
+        "no entró: letra C · Daniela Spalla · 2027-02-19 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Percance · 2027-02-20 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Don Tetto · 2027-02-20 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Ricardo Caballero · 2027-02-20 · La Maraka, Ciudad de México",
+        "no entró: letra C · Golden Ganga · 2027-02-21 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Esperon · 2027-02-21 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Antonio Orozco · 2027-02-25 · La Maraka, Ciudad de México",
+        "no entró: letra C · Crush 40 · 2027-02-26 · El Lunario del Auditorio Nacional, Ciudad de México",
+        "no entró: letra C · Raul Di Blasio · 2027-02-26 · La Maraka, Ciudad de México",
+        "no entró: letra C · Depedro · 2027-02-27 · Foro Puebla, Ciudad de México",
+        "no entró: letra C · Omar Márquez · 2027-02-27 · El Cantoral , Mexico",
+        "no entró: letra C · Beta · 2027-02-27 · Pabellón del Palacio de los Deportes, Ciudad de México",
+        "no entró: letra C · MexFloyd · 2027-02-28 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Las Mamás Presentan · 2026-12-02 · Foro Lucerna, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-02 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Pachecas después del funeral · 2026-12-03 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Las Meninas · 2026-12-03 · Teatro Milán, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-03 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-04 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Qué desastre de función · 2026-12-04 · Teatro Jorge Negrete, México",
+        "no entró: letra C · No es otra telenovela mexicana · 2026-12-04 · Teatro SOGEM Wilberto Cantón, México",
+        "no entró: letra C · Plim plim · 2026-12-05 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Qué desastre de función · 2026-12-05 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-05 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume de gardenia · 2026-12-05 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Platanito · 2026-12-05 · Foro Red Access, México",
+        "no entró: letra C · Plim plim · 2026-12-06 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-06 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume de gardenia · 2026-12-06 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Qué desastre de función · 2026-12-06 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Defendiendo al cavernícola · 2026-12-07 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Por qué no nos casamos?!? · 2026-12-08 · Foro Lucerna, México",
+        "no entró: letra C · Las Mamás Presentan · 2026-12-09 · Foro Lucerna, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-09 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Pachecas después del funeral · 2026-12-10 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Las Meninas · 2026-12-10 · Teatro Milán, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-10 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-11 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Mystika x Marahä · 2026-12-11 · Torre Cuarzo, Ciudad de México",
+        "no entró: letra C · Qué desastre de función · 2026-12-11 · Teatro Jorge Negrete, México",
+        "no entró: letra C · No es otra telenovela mexicana · 2026-12-11 · Teatro SOGEM Wilberto Cantón, México",
+        "no entró: letra C · José Ramones · 2026-12-11 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
+        "no entró: letra C · Plim plim · 2026-12-12 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Qué desastre de función · 2026-12-12 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-12 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume de gardenia · 2026-12-12 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Navidad Espectacular con Santa Claus · 2026-12-13 · Teatro San Jerónimo Independencia, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-13 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume de gardenia · 2026-12-13 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Qué desastre de función · 2026-12-13 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Daniel Sosa · 2026-12-13 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Escena Oculta · 2026-12-14 · FORO A POCO NO, México",
+        "no entró: letra C · Defendiendo al cavernícola · 2026-12-14 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Por qué no nos casamos?!? · 2026-12-15 · Foro Lucerna, México",
+        "no entró: letra C · Las Mamás Presentan · 2026-12-16 · Foro Lucerna, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-16 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Pachecas después del funeral · 2026-12-17 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Las Meninas · 2026-12-17 · Teatro Milán, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-17 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-18 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Ficcionando · 2026-12-18 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Qué desastre de función · 2026-12-18 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Godínez a Belén · 2026-12-18 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Plim plim · 2026-12-19 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-19 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Qué desastre de función · 2026-12-19 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Perfume de gardenia · 2026-12-19 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-20 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume de gardenia · 2026-12-20 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Qué desastre de función · 2026-12-20 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Pipirin · 2026-12-20 · Teatro Ferrocarrilero, México",
+        "no entró: letra C · Godínez a Belén · 2026-12-21 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Defendiendo al cavernícola · 2026-12-21 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Godínez a Belén · 2026-12-22 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Por qué no nos casamos?!? · 2026-12-22 · Foro Lucerna, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-22 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Pachecas después del funeral · 2026-12-23 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Las Mamás Presentan · 2026-12-23 · Foro Lucerna, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-23 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-25 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Godínez a Belén · 2026-12-25 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · No es otra telenovela mexicana · 2026-12-25 · Teatro SOGEM Wilberto Cantón, México",
+        "no entró: letra C · Qué desastre de función · 2026-12-25 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-26 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Qué desastre de función · 2026-12-26 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Perfume De Gardenia · 2026-12-26 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Godínez a Belén · 2026-12-26 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-27 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Qué desastre de función · 2026-12-27 · Teatro Jorge Negrete, México",
+        "no entró: letra C · Perfume De Gardenia · 2026-12-27 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Perfume De Gardenia · 2026-12-28 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Defendiendo al cavernícola · 2026-12-28 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-28 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume De Gardenia · 2026-12-29 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Por qué no nos casamos?!? · 2026-12-29 · Foro Lucerna, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-29 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Perfume De Gardenia · 2026-12-30 · Teatro San Rafael (CTMF), México",
+        "no entró: letra C · Las Mamás Presentan · 2026-12-30 · Foro Lucerna, México",
+        "no entró: letra C · Platanito · 2026-12-30 · Foro Red Access, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2026-12-30 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2027-01-01 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · No es otra telenovela mexicana · 2027-01-01 · Teatro SOGEM Wilberto Cantón, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2027-01-02 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Cirque Du Soleil ECHO · 2027-01-03 · GRAN CARPA SANTA FE, México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-01-04 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · No es otra telenovela mexicana · 2027-01-08 · Teatro SOGEM Wilberto Cantón, México",
+        "no entró: letra C · Pachecas después del funeral · 2027-01-09 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Pachecas después del funeral · 2027-01-10 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-01-11 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Pachecas después del funeral · 2027-01-16 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Pachecas después del funeral · 2027-01-17 · Teatro Balderas, Ciudad de México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-01-18 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Margaret Cho · 2027-01-23 · La Maraka, Ciudad de México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-01-25 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-02-01 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-02-08 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Paco de Miguel · 2027-02-11 · Teatro Metropólitan, Ciudad de México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-02-15 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · Defendiendo al cavernícola · 2027-02-22 · Nuevo Teatro Libanés, México",
+        "no entró: letra C · \"CHUNGO\" Unipersonal de Luis Zahera · 2027-02-26 · Centro Cultural Teatro II, México",
+        "no entró: letra C · \"CHUNGO\" Unipersonal de Luis Zahera · 2027-02-27 · Centro Cultural Teatro II, México",
+        "no entró: recinto chico · El Trono De Mexico · 2027-03-06 · Palacio de los Deportes, Ciudad de México",
+        "no entró: recinto chico · Jungle · 2027-03-19 · Palacio de los Deportes, Ciudad de México",
+        "no entró: recinto chico · Phoebe Bridgers · 2027-05-13 · Palacio de los Deportes, Ciudad de México",
+        "4 de JamBase son el mismo concierto que otra fecha; se queda la de Ticketmaster o la primera"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
-      "overrideDecisions": []
+      "overrideDecisions": [
+        {
+          "occId": "jb-17089324",
+          "subject": "conciertos-cdmx · Humbe",
+          "kept": {
+            "date": "2026-12-03",
+            "time": "21:00"
+          },
+          "source": {
+            "date": "2026-12-03",
+            "time": "19:00"
+          },
+          "since": "2026-12-01",
+          "ready": false
+        }
+      ]
     },
     "conciertos-guadalajara": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: a más de 90 días en recinto de menos de 15000: 19",
+        "no entró: letra C · Ana Torroja · 2026-12-04 · Teatro Diana, Guadalajara",
+        "no entró: letra C · Inspector · 2026-12-05 · Teatro Diana, Guadalajara",
+        "no entró: letra C · Los Van Van · 2026-12-12 · Teatro Diana, Guadalajara",
+        "no entró: letra C · La Esfinge · 2027-01-15 · Teatro Diana, Guadalajara",
+        "no entró: letra C · La Esfinge · 2027-01-16 · Teatro Diana, Guadalajara",
+        "no entró: letra C · Avatar · 2027-01-22 · Teatro Estudio Cavaret, Zapopan",
+        "no entró: letra C · Carlos Sadness · 2027-01-29 · Teatro Diana, Guadalajara",
+        "no entró: letra C · Motel · 2027-02-12 · C3 Stage GDL, Guadalajara",
+        "no entró: letra C · Despechadas · 2027-02-14 · Teatro Galerías, Zapopan",
+        "no entró: letra C · UNDERTALE Symphony · 2027-02-19 · Teatro Diana, Guadalajara",
+        "no entró: letra C · Benny Ibarra · 2027-02-20 · Teatro Diana, Guadalajara",
+        "no entró: letra C · Midnight Generation · 2027-02-20 · Teatro Estudio Cavaret, Zapopan",
+        "no entró: letra C · Se Regalan Dudas · 2026-12-02 · Conjunto de Artes Escénicas, Zapopan",
+        "no entró: letra C · Se Regalan Dudas · 2026-12-06 · Conjunto de Artes Escénicas, Zapopan",
+        "no entró: recinto chico · Anuel AA · 2027-04-15 · Coliseo GNP Seguros, Zapopan",
+        "4 de JamBase son el mismo concierto que otra fecha; se queda la de Ticketmaster o la primera"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-tijuana": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -306,109 +701,330 @@
       "overrideDecisions": []
     },
     "conciertos-los-angeles": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 1147",
+        "no entró: a más de 90 días en recinto de menos de 15000: 14",
+        "no entró: letra B · BEAT · 2026-12-02 · YouTube Theater, Inglewood",
+        "no entró: letra B · Trivium · 2026-12-04 · YouTube Theater, Inglewood",
+        "no entró: letra B · Whethan · 2026-12-04 · Shrine Auditorium, Los Angeles",
+        "no entró: letra B · Alicia Villarreal · 2026-12-05 · YouTube Theater, Inglewood",
+        "no entró: letra B · Victoria Monét · 2026-12-08 · YouTube Theater, Inglewood",
+        "no entró: letra B · Triumph · 2026-12-10 · Kia Forum, Inglewood",
+        "no entró: letra B · Brent Faiyaz · 2026-12-11 · Crypto.com Arena, Los Angeles",
+        "no entró: letra B · Marisela · 2026-12-11 · YouTube Theater, Inglewood",
+        "no entró: letra B · Los Gemelos De Sinaloa · 2026-12-12 · YouTube Theater, Inglewood",
+        "no entró: letra B · Grupo Duelo · 2026-12-13 · YouTube Theater, Inglewood",
+        "no entró: letra B · Wang Leehom · 2026-12-16 · Kia Forum, Inglewood",
+        "no entró: letra B · Jae Stephens · 2026-12-16 · YouTube Theater, Inglewood",
+        "no entró: letra B · 03 Greedo · 2026-12-19 · YouTube Theater, Inglewood",
+        "no entró: letra B · Jodeci · 2027-01-09 · YouTube Theater, Inglewood",
+        "no entró: letra B · Joyce Manor · 2027-01-23 · Kia Forum, Inglewood",
+        "no entró: letra B · FLO · 2027-01-27 · YouTube Theater, Inglewood",
+        "no entró: letra B · Mau P · 2027-01-30 · BMO Stadium, Los Angeles",
+        "no entró: letra B · Hassan Shamaizadeh · 2027-01-30 · YouTube Theater, Inglewood",
+        "no entró: letra B · Christine D'Clario · 2027-02-02 · YouTube Theater, Inglewood",
+        "no entró: letra B · Kenshi Yonezu · 2027-02-06 · Kia Forum, Inglewood",
+        "no entró: letra B · Don Omar · 2027-02-12 · Intuit Dome, Inglewood",
+        "no entró: letra B · 16th Annual NFL Honors · 2027-02-13 · Kia Forum, Inglewood",
+        "no entró: letra B · Los Tucanes De Tijuana · 2027-02-13 · Intuit Dome, Inglewood",
+        "no entró: letra B · La Arrolladora Banda Limón · 2027-02-13 · Honda Center, Anaheim",
+        "no entró: letra B · Pablo Alboran · 2027-02-18 · YouTube Theater, Inglewood",
+        "no entró: letra B · Karan Aujla · 2027-02-19 · Crypto.com Arena, Los Angeles",
+        "no entró: letra B · Conjunto Primavera · 2027-02-19 · YouTube Theater, Inglewood",
+        "no entró: letra B · Morat · 2027-02-26 · Intuit Dome, Inglewood",
+        "no entró: letra B · Kenia Os · 2027-02-27 · YouTube Theater, Inglewood",
+        "no entró: letra B · 2hollis · 2027-03-05 · Kia Forum, Inglewood",
+        "no entró: letra B · Intocable · 2027-03-06 · Intuit Dome, Inglewood",
+        "no entró: letra B · Lupillo Rivera · 2027-03-27 · Honda Center, Anaheim",
+        "no entró: letra B · Cleo Sol · 2027-04-28 · Kia Forum, Inglewood",
+        "no entró: letra B · Josiah Queen · 2027-04-29 · Honda Center, Anaheim",
+        "no entró: letra B · Reel Big Fish · 2027-05-08 · Hollywood Bowl, Los Angeles",
+        "no entró: letra B · Interpol · 2027-05-14 · BMO Stadium, Los Angeles",
+        "no entró: letra B · Panchiko · 2027-05-14 · Kia Forum, Inglewood",
+        "tope de 20 fechas lejanas por ciudad: quedaron fuera 14",
+        "tope de 20 fechas lejanas por ciudad: 5 nuevas esperan lugar"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-houston": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 263",
+        "no entró: a más de 90 días en recinto de menos de 15000: 19",
+        "no entró: letra B · Gavin Adcock · 2026-12-01 · 713 Music Hall, Houston",
+        "no entró: letra B · for KING & COUNTRY · 2026-12-03 · Toyota Center, Houston",
+        "no entró: letra B · Parker McCollum · 2026-12-03 · 713 Music Hall, Houston",
+        "no entró: letra B · Billy Strings · 2026-12-09 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Jae Stephens · 2026-12-10 · 713 Music Hall, Houston",
+        "no entró: letra B · Trans · 2026-12-11 · Toyota Center, Houston",
+        "no entró: letra B · Randy Rogers · 2026-12-11 · 713 Music Hall, Houston",
+        "no entró: letra B · Silvestre Dangond · 2026-12-11 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · David Bisbal · 2026-12-13 · 713 Music Hall, Houston",
+        "no entró: letra B · NieR · 2026-12-19 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Keith Sweat · 2026-12-20 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Love Actually in Concert · 2026-12-27 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Twilight In Concert · 2027-01-20 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Star Wars · 2027-01-22 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Alan Walker · 2027-01-23 · 713 Music Hall, Houston",
+        "no entró: letra B · La La Land In Concert · 2027-02-06 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · Gipsy Kings featuring Nicolas Reyes · 2027-02-09 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · TOBYMAC · 2027-02-12 · Smart Financial Centre, Sugar Land",
+        "no entró: letra B · La Mafia · 2027-02-19 · 713 Music Hall, Houston",
+        "no entró: letra B · Pablo Alboran · 2027-02-20 · 713 Music Hall, Houston",
+        "no entró: letra B · Kenia Os · 2027-02-24 · 713 Music Hall, Houston",
+        "no entró: letra B · New Order · 2027-03-10 · Toyota Center, Houston",
+        "no entró: letra B · Anthony Hamilton · 2027-03-12 · Toyota Center, Houston",
+        "no entró: letra B · Dancing with the Stars · 2027-03-14 · Toyota Center, Houston",
+        "no entró: letra B · Jhene Aiko · 2027-04-24 · Toyota Center, Houston",
+        "no entró: letra B · Deftones · 2027-05-08 · Cynthia Woods Mitchell Pavilion, The Woodlands"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-dallas": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 359",
+        "no entró: a más de 90 días en recinto de menos de 15000: 19",
+        "no entró: letra B · Disney Worlds Collide Concert · 2026-12-03 · American Airlines Center, Dallas",
+        "no entró: letra B · Sam Barber · 2026-12-05 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Jae Stephens · 2026-12-09 · The Pavilion at Toyota Music Factory, Irving",
+        "no entró: letra B · Scott Bradlee's Postmodern Jukebox · 2026-12-12 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Trans · 2026-12-13 · American Airlines Center, Dallas",
+        "no entró: letra B · Whiplash · 2026-12-19 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Mannheim Steamroller Christmas · 2026-12-21 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Kenny G · 2027-01-15 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Joe · 2027-01-16 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Alan Walker · 2027-01-22 · The Pavilion at Toyota Music Factory, Irving",
+        "no entró: letra B · Pancho Barraza · 2027-01-29 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Karan Aujla · 2027-02-03 · American Airlines Center, Dallas",
+        "no entró: letra B · FLO · 2027-02-03 · The Pavilion at Toyota Music Factory, Irving",
+        "no entró: letra B · TOBYMAC · 2027-02-13 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · La Energia Nortena · 2027-02-13 · The Pavilion at Toyota Music Factory, Irving",
+        "no entró: letra B · Dru Hill · 2027-02-20 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Pablo Alboran · 2027-02-21 · Texas Trust CU Theatre, Grand Prairie",
+        "no entró: letra B · Yuridia · 2027-03-12 · Dos Equis Pavilion, Dallas",
+        "no entró: letra B · Dancing with the Stars · 2027-03-16 · American Airlines Center, Dallas",
+        "no entró: letra B · Deftones · 2027-05-05 · Dos Equis Pavilion, Dallas",
+        "no entró: letra B · Randy Houser · 2027-05-21 · Dos Equis Pavilion, Dallas"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-chicago": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 973",
+        "no entró: a más de 90 días en recinto de menos de 15000: 27",
+        "no entró: letra B · 6LACK · 2026-12-03 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Slightly Stoopid · 2026-12-08 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Q101 Twisted Xmas · 2026-12-08 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Interpol · 2026-12-09 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Svdden Death · 2026-12-18 · The Salt Shed, Chicago",
+        "no entró: letra B · Meek Mill · 2026-12-18 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Ratboys · 2026-12-19 · The Salt Shed, Chicago",
+        "no entró: letra B · Trans · 2026-12-23 · Allstate Arena, Rosemont",
+        "no entró: letra B · KATSEYE · 2027-01-06 · United Center, Chicago",
+        "no entró: letra B · The Roots · 2027-01-15 · The Salt Shed, Chicago",
+        "no entró: letra B · Twinsick · 2027-01-22 · The Salt Shed, Chicago",
+        "no entró: letra B · The Red Clay Strays · 2027-01-28 · Allstate Arena, Rosemont",
+        "no entró: letra B · 2hollis · 2027-02-09 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Karan Aujla · 2027-02-13 · United Center, Chicago",
+        "no entró: letra B · FLO · 2027-02-19 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Dancing with the Stars · 2027-02-19 · Allstate Arena, Rosemont",
+        "no entró: letra B · Chelsea Cutler · 2027-02-19 · The Salt Shed, Chicago",
+        "no entró: letra B · Level Up · 2027-02-20 · The Salt Shed, Chicago",
+        "no entró: letra B · Stella Lefty · 2027-02-20 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Polyphia · 2027-02-25 · Aragon Ballroom, Chicago",
+        "no entró: letra B · CHVRCHES · 2027-02-25 · The Salt Shed, Chicago",
+        "no entró: letra B · Alan Walker · 2027-02-26 · Aragon Ballroom, Chicago",
+        "no entró: letra B · Don Omar · 2027-02-26 · Allstate Arena, Rosemont",
+        "no entró: letra B · MERSIV · 2027-02-27 · The Salt Shed, Chicago",
+        "no entró: letra B · Jhene Aiko · 2027-03-21 · United Center, Chicago",
+        "no entró: letra B · Cleo Sol · 2027-04-21 · United Center, Chicago",
+        "no entró: letra B · Anthony Hamilton · 2027-05-14 · United Center, Chicago",
+        "no entró: letra B · Banda MS · 2027-05-15 · Allstate Arena, Rosemont",
+        "1 de JamBase son el mismo concierto que otra fecha; se queda la de Ticketmaster o la primera"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-miami": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 251",
+        "no entró: a más de 90 días en recinto de menos de 15000: 10",
+        "no entró: letra B · Menudo · 2026-12-04 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Silvestre Dangond · 2026-12-05 · Hard Rock Live, Hollywood",
+        "no entró: letra B · HAVASI · 2026-12-12 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Jason Bonham's Led Zeppelin Evening · 2026-12-13 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Trans · 2026-12-18 · Amerant Bank Arena, Sunrise",
+        "no entró: letra B · Ryan Castro · 2026-12-19 · Kaseya Center, Miami",
+        "no entró: letra B · Bebeshito · 2026-12-26 · Kaseya Center, Miami",
+        "no entró: letra B · Air Supply · 2027-01-29 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Cody Jinks · 2027-02-03 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Pablo Alboran · 2027-02-06 · Kaseya Center, Miami",
+        "no entró: letra B · KC & the Sunshine Band · 2027-02-25 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Jason Aldean · 2027-02-27 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Heart · 2027-02-28 · Hard Rock Live, Hollywood",
+        "no entró: letra B · Dancing with the Stars · 2027-03-05 · Amerant Bank Arena, Sunrise",
+        "no entró: letra B · Jay Wheeler · 2027-03-11 · Kaseya Center, Miami",
+        "no entró: letra B · Don Omar · 2027-03-12 · Kaseya Center, Miami",
+        "no entró: letra B · Morat · 2027-03-20 · Kaseya Center, Miami",
+        "no entró: letra B · Fonseca · 2027-04-10 · Kaseya Center, Miami",
+        "no entró: letra B · Jhene Aiko · 2027-04-14 · Amerant Bank Arena, Sunrise",
+        "no entró: letra B · Phoebe Bridgers · 2027-04-24 · Kaseya Center, Miami",
+        "no entró: letra B · Alejandro Sanz · 2027-05-15 · Kaseya Center, Miami"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-new-york": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "Music: 2285 eventos, más de 1000 por consulta; se pide por meses",
+        "Music: se alcanzó el tope de 1000 elementos; faltan 143",
+        "no entró: recinto de menos de 5000: 3014",
+        "no entró: a más de 90 días en recinto de menos de 15000: 9",
+        "no entró: letra B · Doja Cat · 2026-12-01 · Madison Square Garden, New York",
+        "no entró: letra B · Brent Faiyaz · 2026-12-03 · Barclays Center, Brooklyn",
+        "no entró: letra B · Wang Leehom · 2026-12-12 · Barclays Center, Brooklyn",
+        "no entró: letra B · Kapo · 2026-12-12 · Prudential Center, Newark",
+        "no entró: letra B · Ryan Castro · 2026-12-12 · Madison Square Garden, New York",
+        "no entró: letra B · Joé Dwet Filé · 2026-12-19 · Barclays Center, Brooklyn",
+        "no entró: letra B · Trans · 2026-12-26 · Prudential Center, Newark",
+        "no entró: letra B · Karan Aujla · 2027-02-08 · Madison Square Garden, New York",
+        "no entró: letra B · Pablo Alboran · 2027-02-11 · Radio City Music Hall, New York",
+        "no entró: letra B · Kenshi Yonezu · 2027-02-12 · Prudential Center, Newark",
+        "no entró: letra B · FLO · 2027-02-13 · Radio City Music Hall, New York",
+        "no entró: letra B · Remi Wolf · 2027-02-27 · Radio City Music Hall, New York",
+        "no entró: letra B · Mau P · 2027-03-06 · Madison Square Garden, New York",
+        "no entró: letra B · Jay Wheeler · 2027-03-24 · Barclays Center, Brooklyn",
+        "no entró: letra B · Morat · 2027-04-01 · Barclays Center, Brooklyn",
+        "no entró: letra B · Cleo Sol · 2027-04-13 · Madison Square Garden, New York",
+        "no entró: letra B · Leon Bridges · 2027-05-01 · Madison Square Garden, New York",
+        "no entró: letra B · Alex Warren · 2027-05-05 · UBS Arena, Elmont",
+        "no entró: letra B · Yuri · 2027-05-09 · Prudential Center, Newark",
+        "no entró: letra B · Alejandro Sanz · 2027-05-13 · Barclays Center, Brooklyn",
+        "no entró: letra B · Anthony Santos · 2027-05-29 · Prudential Center, Newark",
+        "tope de 20 fechas lejanas por ciudad: quedaron fuera 9",
+        "6 de JamBase son el mismo concierto que otra fecha; se queda la de Ticketmaster o la primera"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-phoenix": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 520",
+        "no entró: a más de 90 días en recinto de menos de 15000: 6",
+        "no entró: letra B · Trivium · 2026-12-02 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Pedro Fernández · 2026-12-04 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Victoria Monét · 2026-12-05 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Trans · 2026-12-06 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Udit Narayan · 2026-12-06 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Sam Barber · 2026-12-11 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Edgardo Nuñez · 2026-12-13 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Jae Stephens · 2026-12-14 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · CeCe Winans · 2026-12-15 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Jodeci · 2027-01-15 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · The Piano Guys · 2027-01-20 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Pancho Barraza · 2027-01-23 · Desert Diamond Arena, Glendale",
+        "no entró: letra B · Polyphia · 2027-02-05 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Conjunto Primavera · 2027-02-06 · Desert Diamond Arena, Glendale",
+        "no entró: letra B · The Whispers · 2027-02-06 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Los Tucanes De Tijuana · 2027-02-12 · Desert Diamond Arena, Glendale",
+        "no entró: letra B · Yuridia · 2027-02-13 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · 2hollis · 2027-03-01 · Arizona Financial Theatre, Phoenix",
+        "no entró: letra B · Elevation Worship · 2027-03-06 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Los Parras · 2027-03-27 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Dancing with the Stars · 2027-04-04 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Anthony Hamilton · 2027-04-23 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Yuri · 2027-04-24 · Desert Diamond Arena, Glendale",
+        "no entró: letra B · Jhene Aiko · 2027-04-29 · Mortgage Matchup Center, Phoenix",
+        "no entró: letra B · Josiah Queen · 2027-05-01 · Desert Diamond Arena, Glendale",
+        "no entró: letra B · Deftones · 2027-05-12 · Talking Stick Resort Amphitheatre, Phoenix"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-san-antonio": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "no entró: recinto de menos de 5000: 352",
+        "no entró: a más de 90 días en recinto de menos de 15000: 1",
+        "no entró: letra B · Trans · 2026-12-12 · Frost Bank Center, San Antonio",
+        "no entró: letra B · Dancing with the Stars · 2027-03-13 · Frost Bank Center, San Antonio",
+        "no entró: letra B · Phoebe Bridgers · 2027-05-04 · Frost Bank Center, San Antonio",
+        "no entró: letra B · Deftones · 2027-05-06 · Frost Bank Center, San Antonio"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "cultura-monterrey": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "Plim Plim en Vivo \"Energía Musical\" Especial Navidad: ya es una fecha de conciertos-monterrey; no entra en Cultura"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "cultura-cdmx": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "Arts & Theatre: 1122 eventos, más de 1000 por consulta; se pide por meses",
+        "tope de 20 obras por ciudad: quedaron fuera 95",
+        "El método Grönholm (2026-12-05): ya no está en la fuente; se queda una corrida más y se quita si sigue sin aparecer"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "cultura-guadalajara": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -416,9 +1032,9 @@
       "overrideDecisions": []
     },
     "cultura-tijuana": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -426,19 +1042,22 @@
       "overrideDecisions": []
     },
     "cultura-eeuu": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
-      "warnings": [],
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
+      "warnings": [
+        "obra fija, no es gira (CU14): Hamilton (NY) · Richard Rodgers Theatre, New York",
+        "obra fija, no es gira (CU14): Hamilton (NY) · Richard Rodgers Theatre-NY, New York"
+      ],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-buenos-aires": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -446,9 +1065,9 @@
       "overrideDecisions": []
     },
     "conciertos-sao-paulo": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -456,9 +1075,9 @@
       "overrideDecisions": []
     },
     "conciertos-rio-de-janeiro": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -466,9 +1085,9 @@
       "overrideDecisions": []
     },
     "conciertos-santiago-cl": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -476,9 +1095,9 @@
       "overrideDecisions": []
     },
     "conciertos-bogota": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -486,9 +1105,9 @@
       "overrideDecisions": []
     },
     "conciertos-lima": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -496,9 +1115,9 @@
       "overrideDecisions": []
     },
     "series-estrenos": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -506,9 +1125,9 @@
       "overrideDecisions": []
     },
     "anime-estrenos": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [
         "AniList: Shangri-La Frontier Season 3 dice 2027-01-10 pero su episodio 1 es el 2027-01-17; gana el horario"
       ],
@@ -518,9 +1137,9 @@
       "overrideDecisions": []
     },
     "ufc": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -528,9 +1147,9 @@
       "overrideDecisions": []
     },
     "asuetos-mexico": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [
         "Nager.Date no coincide el 2027-04-30; gana la ley",
         "Nager.Date no coincide el 2027-05-01; gana la ley",
@@ -542,9 +1161,9 @@
       "overrideDecisions": []
     },
     "feriados-eeuu": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -552,9 +1171,9 @@
       "overrideDecisions": []
     },
     "reportes-trimestrales": {
-      "checkedAt": "2026-11-30T23:09:36.156596+00:00",
+      "checkedAt": "2026-12-01T13:09:48.519719+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T23:09:36.156596+00:00",
+      "lastSuccessAt": "2026-12-01T13:09:48.519719+00:00",
       "warnings": [
         "sin reporte en el horizonte: AMX, AMZN, DIS, FMX, GOOGL, KO, MCD, MELI, META, NVDA, SONY, SPOT, TSLA, WMT"
       ],
@@ -566,35 +1185,35 @@
   },
   "findings": [],
   "cadenceHours": 12,
-  "catalogVersion": 430,
+  "catalogVersion": 431,
   "espn": {
-    "requests": 31,
-    "empty": 0,
-    "skipped": 168,
-    "carried": 17,
+    "requests": 114,
+    "empty": 70,
+    "skipped": 97,
+    "carried": 5,
     "budget": 200,
     "cap": 150,
     "blocked": null,
     "blockedRuns": 0,
     "months": {
       "basketball/nba|2026-11": {
-        "at": "2026-11-30T23:09:43.629554+00:00",
+        "at": "2026-12-01T13:09:59.011630+00:00",
         "n": 215
       },
       "basketball/nba|2026-12": {
-        "at": "2026-11-30T23:09:44.182489+00:00",
+        "at": "2026-12-01T13:09:59.881559+00:00",
         "n": 201
       },
       "basketball/nba|2027-01": {
-        "at": "2026-11-30T13:10:07.211382+00:00",
+        "at": "2026-12-01T13:10:02.016879+00:00",
         "n": 236
       },
       "basketball/nba|2027-02": {
-        "at": "2026-11-30T13:10:08.559004+00:00",
+        "at": "2026-12-01T13:10:03.014892+00:00",
         "n": 169
       },
       "basketball/nba|2027-03": {
-        "at": "2026-11-25T15:10:06.799384+00:00",
+        "at": "2026-12-01T13:10:03.848838+00:00",
         "n": 232
       },
       "basketball/nba|2027-04": {
@@ -610,35 +1229,35 @@
         "n": 0
       },
       "football/nfl|2026-11": {
-        "at": "2026-11-30T23:09:40.292255+00:00",
+        "at": "2026-12-01T13:09:54.582707+00:00",
         "n": 71
       },
       "football/nfl|2026-12": {
-        "at": "2026-11-30T23:09:41.362191+00:00",
+        "at": "2026-12-01T13:09:55.618900+00:00",
         "n": 62
       },
       "football/nfl|2027-01": {
-        "at": "2026-11-30T13:10:02.691362+00:00",
+        "at": "2026-12-01T13:09:56.349732+00:00",
         "n": 43
       },
       "football/nfl|2027-02": {
-        "at": "2026-11-30T23:09:42.207501+00:00",
+        "at": "2026-12-01T13:09:57.325047+00:00",
         "n": 1
       },
       "soccer/afc.asian.cup|2026-11": {
-        "at": "2026-11-30T13:11:35.890926+00:00",
+        "at": "2026-12-01T13:12:01.547720+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2026-12": {
-        "at": "2026-11-30T13:11:36.848867+00:00",
+        "at": "2026-12-01T13:12:02.715748+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2027-01": {
-        "at": "2026-11-30T23:10:18.699204+00:00",
+        "at": "2026-12-01T13:12:03.554179+00:00",
         "n": 40
       },
       "soccer/afc.asian.cup|2027-02": {
-        "at": "2026-11-24T15:53:23.311853+00:00",
+        "at": "2026-12-01T13:12:04.639664+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2027-03": {
@@ -646,15 +1265,15 @@
         "n": 0
       },
       "soccer/afc.cupq|2026-11": {
-        "at": "2026-11-30T13:11:39.355445+00:00",
+        "at": "2026-12-01T13:12:05.867972+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2026-12": {
-        "at": "2026-11-30T13:11:40.447679+00:00",
+        "at": "2026-12-01T13:12:06.824369+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-01": {
-        "at": "2026-11-25T23:10:40.661833+00:00",
+        "at": "2026-12-01T13:12:07.689697+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-02": {
@@ -666,15 +1285,15 @@
         "n": 0
       },
       "soccer/caf.nations_qual|2026-11": {
-        "at": "2026-11-30T23:10:16.261883+00:00",
+        "at": "2026-12-01T13:11:57.704643+00:00",
         "n": 48
       },
       "soccer/caf.nations_qual|2026-12": {
-        "at": "2026-11-30T13:11:33.457474+00:00",
+        "at": "2026-12-01T13:11:58.617784+00:00",
         "n": 0
       },
       "soccer/caf.nations_qual|2027-01": {
-        "at": "2026-11-25T23:10:38.294888+00:00",
+        "at": "2026-12-01T13:11:59.539668+00:00",
         "n": 0
       },
       "soccer/caf.nations_qual|2027-02": {
@@ -682,19 +1301,19 @@
         "n": 0
       },
       "soccer/caf.nations_qual|2027-03": {
-        "at": "2026-11-30T23:10:17.512066+00:00",
+        "at": "2026-12-01T13:12:00.552796+00:00",
         "n": 48
       },
       "soccer/caf.nations|2026-11": {
-        "at": "2026-11-30T13:11:29.707533+00:00",
+        "at": "2026-12-01T13:11:54.874176+00:00",
         "n": 0
       },
       "soccer/caf.nations|2026-12": {
-        "at": "2026-11-30T13:11:30.487872+00:00",
+        "at": "2026-12-01T13:11:56.197528+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-01": {
-        "at": "2026-11-25T23:10:35.945954+00:00",
+        "at": "2026-12-01T13:11:56.997473+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-02": {
@@ -706,15 +1325,15 @@
         "n": 0
       },
       "soccer/campeones.cup|2026-11": {
-        "at": "2026-11-30T13:10:41.794284+00:00",
+        "at": "2026-12-01T13:10:45.414030+00:00",
         "n": 0
       },
       "soccer/campeones.cup|2026-12": {
-        "at": "2026-11-30T13:10:42.824774+00:00",
+        "at": "2026-12-01T13:10:46.808764+00:00",
         "n": 0
       },
       "soccer/campeones.cup|2027-01": {
-        "at": "2026-11-25T15:11:24.841719+00:00",
+        "at": "2026-12-01T13:10:49.077514+00:00",
         "n": 0
       },
       "soccer/campeones.cup|2027-02": {
@@ -754,15 +1373,15 @@
         "n": 0
       },
       "soccer/concacaf.champions|2026-11": {
-        "at": "2026-11-30T13:10:30.941819+00:00",
+        "at": "2026-12-01T13:10:30.954449+00:00",
         "n": 0
       },
       "soccer/concacaf.champions|2026-12": {
-        "at": "2026-11-30T13:10:31.767074+00:00",
+        "at": "2026-12-01T13:10:31.665535+00:00",
         "n": 0
       },
       "soccer/concacaf.champions|2027-01": {
-        "at": "2026-11-25T15:10:54.762070+00:00",
+        "at": "2026-12-01T13:10:32.844452+00:00",
         "n": 0
       },
       "soccer/concacaf.champions|2027-02": {
@@ -786,15 +1405,15 @@
         "n": 0
       },
       "soccer/concacaf.gold|2026-11": {
-        "at": "2026-11-30T13:11:22.717491+00:00",
+        "at": "2026-12-01T13:11:42.702324+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2026-12": {
-        "at": "2026-11-30T13:11:23.545401+00:00",
+        "at": "2026-12-01T13:11:43.950860+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-01": {
-        "at": "2026-11-25T23:10:31.423500+00:00",
+        "at": "2026-12-01T13:11:45.177729+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-02": {
@@ -806,15 +1425,15 @@
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2026-11": {
-        "at": "2026-11-30T13:10:28.295838+00:00",
+        "at": "2026-12-01T13:10:27.113541+00:00",
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2026-12": {
-        "at": "2026-11-30T13:10:29.559500+00:00",
+        "at": "2026-12-01T13:10:27.955582+00:00",
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2027-01": {
-        "at": "2026-11-25T15:10:44.908657+00:00",
+        "at": "2026-12-01T13:10:29.232465+00:00",
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2027-02": {
@@ -850,15 +1469,15 @@
         "n": 0
       },
       "soccer/concacaf.nations.league|2026-11": {
-        "at": "2026-11-30T23:10:13.869046+00:00",
+        "at": "2026-12-01T13:11:21.306225+00:00",
         "n": 32
       },
       "soccer/concacaf.nations.league|2026-12": {
-        "at": "2026-11-30T13:11:07.099289+00:00",
+        "at": "2026-12-01T13:11:22.718426+00:00",
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-01": {
-        "at": "2026-11-25T15:12:27.050013+00:00",
+        "at": "2026-12-01T13:11:23.350679+00:00",
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-02": {
@@ -866,19 +1485,19 @@
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-03": {
-        "at": "2026-11-30T23:10:14.976442+00:00",
+        "at": "2026-12-01T13:11:24.301816+00:00",
         "n": 6
       },
       "soccer/conmebol.america|2026-11": {
-        "at": "2026-11-30T13:11:24.388305+00:00",
+        "at": "2026-12-01T13:11:46.635165+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2026-12": {
-        "at": "2026-11-30T13:11:25.371374+00:00",
+        "at": "2026-12-01T13:11:47.706038+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-01": {
-        "at": "2026-11-25T23:10:32.500571+00:00",
+        "at": "2026-12-01T13:11:49.035072+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-02": {
@@ -890,23 +1509,23 @@
         "n": 0
       },
       "soccer/eng.1|2026-11": {
-        "at": "2026-11-30T23:09:49.180072+00:00",
+        "at": "2026-12-01T13:10:13.723401+00:00",
         "n": 32
       },
       "soccer/eng.1|2026-12": {
-        "at": "2026-11-30T23:09:49.843593+00:00",
+        "at": "2026-12-01T13:10:14.598435+00:00",
         "n": 60
       },
       "soccer/eng.1|2027-01": {
-        "at": "2026-11-30T13:10:18.227274+00:00",
+        "at": "2026-12-01T13:10:15.920754+00:00",
         "n": 49
       },
       "soccer/eng.1|2027-02": {
-        "at": "2026-11-30T13:10:19.700020+00:00",
+        "at": "2026-12-01T13:10:17.208994+00:00",
         "n": 41
       },
       "soccer/eng.1|2027-03": {
-        "at": "2026-11-25T15:10:25.671276+00:00",
+        "at": "2026-12-01T13:10:18.654465+00:00",
         "n": 30
       },
       "soccer/eng.1|2027-04": {
@@ -922,15 +1541,15 @@
         "n": 0
       },
       "soccer/eng.fa|2026-11": {
-        "at": "2026-11-30T23:10:06.254061+00:00",
+        "at": "2026-12-01T13:11:02.446221+00:00",
         "n": 40
       },
       "soccer/eng.fa|2026-12": {
-        "at": "2026-11-30T23:10:07.434895+00:00",
+        "at": "2026-12-01T13:11:03.261610+00:00",
         "n": 20
       },
       "soccer/eng.fa|2027-01": {
-        "at": "2026-11-25T15:12:03.704502+00:00",
+        "at": "2026-12-01T13:11:04.218576+00:00",
         "n": 0
       },
       "soccer/eng.fa|2027-02": {
@@ -950,15 +1569,15 @@
         "n": 0
       },
       "soccer/eng.league_cup|2026-11": {
-        "at": "2026-11-30T13:10:47.224058+00:00",
+        "at": "2026-12-01T13:10:54.107117+00:00",
         "n": 0
       },
       "soccer/eng.league_cup|2026-12": {
-        "at": "2026-11-30T23:10:02.972143+00:00",
+        "at": "2026-12-01T13:10:55.355481+00:00",
         "n": 4
       },
       "soccer/eng.league_cup|2027-01": {
-        "at": "2026-11-25T15:11:47.609990+00:00",
+        "at": "2026-12-01T13:10:57.693864+00:00",
         "n": 0
       },
       "soccer/eng.league_cup|2027-02": {
@@ -974,23 +1593,23 @@
         "n": 0
       },
       "soccer/esp.1|2026-11": {
-        "at": "2026-11-30T23:09:46.831550+00:00",
+        "at": "2026-12-01T13:10:08.223335+00:00",
         "n": 35
       },
       "soccer/esp.1|2026-12": {
-        "at": "2026-11-30T23:09:47.889862+00:00",
+        "at": "2026-12-01T13:10:09.015080+00:00",
         "n": 33
       },
       "soccer/esp.1|2027-01": {
-        "at": "2026-11-30T13:10:14.018191+00:00",
+        "at": "2026-12-01T13:10:09.818308+00:00",
         "n": 50
       },
       "soccer/esp.1|2027-02": {
-        "at": "2026-11-30T13:10:15.105985+00:00",
+        "at": "2026-12-01T13:10:10.790391+00:00",
         "n": 38
       },
       "soccer/esp.1|2027-03": {
-        "at": "2026-11-25T15:10:17.813445+00:00",
+        "at": "2026-12-01T13:10:11.566368+00:00",
         "n": 30
       },
       "soccer/esp.1|2027-04": {
@@ -1006,15 +1625,15 @@
         "n": 0
       },
       "soccer/esp.copa_del_rey|2026-11": {
-        "at": "2026-11-30T23:09:58.028259+00:00",
+        "at": "2026-12-01T13:10:34.396998+00:00",
         "n": 16
       },
       "soccer/esp.copa_del_rey|2026-12": {
-        "at": "2026-11-30T23:09:58.763858+00:00",
+        "at": "2026-12-01T13:10:35.807595+00:00",
         "n": 28
       },
       "soccer/esp.copa_del_rey|2027-01": {
-        "at": "2026-11-25T15:11:03.061966+00:00",
+        "at": "2026-12-01T13:10:36.540871+00:00",
         "n": 0
       },
       "soccer/esp.copa_del_rey|2027-02": {
@@ -1034,27 +1653,27 @@
         "n": 0
       },
       "soccer/esp.super_cup|2026-11": {
-        "at": "2026-11-30T13:10:36.920782+00:00",
+        "at": "2026-12-01T13:10:38.442920+00:00",
         "n": 0
       },
       "soccer/esp.super_cup|2026-12": {
-        "at": "2026-11-30T13:10:37.651311+00:00",
+        "at": "2026-12-01T13:10:39.821964+00:00",
         "n": 0
       },
       "soccer/esp.super_cup|2027-01": {
-        "at": "2026-11-25T15:11:10.086835+00:00",
+        "at": "2026-12-01T13:10:40.728211+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2026-11": {
-        "at": "2026-11-30T13:10:58.194186+00:00",
+        "at": "2026-12-01T13:11:05.817724+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2026-12": {
-        "at": "2026-11-30T13:10:58.932401+00:00",
+        "at": "2026-12-01T13:11:07.539796+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2027-01": {
-        "at": "2026-11-25T15:12:11.446367+00:00",
+        "at": "2026-12-01T13:11:10.926152+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2027-02": {
@@ -1082,15 +1701,15 @@
         "n": 0
       },
       "soccer/fifa.friendly|2026-11": {
-        "at": "2026-11-30T23:10:09.661456+00:00",
+        "at": "2026-12-01T13:11:12.877681+00:00",
         "n": 43
       },
       "soccer/fifa.friendly|2026-12": {
-        "at": "2026-11-30T23:10:10.333677+00:00",
+        "at": "2026-12-01T13:11:13.770987+00:00",
         "n": 4
       },
       "soccer/fifa.friendly|2027-01": {
-        "at": "2026-11-30T23:10:11.403477+00:00",
+        "at": "2026-12-01T13:11:17.009373+00:00",
         "n": 1
       },
       "soccer/fifa.friendly|2027-02": {
@@ -1102,15 +1721,15 @@
         "n": 0
       },
       "soccer/fifa.worldq.afc|2026-11": {
-        "at": "2026-11-30T13:11:17.024353+00:00",
+        "at": "2026-12-01T13:11:34.617331+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2026-12": {
-        "at": "2026-11-30T13:11:17.569009+00:00",
+        "at": "2026-12-01T13:11:35.217689+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-01": {
-        "at": "2026-11-25T23:10:28.744402+00:00",
+        "at": "2026-12-01T13:11:36.100316+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-02": {
@@ -1122,15 +1741,15 @@
         "n": 0
       },
       "soccer/fifa.worldq.caf|2026-11": {
-        "at": "2026-11-30T13:11:18.637770+00:00",
+        "at": "2026-12-01T13:11:37.189563+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2026-12": {
-        "at": "2026-11-30T13:11:19.554580+00:00",
+        "at": "2026-12-01T13:11:38.057585+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-01": {
-        "at": "2026-11-25T23:10:29.622886+00:00",
+        "at": "2026-12-01T13:11:38.642365+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-02": {
@@ -1142,15 +1761,15 @@
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2026-11": {
-        "at": "2026-11-30T13:11:09.338715+00:00",
+        "at": "2026-12-01T13:11:24.847568+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2026-12": {
-        "at": "2026-11-30T13:11:10.296672+00:00",
+        "at": "2026-12-01T13:11:25.826873+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-01": {
-        "at": "2026-11-25T15:12:31.230938+00:00",
+        "at": "2026-12-01T13:11:26.499340+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-02": {
@@ -1162,15 +1781,15 @@
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2026-11": {
-        "at": "2026-11-30T13:11:11.069605+00:00",
+        "at": "2026-12-01T13:11:27.743836+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2026-12": {
-        "at": "2026-11-30T13:11:12.315346+00:00",
+        "at": "2026-12-01T13:11:29.067810+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-01": {
-        "at": "2026-11-25T15:12:33.030203+00:00",
+        "at": "2026-12-01T13:11:30.315010+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-02": {
@@ -1182,15 +1801,15 @@
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2026-11": {
-        "at": "2026-11-30T13:11:20.847316+00:00",
+        "at": "2026-12-01T13:11:39.627236+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2026-12": {
-        "at": "2026-11-30T13:11:21.912881+00:00",
+        "at": "2026-12-01T13:11:40.932865+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-01": {
-        "at": "2026-11-25T23:10:30.527753+00:00",
+        "at": "2026-12-01T13:11:42.188381+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-02": {
@@ -1202,15 +1821,15 @@
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2026-11": {
-        "at": "2026-11-30T13:11:15.094461+00:00",
+        "at": "2026-12-01T13:11:31.813720+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2026-12": {
-        "at": "2026-11-30T13:11:15.764160+00:00",
+        "at": "2026-12-01T13:11:32.478174+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-01": {
-        "at": "2026-11-25T23:10:27.985845+00:00",
+        "at": "2026-12-01T13:11:33.139851+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-02": {
@@ -1222,23 +1841,23 @@
         "n": 0
       },
       "soccer/mex.1|2026-11": {
-        "at": "2026-11-30T23:09:45.497088+00:00",
+        "at": "2026-12-01T13:10:05.540529+00:00",
         "n": 29
       },
       "soccer/mex.1|2026-12": {
-        "at": "2026-11-30T13:10:10.376433+00:00",
-        "n": 0
+        "at": "2026-12-01T13:10:06.484507+00:00",
+        "n": 4
       },
       "soccer/mex.campeon|2026-11": {
-        "at": "2026-11-30T13:10:44.460851+00:00",
+        "at": "2026-12-01T13:10:50.322780+00:00",
         "n": 0
       },
       "soccer/mex.campeon|2026-12": {
-        "at": "2026-11-30T13:10:45.443660+00:00",
+        "at": "2026-12-01T13:10:51.103621+00:00",
         "n": 0
       },
       "soccer/mex.campeon|2027-01": {
-        "at": "2026-11-25T15:11:37.010301+00:00",
+        "at": "2026-12-01T13:10:52.805057+00:00",
         "n": 0
       },
       "soccer/mex.campeon|2027-02": {
@@ -1270,15 +1889,15 @@
         "n": 0
       },
       "soccer/uefa.champions|2026-11": {
-        "at": "2026-11-30T23:09:51.647205+00:00",
+        "at": "2026-12-01T13:10:19.952691+00:00",
         "n": 36
       },
       "soccer/uefa.champions|2026-12": {
-        "at": "2026-11-30T23:09:52.837799+00:00",
+        "at": "2026-12-01T13:10:21.250751+00:00",
         "n": 18
       },
       "soccer/uefa.champions|2027-01": {
-        "at": "2026-11-30T13:10:23.712700+00:00",
+        "at": "2026-12-01T13:10:22.615386+00:00",
         "n": 36
       },
       "soccer/uefa.champions|2027-02": {
@@ -1302,15 +1921,15 @@
         "n": 0
       },
       "soccer/uefa.europa|2026-11": {
-        "at": "2026-11-30T23:10:04.347739+00:00",
+        "at": "2026-12-01T13:10:58.924226+00:00",
         "n": 36
       },
       "soccer/uefa.europa|2026-12": {
-        "at": "2026-11-30T23:10:04.965085+00:00",
+        "at": "2026-12-01T13:10:59.642552+00:00",
         "n": 18
       },
       "soccer/uefa.europa|2027-01": {
-        "at": "2026-11-30T13:10:52.376203+00:00",
+        "at": "2026-12-01T13:11:00.682354+00:00",
         "n": 36
       },
       "soccer/uefa.europa|2027-02": {
@@ -1334,15 +1953,15 @@
         "n": 0
       },
       "soccer/uefa.euroq|2026-11": {
-        "at": "2026-11-30T13:11:28.160138+00:00",
+        "at": "2026-12-01T13:11:52.462822+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2026-12": {
-        "at": "2026-11-30T13:11:29.124962+00:00",
+        "at": "2026-12-01T13:11:53.704905+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2027-01": {
-        "at": "2026-11-25T23:10:34.999829+00:00",
+        "at": "2026-12-01T13:11:54.392910+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2027-02": {
@@ -1354,15 +1973,15 @@
         "n": 0
       },
       "soccer/uefa.euro|2026-11": {
-        "at": "2026-11-30T13:11:26.036005+00:00",
+        "at": "2026-12-01T13:11:49.550828+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2026-12": {
-        "at": "2026-11-30T13:11:27.298180+00:00",
+        "at": "2026-12-01T13:11:50.628730+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-01": {
-        "at": "2026-11-25T23:10:33.716751+00:00",
+        "at": "2026-12-01T13:11:51.878704+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-02": {
@@ -1374,15 +1993,15 @@
         "n": 0
       },
       "soccer/uefa.nations|2026-11": {
-        "at": "2026-11-30T23:10:12.426621+00:00",
+        "at": "2026-12-01T13:11:17.850047+00:00",
         "n": 52
       },
       "soccer/uefa.nations|2026-12": {
-        "at": "2026-11-30T13:11:04.238063+00:00",
+        "at": "2026-12-01T13:11:18.620187+00:00",
         "n": 0
       },
       "soccer/uefa.nations|2027-01": {
-        "at": "2026-11-25T15:12:23.744188+00:00",
+        "at": "2026-12-01T13:11:19.200547+00:00",
         "n": 0
       },
       "soccer/uefa.nations|2027-02": {
@@ -1390,19 +2009,19 @@
         "n": 0
       },
       "soccer/uefa.nations|2027-03": {
-        "at": "2026-11-30T23:10:13.228490+00:00",
+        "at": "2026-12-01T13:11:20.326133+00:00",
         "n": 24
       },
       "soccer/uefa.super_cup|2026-11": {
-        "at": "2026-11-30T13:10:39.124062+00:00",
+        "at": "2026-12-01T13:10:42.223068+00:00",
         "n": 0
       },
       "soccer/uefa.super_cup|2026-12": {
-        "at": "2026-11-30T13:10:40.007656+00:00",
+        "at": "2026-12-01T13:10:43.262522+00:00",
         "n": 0
       },
       "soccer/uefa.super_cup|2027-01": {
-        "at": "2026-11-25T15:11:14.196586+00:00",
+        "at": "2026-12-01T13:10:44.057404+00:00",
         "n": 0
       },
       "soccer/uefa.super_cup|2027-02": {
@@ -1434,12 +2053,12 @@
         "n": 0
       },
       "soccer/usa.1|2026-11": {
-        "at": "2026-11-30T23:09:54.224801+00:00",
+        "at": "2026-12-01T13:10:24.627780+00:00",
         "n": 39
       },
       "soccer/usa.1|2026-12": {
-        "at": "2026-11-30T23:09:54.724889+00:00",
-        "n": 8
+        "at": "2026-12-01T13:10:25.686627+00:00",
+        "n": 12
       }
     }
   },
@@ -1551,6 +2170,12 @@
       "Q62016612",
       5,
       "2026-10-06"
+    ],
+    "aaron-tveit": [
+      "Aaron Tveit",
+      "Q321770",
+      25,
+      "2026-12-01"
     ],
     "abbie-callahan": [
       "Abbie Callahan",
@@ -2031,6 +2656,12 @@
       "Q573323",
       20,
       "2026-10-15"
+    ],
+    "anthrax": [
+      "Anthrax",
+      "Q109871",
+      53,
+      "2026-12-01"
     ],
     "anuel-aa": [
       "Anuel AA",
@@ -2812,6 +3443,12 @@
       23,
       "2026-10-08"
     ],
+    "c": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "c-r-o": [
       "C.R.O",
       "Q113540085",
@@ -2828,7 +3465,7 @@
       null,
       null,
       null,
-      "2026-10-06"
+      "2026-12-01"
     ],
     "cachorro-grande": [
       "Cachorro Grande",
@@ -3284,7 +3921,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "cody-jinks": [
       "Cody Jinks",
@@ -3668,7 +4305,7 @@
       null,
       null,
       null,
-      "2026-11-01"
+      "2026-12-01"
     ],
     "deftones": [
       "Deftones",
@@ -3686,7 +4323,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "deltron-3030": [
       "Deltron 3030",
@@ -4240,6 +4877,12 @@
       6,
       "2026-10-08"
     ],
+    "electric-daisy-carnival": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "electric-universe": [
       "Electric Universe",
       "Q5357530",
@@ -4317,6 +4960,12 @@
       "Q2120522",
       1,
       "2026-10-08"
+    ],
+    "emma-ogier": [
+      null,
+      null,
+      null,
+      "2026-12-01"
     ],
     "emmanuel": [
       "emmanuel",
@@ -4496,7 +5145,7 @@
       null,
       null,
       null,
-      "2026-11-16"
+      "2026-12-01"
     ],
     "faouzia": [
       "Faouzia",
@@ -4534,6 +5183,12 @@
       null,
       "2026-10-22"
     ],
+    "festival-urbano": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "fetty-wap": [
       "Fetty Wap",
       "Q19361511",
@@ -4544,7 +5199,7 @@
       null,
       null,
       null,
-      "2026-11-16"
+      "2026-12-01"
     ],
     "fiduma-jeca": [
       null,
@@ -4601,10 +5256,10 @@
       "2026-11-08"
     ],
     "florence-road": [
-      null,
-      null,
-      null,
-      "2026-11-01"
+      "Florence Road",
+      "Q135748859",
+      5,
+      "2026-12-01"
     ],
     "florry": [
       "Florry",
@@ -4653,6 +5308,12 @@
       null,
       null,
       "2026-11-22"
+    ],
+    "francisca-valenzuela": [
+      "Francisca Valenzuela",
+      "Q4383494",
+      13,
+      "2026-12-01"
     ],
     "francisco-cespedes": [
       "Francisco Céspedes",
@@ -4948,6 +5609,12 @@
       null,
       "2026-11-23"
     ],
+    "googly-eyes": [
+      "googly eyes",
+      "Q138426894",
+      0,
+      "2026-12-01"
+    ],
     "gorillaz": [
       "Gorillaz",
       "Q189991",
@@ -5116,6 +5783,12 @@
       null,
       "2026-11-01"
     ],
+    "h-e-r": [
+      "H.E.R.",
+      "Q30639849",
+      36,
+      "2026-12-01"
+    ],
     "halo": [
       null,
       null,
@@ -5126,7 +5799,7 @@
       null,
       null,
       null,
-      "2026-11-15"
+      "2026-12-01"
     ],
     "hannah-jadagu": [
       "Hannah Jadagu",
@@ -5636,7 +6309,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "jesse-joy": [
       "Jesse & Joy",
@@ -5667,6 +6340,12 @@
       "Q218042",
       34,
       "2026-10-08"
+    ],
+    "jhene-aiko": [
+      "Jhené Aiko",
+      "Q15929781",
+      35,
+      "2026-12-01"
     ],
     "jigitz": [
       null,
@@ -5870,7 +6549,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "jota-pe": [
       "Jota.pê",
@@ -6088,6 +6767,12 @@
       8,
       "2026-10-06"
     ],
+    "karri": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "kasatka": [
       null,
       null,
@@ -6160,11 +6845,23 @@
       null,
       "2026-10-08"
     ],
+    "kenny-g": [
+      "Kenny G",
+      "Q295777",
+      46,
+      "2026-12-01"
+    ],
     "kenshi-yonezu": [
       "Kenshi Yonezu",
       "Q11604296",
       25,
       "2026-11-08"
+    ],
+    "kerry-king": [
+      "Kerry King",
+      "Q297210",
+      41,
+      "2026-12-01"
     ],
     "kevin-di-serna": [
       null,
@@ -6303,6 +7000,12 @@
       "Q2707726",
       9,
       "2026-10-06"
+    ],
+    "kut-klose": [
+      "Kut Klose",
+      "Q6448293",
+      1,
+      "2026-12-01"
     ],
     "kwame": [
       "Kwamé",
@@ -6615,6 +7318,12 @@
       "Q11755352",
       1,
       "2026-10-08"
+    ],
+    "leyendas-de-la-cumbia": [
+      null,
+      null,
+      null,
+      "2026-12-01"
     ],
     "lianna": [
       "LIANNA",
@@ -6956,7 +7665,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "loud-luxury": [
       "Loud Luxury",
@@ -7095,6 +7804,12 @@
       "Q547787",
       3,
       "2026-10-08"
+    ],
+    "lupita-d-alessio": [
+      "Lupita D'Alessio",
+      "Q930980",
+      11,
+      "2026-12-01"
     ],
     "lynyrd-skynyrd": [
       "Lynyrd Skynyrd",
@@ -7658,7 +8373,7 @@
       null,
       null,
       null,
-      "2026-11-01"
+      "2026-12-01"
     ],
     "melendi": [
       "Melendi",
@@ -7701,6 +8416,12 @@
       null,
       null,
       "2026-10-22"
+    ],
+    "mercurio": [
+      "Mercurio",
+      "Q6011023",
+      2,
+      "2026-12-01"
     ],
     "meshuggah": [
       "Meshuggah",
@@ -7774,6 +8495,12 @@
       null,
       "2026-10-22"
     ],
+    "mijares": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "mike-jones": [
       "Mike Jones",
       "Q954623",
@@ -7790,7 +8517,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "mikeq": [
       "MikeQ",
@@ -7904,7 +8631,7 @@
       null,
       null,
       null,
-      "2026-11-16"
+      "2026-12-01"
     ],
     "morat": [
       "Morat",
@@ -7958,7 +8685,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "mumford-sons": [
       "Mumford & Sons",
@@ -8182,6 +8909,12 @@
       5,
       "2026-10-08"
     ],
+    "ninth-key": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "no-te-va-gustar": [
       "No Te Va Gustar",
       "Q16365",
@@ -8204,7 +8937,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "noologia": [
       null,
@@ -8246,7 +8979,7 @@
       null,
       null,
       null,
-      "2026-11-16"
+      "2026-12-01"
     ],
     "o-a-r": [
       null,
@@ -8494,6 +9227,12 @@
       4,
       "2026-10-08"
     ],
+    "paper-wings": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "papoose": [
       "Papoose",
       "Q1971181",
@@ -8522,7 +9261,7 @@
       null,
       null,
       null,
-      "2026-11-16"
+      "2026-12-01"
     ],
     "pate-de-fua": [
       "Paté de Fuá",
@@ -8968,6 +9707,12 @@
       3,
       "2026-10-22"
     ],
+    "remi-wolf": [
+      "Remi Wolf",
+      "Q98445880",
+      14,
+      "2026-12-01"
+    ],
     "remmy-valenzuela": [
       "Remmy Valenzuela",
       "Q28401361",
@@ -9068,7 +9813,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "robbie-williams": [
       "Robbie Williams",
@@ -9278,7 +10023,7 @@
       null,
       null,
       null,
-      "2026-11-16"
+      "2026-12-01"
     ],
     "sandro-bianchi": [
       null,
@@ -9315,6 +10060,12 @@
       "Q123146576",
       5,
       "2026-10-08"
+    ],
+    "sarah-kinsley": [
+      "Sarah Kinsley",
+      "Q113252257",
+      2,
+      "2026-12-01"
     ],
     "saramalacara": [
       null,
@@ -9530,7 +10281,7 @@
       null,
       null,
       null,
-      "2026-11-15"
+      "2026-12-01"
     ],
     "slaughter-to-prevail": [
       "Slaughter to Prevail",
@@ -9670,6 +10421,12 @@
       35,
       "2026-10-08"
     ],
+    "stars": [
+      "Stars",
+      "Q1752259",
+      14,
+      "2026-12-01"
+    ],
     "starset": [
       "Starset",
       "Q17386735",
@@ -9736,6 +10493,12 @@
       23,
       "2026-10-08"
     ],
+    "stray-kids": [
+      "Stray Kids",
+      "Q46134670",
+      56,
+      "2026-12-01"
+    ],
     "sturgill-simpson": [
       "Sturgill Simpson",
       "Q16736403",
@@ -9794,7 +10557,7 @@
       null,
       null,
       null,
-      "2026-11-01"
+      "2026-12-01"
     ],
     "superheaven": [
       "Superheaven",
@@ -9819,6 +10582,12 @@
       "Q61011",
       24,
       "2026-10-22"
+    ],
+    "swae-lee": [
+      "Swae Lee",
+      "Q30103025",
+      27,
+      "2026-12-01"
     ],
     "swimming-paul": [
       null,
@@ -9932,7 +10701,7 @@
       null,
       null,
       null,
-      "2026-11-15"
+      "2026-12-01"
     ],
     "terrian": [
       "Terrian",
@@ -10120,6 +10889,12 @@
       23,
       "2026-10-22"
     ],
+    "the-props": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "the-pussycat-dolls": [
       "The Pussycat Dolls",
       "Q102385",
@@ -10215,6 +10990,12 @@
       "Q3989990",
       12,
       "2026-10-22"
+    ],
+    "the-womack-sisters": [
+      "The Womack Sisters",
+      "Q141758981",
+      2,
+      "2026-12-01"
     ],
     "thiaguinho": [
       "Thiaguinho",
@@ -10550,7 +11331,7 @@
       null,
       null,
       null,
-      "2026-11-08"
+      "2026-12-01"
     ],
     "tyler-hubbard": [
       "Tyler Hubbard",
@@ -10618,6 +11399,12 @@
       11,
       "2026-10-06"
     ],
+    "undertale-symphony": [
+      null,
+      null,
+      null,
+      "2026-12-01"
+    ],
     "unha-pintada": [
       null,
       null,
@@ -10640,7 +11427,7 @@
       null,
       null,
       null,
-      "2026-11-01"
+      "2026-12-01"
     ],
     "vana": [
       null,
@@ -10814,7 +11601,7 @@
       null,
       null,
       null,
-      "2026-11-15"
+      "2026-12-01"
     ],
     "whethan": [
       "Whethan",
@@ -10833,6 +11620,12 @@
       "Q8000679",
       5,
       "2026-10-06"
+    ],
+    "wilfran-castillo": [
+      null,
+      null,
+      null,
+      "2026-12-01"
     ],
     "william-beckmann": [
       "William Beckmann",
@@ -11172,23 +11965,23 @@
   },
   "ticketmaster": {
     "fetched": {
-      "monterrey": "2026-11-15",
-      "cdmx": "2026-11-15",
-      "tijuana": "2026-11-15",
-      "los-angeles": "2026-11-15",
-      "houston": "2026-11-15",
-      "dallas": "2026-11-15",
-      "chicago": "2026-11-15",
-      "miami": "2026-11-15",
-      "new-york": "2026-11-16",
-      "phoenix": "2026-11-16",
-      "san-antonio": "2026-11-15",
-      "cultura-monterrey": "2026-11-15",
-      "cultura-cdmx": "2026-11-15",
-      "cultura-tijuana": "2026-11-15",
-      "cultura-eeuu": "2026-11-15",
-      "cultura-guadalajara": "2026-11-15",
-      "guadalajara": "2026-11-15"
+      "monterrey": "2026-12-01",
+      "cdmx": "2026-12-01",
+      "tijuana": "2026-12-01",
+      "los-angeles": "2026-12-01",
+      "houston": "2026-12-01",
+      "dallas": "2026-12-01",
+      "chicago": "2026-12-01",
+      "miami": "2026-12-01",
+      "new-york": "2026-12-01",
+      "phoenix": "2026-12-01",
+      "san-antonio": "2026-12-01",
+      "cultura-monterrey": "2026-12-01",
+      "cultura-cdmx": "2026-12-01",
+      "cultura-tijuana": "2026-12-01",
+      "cultura-eeuu": "2026-12-01",
+      "cultura-guadalajara": "2026-12-01",
+      "guadalajara": "2026-12-01"
     },
     "second": {
       "houston": "2026-10-07",
@@ -11200,7 +11993,7 @@
     }
   },
   "editorial": {
-    "checked": 292,
+    "checked": 291,
     "confirmed": [
       "super-bowl-lxi-2027",
       "super-bowl-lxii-2028",
@@ -11217,7 +12010,6 @@
       "leap-day-2028",
       "solar-eclipse-2028",
       "halley-2061",
-      "aws-reinvent-2026",
       "nvidia-gtc-2027",
       "computex-2027",
       "rayman-legends-retold-2026",
@@ -11284,6 +12076,7 @@
       "python-3-16-2027",
       "oktoberfest-2027-2027",
       "tokyo-game-show-2027-2027",
+      "in-waves-2026",
       "fleetwood-mac-the-chain-2027",
       "werwulf-2026",
       "behemoth-2026",
@@ -11310,6 +12103,7 @@
       "day-drinker-2027",
       "anything-but-ghosts-2027",
       "new-york-comic-con-2027-2027",
+      "fight-for-84-2027",
       "above-the-below-2026",
       "petit-planet-2026",
       "the-debut-2026",
@@ -11401,6 +12195,7 @@
       "kingdom-hearts-iv-2027",
       "tomb-raider-catalyst-2028",
       "the-witcher-iv-2028",
+      "further-mis-adventures-of-cliff-booth-2026",
       "tmnt-mutant-mayhem-2-2027",
       "ghost-market-2028",
       "the-beatles-2028",
@@ -11485,7 +12280,6 @@
     "blocked": [
       "oscars-2027",
       "the-game-awards-2026",
-      "further-mis-adventures-of-cliff-booth-2026",
       "charlie-vs-the-chocolate-factory-2027",
       "mon-laferte-2026",
       "mon-laferte-2026-2",
@@ -11493,13 +12287,11 @@
       "caifanes-2026",
       "caifanes-2026-2",
       "enjambre-2026-2",
-      "in-waves-2026",
       "afi-life-achievement-award-tom-cruise-2027",
       "fire-mario-bowser-s-castle-2027",
       "batman-returns-batmobile-duck-2027",
       "the-joker-wall-art-comic-cover-2027",
-      "gorillaz-2026",
-      "fight-for-84-2027"
+      "gorillaz-2026"
     ],
     "pending": [],
     "secondSource": {
@@ -11511,7 +12303,6 @@
         "dune-part-three-2026",
         "jumanji-open-world-2026",
         "ice-age-boiling-point-2027",
-        "narnia-the-magicians-nephew-2027",
         "the-revenge-of-la-llorona-2027",
         "gatto-2027",
         "not-alone-2027",
@@ -11524,6 +12315,7 @@
         "the-new-simpsons-movie-2027",
         "the-haunting-of-hotel-transylvania-2027",
         "the-mummy-4-2027",
+        "lotr-the-hunt-for-gollum-2027",
         "fast-forever-2028",
         "final-destination-7-2028",
         "resurrection-of-the-christ-part-two-2028",
@@ -11543,7 +12335,6 @@
       ],
       "differs": [
         "further-mis-adventures-of-cliff-booth-2026",
-        "in-waves-2026",
         "look-back-2026",
         "the-eminence-in-shadow-phantom-echoes-2027"
       ],
@@ -11562,7 +12353,7 @@
         "the-witcher-iv-2028",
         "gremlins-3-2028"
       ],
-      "asked": 109
+      "asked": 107
     }
   },
   "wikidata": {
@@ -11584,11 +12375,32 @@
   "autopoblado": {
     "modo": "on",
     "modoCalendarios": "on",
-    "corrio": "2026-11-30T23:09+00:00",
+    "corrio": "2026-12-01T13:09+00:00",
     "entraron": [],
     "esperan": 0,
     "pendientes": {},
     "propuestos": [
+      {
+        "id": "anual:tiff",
+        "title": "Toronto Film Festival",
+        "date": null,
+        "source": "https://tiff.net/",
+        "motivo": "la página ya no nombra el evento"
+      },
+      {
+        "id": "anual:pax-east",
+        "title": "PAX East",
+        "date": null,
+        "source": "https://east.paxsite.com/",
+        "motivo": "más de una fecha posible: 2027-04-21, 2027-04-22"
+      },
+      {
+        "id": "anual:ifa",
+        "title": "IFA Berlin",
+        "date": null,
+        "source": "https://www.ifa-berlin.com/",
+        "motivo": "más de una fecha posible: 2027-09-03, 2027-09-04"
+      },
       {
         "id": "movie:in a holidaze",
         "title": "In a Holidaze",
@@ -11708,6 +12520,54 @@
         "source": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dark_Heresy",
         "motivo": "Wikidata todavía no trae el día",
         "wikis": 2
+      },
+      {
+        "id": "cal:box:Walker vs Rocha",
+        "title": "Walker vs Rocha",
+        "date": "2026-12-05",
+        "source": "https://www.matchroomboxing.com/events/walker-vs-rocha/",
+        "motivo": "box: lo decide José",
+        "venue": "Civic Hall, Wolverhampton, UK"
+      },
+      {
+        "id": "cal:box:Diaz vs Chaves",
+        "title": "Diaz vs Chaves",
+        "date": "2026-12-10",
+        "source": "https://www.matchroomboxing.com/events/diaz-vs-chaves/",
+        "motivo": "box: lo decide José",
+        "venue": "Caribe Royale, Orlando, Florida, USA"
+      },
+      {
+        "id": "cal:box:Soro vs Liddard",
+        "title": "Soro vs Liddard",
+        "date": "2026-12-12",
+        "source": "https://www.matchroomboxing.com/events/monte-carlo-showdown-vii/",
+        "motivo": "box: lo decide José",
+        "venue": "Salle des Étoiles, Monte Carlo, Monaco"
+      },
+      {
+        "id": "cal:box:Miller vs Yoka",
+        "title": "Miller vs Yoka",
+        "date": "2026-12-20",
+        "source": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
+        "motivo": "box: lo decide José",
+        "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana"
+      },
+      {
+        "id": "cal:box:Barboza vs Duarte",
+        "title": "Barboza vs Duarte",
+        "date": "2027-01-23",
+        "source": "https://www.goldenboy.com/events/",
+        "motivo": "box: lo decide José",
+        "venue": "Honda Center, Anaheim, CA"
+      },
+      {
+        "id": "cal:box:Dubois vs Han",
+        "title": "Dubois vs Han",
+        "date": "2027-02-20",
+        "source": "https://www.mostvaluablepromotions.com/event/mvpw-09-dubois-vs-han/",
+        "motivo": "box: lo decide José",
+        "venue": "GECU Arena at the Don Haskins Center, El Paso, TX"
       }
     ],
     "cambios": [
@@ -11738,75 +12598,75 @@
       "grammy": "2026-11-30",
       "golden-globes": "2026-11-30",
       "goya": "2026-11-30",
-      "emmy": "2026-11-28",
+      "emmy": "2026-12-01",
       "critics-choice": "2026-11-30",
       "sag": "2026-11-30",
       "lo-nuestro": "2026-11-30",
       "brit": "2026-11-30",
       "latin-grammy": "2026-11-30",
-      "tony": "2026-11-28",
+      "tony": "2026-12-01",
       "ariel": "2026-11-30",
-      "cannes": "2026-11-28",
+      "cannes": "2026-12-01",
       "sundance": "2026-11-30",
       "berlinale": "2026-11-30",
-      "venice": "2026-11-28",
-      "tiff": "2026-11-28",
-      "san-sebastian": "2026-11-28",
-      "morelia": "2026-11-28",
-      "vive-latino": "2026-11-28",
+      "venice": "2026-12-01",
+      "tiff": "2026-12-01",
+      "san-sebastian": "2026-12-01",
+      "morelia": "2026-12-01",
+      "vive-latino": "2026-12-01",
       "edc-mexico": "2026-11-30",
-      "edc-las-vegas": "2026-11-28",
-      "lollapalooza": "2026-11-28",
-      "lolla-chile": "2026-11-28",
-      "lolla-brasil": "2026-11-28",
+      "edc-las-vegas": "2026-12-01",
+      "lollapalooza": "2026-12-01",
+      "lolla-chile": "2026-12-01",
+      "lolla-brasil": "2026-12-01",
       "lolla-argentina": "2026-11-30",
-      "tomorrowland": "2026-11-28",
-      "ultra": "2026-11-28",
-      "primavera-sound": "2026-11-28",
-      "mad-cool": "2026-11-28",
-      "glastonbury": "2026-11-28",
-      "governors-ball": "2026-11-28",
-      "stagecoach": "2026-11-28",
-      "ceremonia": "2026-11-28",
+      "tomorrowland": "2026-12-01",
+      "ultra": "2026-12-01",
+      "primavera-sound": "2026-12-01",
+      "mad-cool": "2026-12-01",
+      "glastonbury": "2026-12-01",
+      "governors-ball": "2026-12-01",
+      "stagecoach": "2026-12-01",
+      "ceremonia": "2026-12-01",
       "corona-capital": "2026-11-30",
-      "pal-norte": "2026-11-28",
+      "pal-norte": "2026-12-01",
       "flow-fest": "2026-11-30",
-      "rock-in-rio": "2026-11-28",
+      "rock-in-rio": "2026-12-01",
       "fil": "2026-11-30",
-      "cervantino": "2026-11-28",
-      "sxsw": "2026-11-28",
-      "anime-expo": "2026-11-28",
-      "sdcc": "2026-11-28",
-      "nycc": "2026-11-28",
-      "ccxp-mexico": "2026-11-28",
-      "cal:wwe": "2026-11-30",
-      "cal:aew": "2026-11-30",
-      "cal:espacio": "2026-11-30",
+      "cervantino": "2026-12-01",
+      "sxsw": "2026-12-01",
+      "anime-expo": "2026-12-01",
+      "sdcc": "2026-12-01",
+      "nycc": "2026-12-01",
+      "ccxp-mexico": "2026-12-01",
+      "cal:wwe": "2026-12-01",
+      "cal:aew": "2026-12-01",
+      "cal:espacio": "2026-12-01",
       "cal:eclipses": "2026-11-25",
-      "cal:matchroom": "2026-11-30",
-      "cal:goldenboy": "2026-11-30",
-      "cal:mvp": "2026-11-30",
+      "cal:matchroom": "2026-12-01",
+      "cal:goldenboy": "2026-12-01",
+      "cal:mvp": "2026-12-01",
       "la-mole": "2026-11-30",
-      "d23": "2026-11-28",
-      "star-wars-celebration": "2026-11-28",
-      "gamescom": "2026-11-28",
-      "summer-game-fest": "2026-11-28",
-      "gdc": "2026-11-28",
-      "pax-east": "2026-11-28",
-      "pax-west": "2026-11-28",
-      "tgs": "2026-11-28",
-      "evo": "2026-11-28",
+      "d23": "2026-12-01",
+      "star-wars-celebration": "2026-12-01",
+      "gamescom": "2026-12-01",
+      "summer-game-fest": "2026-12-01",
+      "gdc": "2026-12-01",
+      "pax-east": "2026-12-01",
+      "pax-west": "2026-12-01",
+      "tgs": "2026-12-01",
+      "evo": "2026-12-01",
       "blizzcon": "2026-11-30",
       "twitchcon": "2026-11-30",
       "ces": "2026-11-30",
       "mwc": "2026-11-30",
-      "ifa": "2026-11-28",
-      "computex": "2026-11-28",
-      "google-io": "2026-11-28",
-      "wwdc": "2026-11-28",
-      "ms-build": "2026-11-28",
+      "ifa": "2026-12-01",
+      "computex": "2026-12-01",
+      "google-io": "2026-12-01",
+      "wwdc": "2026-12-01",
+      "ms-build": "2026-12-01",
       "ms-ignite": "2026-11-30",
-      "gtc": "2026-11-28",
+      "gtc": "2026-12-01",
       "reinvent": "2026-11-30",
       "meta-connect": "2026-11-28",
       "web-summit": "2026-11-30",
@@ -11837,11 +12697,11 @@
       "official": 78,
       "provider": 1,
       "reference": 81,
-      "social": 11,
-      "tickets": 494,
+      "social": 7,
+      "tickets": 553,
       "watch": 20
     },
-    "sinTipo": 101,
+    "sinTipo": 99,
     "fuentes": {
       "migrados": 0,
       "atajosQuitados": 0
@@ -12070,7 +12930,7 @@
     "sinCorto": []
   },
   "standings": {
-    "asOf": "2026-11-30T23:09:36Z",
+    "asOf": "2026-12-01T13:09:48Z",
     "calls": 8,
     "leagues": {
       "liga-mx": {
@@ -12107,38 +12967,38 @@
       }
     },
     "fetched": {
-      "liga-mx": "2026-11-30/pm",
+      "liga-mx": "2026-12-01/am",
       "liga-expansion": "2026-11-23/pm",
-      "premier-league": "2026-11-30/pm",
-      "la-liga": "2026-11-30/pm",
-      "mls": "2026-11-30/pm",
+      "premier-league": "2026-12-01/am",
+      "la-liga": "2026-12-01/am",
+      "mls": "2026-12-01/am",
       "brasileirao": "2026-11-23/pm",
       "liga-argentina": "2026-11-23/pm",
-      "champions-league": "2026-11-30/pm",
-      "nfl": "2026-11-30/pm",
-      "nba": "2026-11-30/pm",
-      "mlb": "2026-11-30/pm"
+      "champions-league": "2026-12-01/am",
+      "nfl": "2026-12-01/am",
+      "nba": "2026-12-01/am",
+      "mlb": "2026-12-01/am"
     },
     "teams": 206
   },
   "trailers": {
     "games": 66,
-    "calls": 0,
+    "calls": 7,
     "checked": {
       "gta-vi": "2026-10-13",
       "marvels-wolverine": "2026-10-13",
-      "tokyo-game-show-2026": "2026-11-24",
+      "tokyo-game-show-2026": "2026-12-01",
       "ea-sports-fc-27": "2026-10-13",
       "ace-combat-8": "2026-10-13",
       "gears-of-war-e-day": "2026-10-13",
-      "the-game-awards-2026": "2026-11-24",
-      "xbox-tokyo-game-show-broadcast-2026": "2026-11-24",
+      "the-game-awards-2026": "2026-12-01",
+      "xbox-tokyo-game-show-broadcast-2026": "2026-12-01",
       "rayman-legends-retold-2026": "2026-10-13",
       "professor-layton-and-the-new-world-of-steam-2026": "2026-10-13",
       "star-wars-galactic-racer-2026": "2026-10-13",
       "call-of-duty-modern-warfare-4-2026": "2026-10-13",
       "phantom-blade-zero-2026": "2026-10-13",
-      "the-duskbloods-2026": "2026-11-24",
+      "the-duskbloods-2026": "2026-12-01",
       "attack-on-titan-3-2026": "2026-10-13",
       "stranger-than-heaven-2027": "2026-10-13",
       "until-dawn-2-2027": "2026-10-13",
@@ -12150,14 +13010,14 @@
       "final-fantasy-vii-revelation-2027": "2026-10-13",
       "spyro-a-realm-beyond-2027": "2026-10-13",
       "mega-man-dual-override-2027": "2026-10-13",
-      "resident-evil-veronica-2027": "2026-11-24",
+      "resident-evil-veronica-2027": "2026-12-01",
       "dragon-ball-xenoverse-3-2027": "2026-10-13",
       "pokemon-winds-and-waves-2027": "2026-10-13",
       "clockwork-revolution-2027": "2026-10-13",
-      "the-wolf-among-us-2-2027": "2026-11-24",
+      "the-wolf-among-us-2-2027": "2026-12-01",
       "kingdom-hearts-iv-2027": "2026-10-13",
       "tomb-raider-catalyst-2028": "2026-10-13",
-      "the-witcher-iv-2028": "2026-11-24",
+      "the-witcher-iv-2028": "2026-12-01",
       "forza-horizon-6-2027": "2026-10-13",
       "tokyo-game-show-2027-2027": "2026-11-27",
       "dragon-quest-monsters-the-withered-world-2026": "2026-11-25",
@@ -12183,7 +13043,7 @@
       "twitchcon-2027-2027": "2026-11-28",
       "the-eminence-in-shadow-phantom-echoes-2027": "2026-11-30"
     },
-    "verified": "2026-11-24",
+    "verified": "2026-12-01",
     "removed": [],
     "invalidCurated": [],
     "found": 41,
@@ -12251,11 +13111,12 @@
   },
   "archive": {
     "status": "ok",
-    "rows": 2636,
+    "rows": 2644,
     "months": {
       "2026-09": 927,
       "2026-10": 890,
-      "2026-11": 819
+      "2026-11": 819,
+      "2026-12": 8
     },
     "events": {
       "brasileirao": 114,
@@ -12273,24 +13134,24 @@
       "liga-mx": 107,
       "mlb": 385,
       "mls": 199,
-      "nba": 363,
-      "nfl": 178,
+      "nba": 370,
+      "nfl": 179,
       "premier-league": 100,
       "selecciones": 474
     },
-    "added": 1,
+    "added": 8,
     "seedAdded": 0,
     "correctedCount": 0,
     "corrected": [],
     "skipped": {},
-    "facts": 202,
+    "facts": 199,
     "cards": 722,
     "write": {
       "status": "ok",
-      "rows": 2636,
-      "new": 1,
+      "rows": 2644,
+      "new": 8,
       "monthsWritten": [
-        "2026-11"
+        "2026-12"
       ]
     }
   },
@@ -12302,7 +13163,7 @@
       "zones": 353
     },
     "events": 99,
-    "occurrences": 4899,
+    "occurrences": 4943,
     "unmatched": {
       "Netflix": 8,
       "Las Vegas Ballpark": 6,
@@ -12318,7 +13179,7 @@
       "Paramount+": 2,
       "Teatro Aldama, México": 2,
       "Teatro Milán, México": 2,
-      "Teatro Tepeyac, México": 2,
+      "Teatro Virginia Fábregas, México": 2,
       "AESSEAL New York Stadium, Rotherham": 1,
       "Adams Park, Wycombe": 1,
       "Au-Rene Theater at the Broward Center, Ft Lauderdale": 1,
@@ -12347,8 +13208,13 @@
     }
   },
   "tombstones": {
-    "thinned": [],
-    "total": 50
+    "thinned": [
+      "world-series-2026",
+      "panteon-rococo-2026",
+      "canelo-vs-mbilli-2026",
+      "nxt-halloween-havoc-2026-2026"
+    ],
+    "total": 54
   },
   "coverage": {
     "automaticSeries": [
@@ -12825,7 +13691,7 @@
     "note": "Cobertura explícita: una fecha editorial sin API no se anuncia como verificada."
   },
   "gaps": {
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-01",
     "minPerCategory": 5,
     "minFacts": 2,
     "categories": [],
@@ -13198,73 +14064,71 @@
     "confirmDates": [],
     "reviewDates": [
       {
-        "id": "hermanos-de-leche-2026",
-        "title": "Hermanos de Leche",
-        "date": "2026-12-05",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "aaa-guerra-de-titanes-2026",
-        "title": "AAA Guerra de Titanes",
-        "date": "2026-12-19",
-        "needs": [
-          "confirmar",
-          "fin"
-        ]
-      },
-      {
-        "id": "penumbral-lunar-eclipse-on-february-2021-2027-2027",
-        "title": "Penumbral Lunar Eclipse on February 20–21, 2027",
-        "date": "2027-02-20",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "fable-2027",
-        "title": "Fable",
-        "date": "2027-02-23",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "jaron-ennis-vs-josh-kelly-2027",
-        "title": "Jaron Ennis vs Josh Kelly",
-        "date": "2027-02-27",
-        "needs": [
-          "confirmar",
-          "fin"
-        ]
-      },
-      {
-        "id": "elimination-chamber-2027-2027",
-        "title": "Elimination Chamber 2027",
-        "date": "2027-02-27",
-        "needs": [
-          "fin"
-        ]
-      },
-      {
-        "id": "actor-awards-2027-2027",
-        "title": "Actor Awards 2027",
-        "date": "2027-02-28",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "mwc-2027",
-        "title": "MWC Barcelona 2027",
+        "id": "gdc-2027-2027",
+        "title": "GDC 2027",
         "date": "2027-03-01",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "emerald-city-comic-con-2027-2027",
+        "title": "Emerald City Comic Con 2027",
+        "date": "2027-03-04",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "spirit-awards-2027-2027",
+        "title": "Spirit Awards 2027",
+        "date": "2027-03-06",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "camilo-2027",
+        "title": "Camilo",
+        "date": "2027-03-06",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "f1-season-2027",
+        "title": "Formula 1 · 2027 Season",
+        "date": "2027-03-07",
+        "needs": [
+          "fuente"
+        ]
+      },
+      {
+        "id": "lollapalooza-argentina-2027-2027",
+        "title": "Lollapalooza Argentina 2027",
+        "date": "2027-03-12",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "vive-latino-2027-2027",
+        "title": "Vive Latino 2027",
+        "date": "2027-03-13",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "oscars-2027",
+        "title": "The Oscars 2027",
+        "date": "2027-03-14",
         "needs": [
           "confirmar"
         ]
       }
     ],
-    "reviewPending": 123,
+    "reviewPending": 122,
     "datesAsked": {
       "a-minecraft-movie-squared-2027": "2026-10-03",
       "a-quiet-place-part-iii-2027": "2026-10-03",
@@ -13296,6 +14160,7 @@
       "caifanes-2026-2": "2026-11-21",
       "call-of-duty-2028": "2026-10-11",
       "call-of-duty-modern-warfare-4-2026": "2026-09-26",
+      "camilo-2027": "2026-12-01",
       "canelo-vs-mbilli-2026": "2026-10-30",
       "castlevania-belmonts-curse-2026": "2026-09-26",
       "ces-2027": "2026-11-06",
@@ -13326,11 +14191,12 @@
       "elden-ring-2028": "2026-10-06",
       "elimination-chamber-2027-2027": "2026-11-30",
       "emanuel-navarrete-vs-o-shaquie-foster-2026": "2026-10-22",
+      "emerald-city-comic-con-2027-2027": "2026-12-01",
       "enjambre-2026": "2026-10-07",
       "enjambre-2026-2": "2026-11-21",
       "eurovision-2027": "2026-10-21",
       "expo-2030-riyadh": "2026-11-23",
-      "f1-season-2027": "2026-11-10",
+      "f1-season-2027": "2026-12-01",
       "fable-2027": "2026-11-30",
       "fast-forever-2028": "2026-10-06",
       "fedora-linux-45-2026": "2026-10-15",
@@ -13344,6 +14210,7 @@
       "frozen-3-2027": "2026-10-05",
       "further-mis-adventures-of-cliff-booth-2026": "2026-11-27",
       "gatto-2027": "2026-09-28",
+      "gdc-2027-2027": "2026-12-01",
       "ghost-market-2028": "2026-11-18",
       "god-of-war-laufey-2027": "2026-11-07",
       "godzilla-minus-zero-2026": "2026-10-27",
@@ -13384,6 +14251,7 @@
       "kirby-and-the-world-beyond-2027": "2026-11-10",
       "leap-day-2028": "2026-10-27",
       "liga-mx-apertura-2026-final": "2026-11-27",
+      "lollapalooza-argentina-2027-2027": "2026-12-01",
       "look-back-2026": "2026-11-13",
       "los-angeles-azules-2026": "2026-10-07",
       "los-angeles-azules-2026-2": "2026-10-08",
@@ -13413,7 +14281,7 @@
       "olympics-brisbane-2032": "2026-11-23",
       "olympics-la-2028": "2026-11-01",
       "oppo-find-x10-series-global-launch-2026": "2026-10-16",
-      "oscars-2027": "2026-11-10",
+      "oscars-2027": "2026-12-01",
       "ozzfest-2027": "2026-11-08",
       "pablo-alboran-2026": "2026-10-07",
       "panteon-rococo-2026": "2026-10-29",
@@ -13446,6 +14314,7 @@
       "sonic-the-hedgehog-4-2027": "2026-09-29",
       "spain-vs-chile-women-2026": "2026-11-20",
       "spider-man-beyond-the-spider-verse-2027": "2026-10-01",
+      "spirit-awards-2027-2027": "2026-12-01",
       "spyro-a-realm-beyond-2027": "2026-11-11",
       "star-wars-starfighter-2027": "2026-10-01",
       "state-of-decay-3-2027": "2026-11-15",
@@ -13486,6 +14355,7 @@
       "ubuntu-27-04-2027": "2026-11-07",
       "uefa-euro-2028": "2026-11-22",
       "venetian-neighborhood-2026": "2026-10-22",
+      "vive-latino-2027-2027": "2026-12-01",
       "wimbledon-2027": "2026-11-14",
       "windows-surface-and-nvidia-rtx-spark-event-2026": "2026-10-02",
       "winter-olympics-2030": "2026-11-23",
@@ -13506,51 +14376,51 @@
   "frescura": {
     "movies": {
       "ultimo": "2026-11-30",
-      "dias": 0,
+      "dias": 1,
       "atrasada": false
     },
     "gaming": {
       "ultimo": "2026-11-30",
-      "dias": 0,
+      "dias": 1,
       "atrasada": false
     },
     "tech": {
       "ultimo": "2026-11-28",
-      "dias": 2,
+      "dias": 3,
       "atrasada": false
     },
     "launches": {
       "ultimo": "2026-11-25",
-      "dias": 5,
+      "dias": 6,
       "atrasada": false
     },
     "space": {
       "ultimo": "2026-11-27",
-      "dias": 3,
+      "dias": 4,
       "atrasada": false
     },
     "culture": {
       "ultimo": "2026-11-28",
-      "dias": 2,
+      "dias": 3,
       "atrasada": false
     },
     "music": {
       "ultimo": "2026-11-29",
-      "dias": 1,
+      "dias": 2,
       "atrasada": false
     },
     "sports": {
       "ultimo": "2026-11-29",
-      "dias": 1,
+      "dias": 2,
       "atrasada": false
     }
   },
   "duplicates": {
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-01",
     "total": 0,
     "items": []
   },
-  "refreshChangedAt": "2026-11-30T23:15:32.128647+00:00",
+  "refreshChangedAt": "2026-12-01T13:20:20.930569+00:00",
   "homeZones": {
     "espn:basketball:1": "America/New_York",
     "espn:basketball:10": "America/Chicago",
@@ -14217,10 +15087,10 @@
     "mlb:baseball:158": "America/Chicago"
   },
   "size": {
-    "eventsJsonBytes": 2448214,
-    "eventsJsonIndentedBytes": 3996167,
+    "eventsJsonBytes": 2474451,
+    "eventsJsonIndentedBytes": 4040480,
     "events": 457,
-    "occurrences": 5141,
+    "occurrences": 5201,
     "limits": {
       "warnMemoryIndented": 4000000,
       "oldWidgetsEstimate": 4900000,
@@ -14236,8 +15106,17 @@
       "name": "eventos/mlb.json",
       "bytes": 704428
     },
-    "warnings": [],
-    "status": "ok"
+    "warnings": [
+      {
+        "file": "events.json",
+        "measure": "indented",
+        "bytes": 4040480,
+        "published": 2474451,
+        "warn": 4000000,
+        "limit": 4900000
+      }
+    ],
+    "status": "warn"
   },
-  "publishedAt": "2026-12-01T03:24:24.706748+00:00"
+  "publishedAt": "2026-12-01T13:21:51.989847+00:00"
 }
