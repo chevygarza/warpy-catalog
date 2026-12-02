@@ -1257,7 +1257,7 @@
 "eventos/computex-2027.json":"085f84a033acdbbde06eb61c692de896492d597eb3c77df42d1209a62f607e10",
 "eventos/conciertos-bogota.json":"72b499fcbeab6bd0772de3f7efa24d7f8de5d8ed62418abf7b12eb7b0c3b6197",
 "eventos/conciertos-buenos-aires.json":"0274c21009c6ae1f4fea5d02d28ed21d2594434a48ece9fc96eedc01064fc238",
-"eventos/conciertos-cdmx.json":"938604ebab1d576dc41fc782b106157cebcb7545d601bdc1a214e47938e7f2de",
+"eventos/conciertos-cdmx.json":"567037590924b62ed6b7f7b3a23cf3e679269140ea0d845d4def57824b7ec558",
 "eventos/conciertos-chicago.json":"fe59d1ddcf284676666f6e447fb7de787da18980a9fdccfcbdf7de7916728cb9",
 "eventos/conciertos-dallas.json":"1a144ebe472df5d26a0eb36a325a0f29395fc347a767d647f0dc36b22fc92039",
 "eventos/conciertos-guadalajara.json":"3efda42a7b455285ca257415c595fb33166894cf9f9210c74cc1d92737db362c",
@@ -1637,7 +1637,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"20553c3d3e9369054780e87d5c4a43f8258baed17fd5e9cac49ad11bf07499e5",
-"ventana.json":"4c64a556fd3845223cfbce6ca1f4d6a158c2788473584df221468153dd09396a"
+"ventana.json":"f9cdfcd89e42f105c36868ee610d272647a15c857a5de3c0de60770521f1c8c0"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2088,4 +2088,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-02","version":436,"window":{"from":"2026-12-01","to":"2026-12-12"}}
+},"updatedAt":"2026-12-02","version":437,"window":{"from":"2026-12-01","to":"2026-12-12"}}
