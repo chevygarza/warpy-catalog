@@ -1271,7 +1271,7 @@
 "eventos/conciertos-los-angeles.json":"09440252caad9b40a3b3d3f8876b89eb4d0f25f4bb5d2dbf7b3403d9d1c44215",
 "eventos/conciertos-miami.json":"ef15e2d69c05868b88c5a71ff4d5ecc0a7fa51fcb02a5f03fe20254291aa13cc",
 "eventos/conciertos-monterrey.json":"dd46c768d561d3a4299653d5f5e33c4e3cb800c182f108cbd29b43a8dece14a2",
-"eventos/conciertos-new-york.json":"4b15aa902924ebf0acb97c44405bb611ea44d29c55aac6dbdbc01eaa3077fbbc",
+"eventos/conciertos-new-york.json":"284b1a401034c246f706dae16bb8ff1a812f41be83ff68fc0d0779cbfbc7d213",
 "eventos/conciertos-phoenix.json":"b180c79a0f23a0dc54e6e8d2ab45f7065389621a50e1af449f0ad1e15a577c6f",
 "eventos/conciertos-rio-de-janeiro.json":"85fd30c02e9db4895450e44c178c0c87c5e4b3bdc6d8bac6ddf7df6d499c37d3",
 "eventos/conciertos-san-antonio.json":"b660c86100236297031872a51560ea7cb5ca1b3aaed5ce102ede426348d42512",
@@ -1643,7 +1643,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"b5351db775b31f3abd3de156a4f440fa55feb15cb504fda1277b374c881d1ccf",
-"ventana.json":"1661049a01325ea6927b232c27fd9f1eaee8a4adf1f54dfa9ed1566b9ad26083"
+"ventana.json":"29260169e9b76d35edf74e10e4dd53b5be5c83d7a0f8b3ee2daec87d16eca9ff"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2086,4 +2086,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-04","version":443,"window":{"from":"2026-12-03","to":"2026-12-14"}}
+},"updatedAt":"2026-12-04","version":444,"window":{"from":"2026-12-03","to":"2026-12-14"}}
