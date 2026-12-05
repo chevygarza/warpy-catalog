@@ -53,6 +53,7 @@
 "blair-witch-2027":"eventos/blair-witch-2027.json",
 "brasileirao":"eventos/brasileirao.json",
 "buen-fin-2026":"eventos/buen-fin-2026.json",
+"c2e2-2027-2027":"eventos/c2e2-2027-2027.json",
 "caifanes-2026":"eventos/caifanes-2026.json",
 "caifanes-2026-2":"eventos/caifanes-2026-2.json",
 "call-of-duty-2028":"eventos/call-of-duty-2028.json",
@@ -1237,6 +1238,7 @@
 "eventos/blair-witch-2027.json":"5abfc3417d0e07cc5d1e4e5eb2a85a6033225cb793d1c649a183b6c7b0843106",
 "eventos/brasileirao.json":"f1aa717a3c5c37524014bd0173676f5d0a7698edf6fc6f8ee5f2f2111f0591c8",
 "eventos/buen-fin-2026.json":"72258ede2b06e2e90f56250577db16c1d881db244d3495b5d16f99f9686d3bcc",
+"eventos/c2e2-2027-2027.json":"04270c6401963c2bafc2d4f01eb90e24250b6773fe822da3edae736371b9c092",
 "eventos/caifanes-2026-2.json":"ae290215c686b01c9057db611c59beee9dbedee8e00055a99d97b28d1f5a2b42",
 "eventos/caifanes-2026.json":"889932ef836682d27b119a70af726f28d84ed2f3df8e026d1c241e260516e3a5",
 "eventos/call-of-duty-2028.json":"df1bebf66c48140fd09a24feaeb13cb32bfe3bbbb53fcd695a5cd1dd1ebf4bb5",
@@ -1645,7 +1647,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"b0f60feb21019ad6c5e4a42a6fa1438479dbed00635a69091cc765bb90a463bb",
-"ventana.json":"8593bafe9cc26102f623228420e6d0ff5b709a1a9a2ae9f36fa9c1072bd5fa48"
+"ventana.json":"b512aabbaf760ba768b9208a492a77f601b5964a345e2e4070d4768c2d17edc8"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2086,4 +2088,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-05","version":448,"window":{"from":"2026-12-04","to":"2026-12-15"}}
+},"updatedAt":"2026-12-05","version":449,"window":{"from":"2026-12-04","to":"2026-12-15"}}
