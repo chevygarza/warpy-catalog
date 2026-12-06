@@ -437,6 +437,7 @@
 "violent-night-2-2026":"eventos/violent-night-2-2026.json",
 "vive-latino-2027-2027":"eventos/vive-latino-2027-2027.json",
 "voltron-2027":"eventos/voltron-2027.json",
+"vought-rising-2027":"eventos/vought-rising-2027.json",
 "warhammer-40-000-dawn-of-war-iv-2026":"eventos/warhammer-40-000-dawn-of-war-iv-2026.json",
 "web-summit-2027-2027":"eventos/web-summit-2027-2027.json",
 "werwulf-2026":"eventos/werwulf-2026.json",
@@ -1622,6 +1623,7 @@
 "eventos/violent-night-2-2026.json":"6245ca8b2e719b9b0d53727d32788deef2c58ef96126d3ea64b963cdd6be98e6",
 "eventos/vive-latino-2027-2027.json":"8356e22c589808b894600d5ddcb1590086e6c4c54c53982195b080ab24b61576",
 "eventos/voltron-2027.json":"db3eac3b3ab8e1dd41de79641bd4a703e93c3c8364e8782d7f95140b19a96b49",
+"eventos/vought-rising-2027.json":"80b227de3361ca446c4fb8ecefecc725a7793b8a88c8aeaadc3347d1c1ded134",
 "eventos/warhammer-40-000-dawn-of-war-iv-2026.json":"efb214e2f11fc723c95d49dc05e46f8deee439e8808f22c23c01911c18f48e84",
 "eventos/web-summit-2027-2027.json":"154fac9a698c71e9554612b2011d9cbb39d4b6df6867bf7931836821ad111786",
 "eventos/werwulf-2026.json":"e45c40927a59b8da624812851a20068037c6ab5c841e1fd02e17ed6013b4372e",
@@ -1647,7 +1649,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"f9a40ed3a5b5847e7a2c087357b5a1c6e36d2675b5e804c7210281067de454b4",
-"ventana.json":"d5237afb4cef229652b4e6bf27a05b9868a9f4e478302155388aab7811271e0f"
+"ventana.json":"740230a71f33d81b6e602e0f4067007a6704c89434bf911ce29865f2f906c0f2"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2088,4 +2090,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-06","version":452,"window":{"from":"2026-12-05","to":"2026-12-16"}}
+},"updatedAt":"2026-12-06","version":453,"window":{"from":"2026-12-05","to":"2026-12-16"}}
