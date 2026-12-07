@@ -355,6 +355,7 @@
 "snoop-2027":"eventos/snoop-2027.json",
 "solar-eclipse-2027":"eventos/solar-eclipse-2027.json",
 "solar-eclipse-2028":"eventos/solar-eclipse-2028.json",
+"sonar-2027-2027":"eventos/sonar-2027-2027.json",
 "sonic-the-hedgehog-4-2027":"eventos/sonic-the-hedgehog-4-2027.json",
 "spaceballs-2-2027":"eventos/spaceballs-2-2027.json",
 "spain-vs-chile-women-2026":"eventos/spain-vs-chile-women-2026.json",
@@ -1543,6 +1544,7 @@
 "eventos/snoop-2027.json":"ce1a3e7efd428cd86e27346ae755f307c56bd39d9008dfecab7180f631ea7522",
 "eventos/solar-eclipse-2027.json":"b9487c7db35d95fd92d9796aece2293e06c2ea5fececd0b159174b8e89dd00bd",
 "eventos/solar-eclipse-2028.json":"dd43b9b64dbb65748c0121c6de89c1844babe307d1854926b1dc3b0d6ae5bb67",
+"eventos/sonar-2027-2027.json":"6f48fb95769806c5c7890ca7fcf89ff0662cf8e4046baca9583c0b8163adbb28",
 "eventos/sonic-the-hedgehog-4-2027.json":"b85c15130ac4984406ce410f56a893b6a4b98ef9cc283728f3862f0edb8fa3fb",
 "eventos/spaceballs-2-2027.json":"17d273e8c64d86eabc725c7e107ae0e2ff6fb5f270b170b10b1da769b31c3289",
 "eventos/spain-vs-chile-women-2026.json":"a4723082f2fcef1225a9f7f8c66e05b50194b86551bd9c75b5608e7192de95b4",
@@ -1653,7 +1655,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"bba398f38d0965fae7417384487b78d41f510c0119e7bda18d43fde769465bd3",
-"ventana.json":"a31ae4f0f05dff6c8e435d3db2b1d91c1b33a037292d6c925565967dadbb6a55"
+"ventana.json":"c1ddc4fe6aa290be92bd0a1957f84959f414aa1b1960d4b78903d761ffa72014"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2094,4 +2096,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-07","version":459,"window":{"from":"2026-12-06","to":"2026-12-17"}}
+},"updatedAt":"2026-12-07","version":460,"window":{"from":"2026-12-06","to":"2026-12-17"}}
