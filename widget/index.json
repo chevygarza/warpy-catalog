@@ -72,6 +72,7 @@
 "christmas-at-the-kringles-2026":"eventos/christmas-at-the-kringles-2026.json",
 "clarissa-2026":"eventos/clarissa-2026.json",
 "clayface-2026":"eventos/clayface-2026.json",
+"clock-tower-2027":"eventos/clock-tower-2027.json",
 "clockwork-revolution-2027":"eventos/clockwork-revolution-2027.json",
 "coachella-2027":"eventos/coachella-2027.json",
 "cocomelon-the-movie-2027":"eventos/cocomelon-the-movie-2027.json",
@@ -1261,6 +1262,7 @@
 "eventos/christmas-at-the-kringles-2026.json":"6f9de3ea7c79ad95442b4463041f4b7ff74f721c98ae650cdb48c950f4a67640",
 "eventos/clarissa-2026.json":"2da106055b8d86d788be978b8f0163aa928186e6392761ee645ced8ca73cbe89",
 "eventos/clayface-2026.json":"04b0da224d5e490030611636d68b712b5d234b0c162c085cc76e527916e61361",
+"eventos/clock-tower-2027.json":"9956238f006dba8563d2205c2eaca0232e4b170c505611f29ced98eccd9b4523",
 "eventos/clockwork-revolution-2027.json":"dca9c201fb95044e89561cee67e7d6f8de81fddc3c96a990afbfc48d5f10410d",
 "eventos/coachella-2027.json":"13f5dde6fda0ab3c5a5801435a8dc1e3c7a8eb4b853332b9956c122818956546",
 "eventos/cocomelon-the-movie-2027.json":"df33815b8f68da540433115671bcd84968bd28a47ac07814b36226a4104e8b08",
@@ -1655,7 +1657,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"bba398f38d0965fae7417384487b78d41f510c0119e7bda18d43fde769465bd3",
-"ventana.json":"c1ddc4fe6aa290be92bd0a1957f84959f414aa1b1960d4b78903d761ffa72014"
+"ventana.json":"ff7fcc08e0b7dd9e119296cb30e8c963e60fd86800744a8b65b05155e7604188"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2096,4 +2098,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-07","version":460,"window":{"from":"2026-12-06","to":"2026-12-17"}}
+},"updatedAt":"2026-12-07","version":461,"window":{"from":"2026-12-06","to":"2026-12-17"}}
