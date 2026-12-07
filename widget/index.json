@@ -192,6 +192,7 @@
 "grito-independencia-2026":"eventos/grito-independencia-2026.json",
 "gta-vi":"eventos/gta-vi.json",
 "guadalajara-book-fair-2026-2026":"eventos/guadalajara-book-fair-2026-2026.json",
+"guadalajara-book-fair-2027-2027":"eventos/guadalajara-book-fair-2027-2027.json",
 "guadalupe-reyes-2026":"eventos/guadalupe-reyes-2026.json",
 "gundam-rogue-orbit-2027":"eventos/gundam-rogue-orbit-2027.json",
 "halley-2061":"eventos/halley-2061.json",
@@ -1379,6 +1380,7 @@
 "eventos/grito-independencia-2026.json":"d793f79568fa56ca6755a438bbb6b05c41b103a92161e9750fffb860372c9d5f",
 "eventos/gta-vi.json":"77c4443de77906043cdfc34eca03740c95e30fbff427541ae29f64e7b4887777",
 "eventos/guadalajara-book-fair-2026-2026.json":"80aa62c025be7fccbcbcad6243c8ca1077a52d5d3426a2daa8906408ea4736a6",
+"eventos/guadalajara-book-fair-2027-2027.json":"f44df073fd566965f846efc7d6a6ca668cbe2d8110bce152cf39e12424cc7126",
 "eventos/guadalupe-reyes-2026.json":"7b70db5a5dda9ef39c501e2708c09972ae4856ad9fce08be7eeb1e3fbdc82ac1",
 "eventos/gundam-rogue-orbit-2027.json":"7da32674e49b395aff0f3e64135b697647d878cc340bb2d4a456981240ea6610",
 "eventos/halley-2061.json":"b855f3afdf22ee8590244db39fae5ca729be1ad8dcb6dbf387dabedca0aa3841",
@@ -1651,7 +1653,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"bba398f38d0965fae7417384487b78d41f510c0119e7bda18d43fde769465bd3",
-"ventana.json":"ef2e205605609b6e53616374afb6ce988c81db6fac54a443d7c47556da9faa6d"
+"ventana.json":"a31ae4f0f05dff6c8e435d3db2b1d91c1b33a037292d6c925565967dadbb6a55"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2092,4 +2094,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-07","version":458,"window":{"from":"2026-12-06","to":"2026-12-17"}}
+},"updatedAt":"2026-12-07","version":459,"window":{"from":"2026-12-06","to":"2026-12-17"}}
