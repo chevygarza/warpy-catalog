@@ -1285,7 +1285,7 @@
 "eventos/conciertos-phoenix.json":"c08c702ac0641b9232c76793f47780366389853be39a897edffc8538efe7a30d",
 "eventos/conciertos-rio-de-janeiro.json":"5571aa3db0ce0c08bdc17e30f7044c378453f68c75ac38d44c326ff4434a208b",
 "eventos/conciertos-san-antonio.json":"b660c86100236297031872a51560ea7cb5ca1b3aaed5ce102ede426348d42512",
-"eventos/conciertos-santiago-cl.json":"c4bb22564e4a096bb19c8277a4e3cd27ed9b714ada545e386be09f039b761cc0",
+"eventos/conciertos-santiago-cl.json":"8d8ca9cbd9abc9e5686e560a3d7e61398ed0a3d3645c07a429a55ebad373189b",
 "eventos/conciertos-sao-paulo.json":"a6ddc34400f1c4437e321f49d52c1f0b7383d232ebf28d294522e53fbf1935b3",
 "eventos/conciertos-tijuana.json":"3fc21471fe3734517b0709551ab784b858dfd750082d55f91bd744fbf3a25d7e",
 "eventos/conference-league.json":"d7b0a6db2bce100ec08fa4387832a616b263b11b03b3cc1ac73cbf036feee1ce",
@@ -1659,7 +1659,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"8a57e86d962868e7836c09604825dea9a7355d2c62e7d8227cb9d777ada53163",
-"ventana.json":"73f92175106e034240f4a9b33046090dfec811401014eaa0ea3dd808f7719056"
+"ventana.json":"701eb9b069c1185b2f4b053fdc62ccb095e8f50579d86ba4eb8a43d53e6b74e9"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2100,4 +2100,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-08","version":463,"window":{"from":"2026-12-07","to":"2026-12-18"}}
+},"updatedAt":"2026-12-08","version":464,"window":{"from":"2026-12-07","to":"2026-12-18"}}
