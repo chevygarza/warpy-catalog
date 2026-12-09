@@ -381,6 +381,7 @@
 "tesla-roadster-2026":"eventos/tesla-roadster-2026.json",
 "thanksgiving-2026":"eventos/thanksgiving-2026.json",
 "the-apothecary-diaries-the-false-imperial-brother-2027":"eventos/the-apothecary-diaries-the-false-imperial-brother-2027.json",
+"the-apothecary-diaries-the-late-lady-s-treasure-2027":"eventos/the-apothecary-diaries-the-late-lady-s-treasure-2027.json",
 "the-batman-part-ii":"eventos/the-batman-part-ii.json",
 "the-beatles-2028":"eventos/the-beatles-2028.json",
 "the-beekeeper-2-2027":"eventos/the-beekeeper-2-2027.json",
@@ -1591,6 +1592,7 @@
 "eventos/tesla-roadster-2026.json":"a0186cbc6e0a464b5f01c2d41ba28e8b71a77ebda1fd3e971f4266e9797e90a4",
 "eventos/thanksgiving-2026.json":"5c6b38151b3d04c0ea96fa2aa03c6d3c79957e32fec70285ebbaa133aab80ae1",
 "eventos/the-apothecary-diaries-the-false-imperial-brother-2027.json":"da59091e091cfd1fc9ceec3610ed7937702719ffea78adae6a62f25e9b396ba7",
+"eventos/the-apothecary-diaries-the-late-lady-s-treasure-2027.json":"888c5484faa5b412f5602b3852325b7bdf1e0f6342c329bd889db7f29094a257",
 "eventos/the-batman-part-ii.json":"269ad9b5aec9dff5c85d83e9951419ac2563c879e20acfc68b2bf46cbbddc894",
 "eventos/the-beatles-2028.json":"25fb4a64cab7c089540f4b40533273af7118de62084dd359fbac6083cb60e9fb",
 "eventos/the-beekeeper-2-2027.json":"eb5e9cee6e04bbe374f1f6a636bc1f314caef42277fa77c00aab9fccad144bb8",
@@ -1680,7 +1682,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"87c93ee7739b59b1d68290b06a76cb9300051026f7d6aa475f33068bf00c7869",
-"ventana.json":"d9a77bc4148b72a86b5fcc21a96e01fc4997982a2162a56074d2dcbdcea01550"
+"ventana.json":"645bcc4bc01667a938aeb38a26e93c858c0cf6822c668b1fa4938cf22da8ef66"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2145,4 +2147,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-09","version":477,"window":{"from":"2026-12-08","to":"2026-12-19"}}
+},"updatedAt":"2026-12-09","version":478,"window":{"from":"2026-12-08","to":"2026-12-19"}}
