@@ -18,6 +18,7 @@
 "aguinaldo-2026":"eventos/aguinaldo-2026.json",
 "air-jordan-11-space-jam-2026":"eventos/air-jordan-11-space-jam-2026.json",
 "aitana-2026":"eventos/aitana-2026.json",
+"alejandra-guzman-2026":"eventos/alejandra-guzman-2026.json",
 "alejandro-sanz-2026":"eventos/alejandro-sanz-2026.json",
 "alone-at-dawn-2027":"eventos/alone-at-dawn-2027.json",
 "amanda-serrano-vs-skye-falzon-2027":"eventos/amanda-serrano-vs-skye-falzon-2027.json",
@@ -1230,6 +1231,7 @@
 "eventos/aguinaldo-2026.json":"1e30df343662fbc67c180f23db74d68b763665a4758e9cf3b24b25de1a13852c",
 "eventos/air-jordan-11-space-jam-2026.json":"40b3bbbdcb2501413bbc9af435b71edc04408e5e7418650386a7e1f8868928c2",
 "eventos/aitana-2026.json":"1ffd2b54abe0c09e80724400ec03bb9e46333605497c6117d7b407541933741a",
+"eventos/alejandra-guzman-2026.json":"abb9823bf76bbe58633d662cc3665e4055a328d65cb59b3d30b759d153d9f707",
 "eventos/alejandro-sanz-2026.json":"c8d0fd152a1b2e14d3c22817f63795b344b742618ce41b1344d8cb912d1c8c31",
 "eventos/alone-at-dawn-2027.json":"020dd238369ba22382f6394651c43c8a7d6be832aec1d04d8725103f500f8469",
 "eventos/amanda-serrano-vs-skye-falzon-2027.json":"17176b2aff6c1d8a2633fd3ea1629b718afa9e064810b41943a87cfb9738fee0",
@@ -1684,7 +1686,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"87c93ee7739b59b1d68290b06a76cb9300051026f7d6aa475f33068bf00c7869",
-"ventana.json":"2fcacd7039132127039314907e0436d30a564d5392cef46f119db516d5faf9fd"
+"ventana.json":"0f8c01fee926c44c194d4bb9a9c8218ead6c053bece960ab4864ac9594de6289"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2149,4 +2151,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-09","version":479,"window":{"from":"2026-12-08","to":"2026-12-19"}}
+},"updatedAt":"2026-12-09","version":480,"window":{"from":"2026-12-08","to":"2026-12-19"}}
