@@ -174,6 +174,7 @@
 "friendship-party-bus-2027":"eventos/friendship-party-bus-2027.json",
 "frozen-3-2027":"eventos/frozen-3-2027.json",
 "fuerza-regida-2027":"eventos/fuerza-regida-2027.json",
+"fuerza-regida-2027-2":"eventos/fuerza-regida-2027-2.json",
 "further-mis-adventures-of-cliff-booth-2026":"eventos/further-mis-adventures-of-cliff-booth-2026.json",
 "gamescom-2027-2027":"eventos/gamescom-2027-2027.json",
 "gatto-2027":"eventos/gatto-2027.json",
@@ -1386,6 +1387,7 @@
 "eventos/forza-horizon-6-2027.json":"4a0aeaa1fc5e04f607664e672149f568ae5634c58cea5a6b5f75f181eeb22363",
 "eventos/friendship-party-bus-2027.json":"1e41703c2b4231075f76a2eea0572efd8968183b9546f3690071a7a1098b6ed1",
 "eventos/frozen-3-2027.json":"d33123a198d8c2af816c259bf612630e69331c0413ecdcc16687fa1c72cc96ca",
+"eventos/fuerza-regida-2027-2.json":"8d4b649892d167196205647f96dbd6591e27a4ff06bebeb3dd2439584cd5c6e7",
 "eventos/fuerza-regida-2027.json":"0e8bd665c5dcdb824528ca665bc52cf071927792abf1fe5627a063c9747811cd",
 "eventos/further-mis-adventures-of-cliff-booth-2026.json":"dcbc2c200b2d6957c7bf811f53287e9b16614759ffdd0ddca51e77365a78d96a",
 "eventos/gamescom-2027-2027.json":"a0c252c22fa1d565052721d4db0597569940ac5e79566577cacfd1e0aa914a58",
@@ -1686,7 +1688,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"87c93ee7739b59b1d68290b06a76cb9300051026f7d6aa475f33068bf00c7869",
-"ventana.json":"0f8c01fee926c44c194d4bb9a9c8218ead6c053bece960ab4864ac9594de6289"
+"ventana.json":"703a5e90bf3f310f80474677188f9735221da4fe656a06adcf19f4f2aca95984"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2151,4 +2153,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-09","version":480,"window":{"from":"2026-12-08","to":"2026-12-19"}}
+},"updatedAt":"2026-12-09","version":481,"window":{"from":"2026-12-08","to":"2026-12-19"}}
