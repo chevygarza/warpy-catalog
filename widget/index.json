@@ -437,6 +437,7 @@
 "ultra-miami-2027-2027":"eventos/ultra-miami-2027-2027.json",
 "until-dawn-2-2027":"eventos/until-dawn-2-2027.json",
 "valentines-2027":"eventos/valentines-2027.json",
+"vans-warped-tour-mexico-2027-2027":"eventos/vans-warped-tour-mexico-2027-2027.json",
 "venetian-neighborhood-2026":"eventos/venetian-neighborhood-2026.json",
 "venice-film-festival-2027-2027":"eventos/venice-film-festival-2027-2027.json",
 "veterans-day-2026":"eventos/veterans-day-2026.json",
@@ -1646,6 +1647,7 @@
 "eventos/ultra-miami-2027-2027.json":"f55efeeca0e67f43604af09a4e45842c43287743f8671affed6b352679ce5954",
 "eventos/until-dawn-2-2027.json":"e1b7bb717bcfe37af62bd9d6496cc7a76c791df92d60d47c8e702226a4cba558",
 "eventos/valentines-2027.json":"8996b0021b4405738a065441d044f9fcde5681d70c3eeeca4af7142a3272635d",
+"eventos/vans-warped-tour-mexico-2027-2027.json":"4bc6675fc2eb491127f95548415f28a05d08c7b37b460a7d77f8fbcda73d03b0",
 "eventos/venetian-neighborhood-2026.json":"1e98e7f57dd9396255efe8d72523b769aec4a02423ee87a802c53dd99760cc8d",
 "eventos/venice-film-festival-2027-2027.json":"f1fa7c64a3a9cea27c3d2cd7ad41152eed10657475a4c3a574ee0135538755f8",
 "eventos/veterans-day-2026.json":"eb619ef7360e6bc9baa029cdbdc55e7af51bc8de68c8e16582991362a42f109c",
@@ -1678,7 +1680,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"5d39b15730be65cc94440b302f5ba65b53916ce81227e1d1522dc7d0c6dd64fd",
-"ventana.json":"86c0faaf98da094e2c33cbe3b09b752e5d54e14a3508a9126ba1a2ce52bd96d1"
+"ventana.json":"331941cd2ea8b279d8c56f41664fb44693951571a4bc941bb4af9152c0da56fd"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2143,4 +2145,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-09","version":474,"window":{"from":"2026-12-08","to":"2026-12-19"}}
+},"updatedAt":"2026-12-09","version":475,"window":{"from":"2026-12-08","to":"2026-12-19"}}
