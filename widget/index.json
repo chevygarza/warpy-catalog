@@ -1459,7 +1459,7 @@
 "eventos/leonids-2026.json":"a495e690b70843f44a76cd8219db985f21fa0f56b48118f3146fe2a29880fd11",
 "eventos/liga-argentina.json":"7e45d36f2967052e3c0290c234cf4174c28cd2bf1c3b66c65f5acee7f33624e1",
 "eventos/liga-expansion.json":"f3cd05ac57bcce2cf51089f3f32988601625e20bb79ebb2e0f401a43543cfd6b",
-"eventos/liga-mx-apertura-2026-final.json":"00fac00c7847b1923404e09ace37f34a8e03b515bf3a33b480db1d2336a47198",
+"eventos/liga-mx-apertura-2026-final.json":"7f5bb0f998d4ce8c313e9f55abbd72ab5f5d034bbb9a91b6edc4b19c84063277",
 "eventos/liga-mx.json":"ddd156217e4f19076e2c339c98bc1040f9d8390bdb6142b4d2ddfdf813eafd54",
 "eventos/lilo-and-stitch-2-2028.json":"2abc9beec6de48019062239217cbea9a5a16e362a6b24b8ff16b3c3631bcd448",
 "eventos/lmb.json":"44e971825c47e5c9232d5afca6455bd36575871251bb96292d18e28db34e3e6d",
@@ -1690,7 +1690,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"87c93ee7739b59b1d68290b06a76cb9300051026f7d6aa475f33068bf00c7869",
-"ventana.json":"e7275642c11443b754bf251c750ee63c105e03aa120229023a0769ca9542c2d8"
+"ventana.json":"b5afb3f7f3a39eb4a7ba3171787d5c8ed04b616ae32d7027a2de5b5043faed67"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2155,4 +2155,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-09","version":482,"window":{"from":"2026-12-08","to":"2026-12-19"}}
+},"updatedAt":"2026-12-09","version":483,"window":{"from":"2026-12-08","to":"2026-12-19"}}
