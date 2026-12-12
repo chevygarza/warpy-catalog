@@ -251,6 +251,7 @@
 "lmb":"eventos/lmb.json",
 "lollapalooza-argentina-2027-2027":"eventos/lollapalooza-argentina-2027-2027.json",
 "look-back-2026":"eventos/look-back-2026.json",
+"lords-of-the-fallen-ii-2027":"eventos/lords-of-the-fallen-ii-2027.json",
 "los-angeles-azules-2026":"eventos/los-angeles-azules-2026.json",
 "los-angeles-azules-2026-2":"eventos/los-angeles-azules-2026-2.json",
 "lotr-the-hunt-for-gollum-2027":"eventos/lotr-the-hunt-for-gollum-2027.json",
@@ -1467,6 +1468,7 @@
 "eventos/lmb.json":"67aa8997bfd874a4a6531ec3b565cdb1f1294300674465b737289e0f4d6031eb",
 "eventos/lollapalooza-argentina-2027-2027.json":"60f3c5f4ec7b52157704bc9c03ae857bff084b019b9c58ddf1a15e8dffd91838",
 "eventos/look-back-2026.json":"619875694fd27b17f3dae849e7505f40b87cb03dc29af6502bcfd2f9085a64bc",
+"eventos/lords-of-the-fallen-ii-2027.json":"086f5555e4f4461ab2536bac9493295b0c2c05f102aad11b0d6b5379ae207ffc",
 "eventos/los-angeles-azules-2026-2.json":"2235c054029511b76352718680f9745b308efbd58757f5e2eb6dc8f373ff6ce4",
 "eventos/los-angeles-azules-2026.json":"bcab342aba47c56644c1714a3759a7e2039e3cf16bd6f33156f7573544586891",
 "eventos/lotr-the-hunt-for-gollum-2027.json":"143a4c2615f0c7af4e8c8947523284bb9cd22185be21d4b364207d263a85dd2b",
@@ -1692,7 +1694,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"00e6607a42ba1c56e379be47c5fe5c547aef13fcafa2d72b160249aabe37b56a",
-"ventana.json":"1cecbc0885d820ae2ff49ff8e6330a2c38e9cf2d762d3763ed96699d670c2055"
+"ventana.json":"4c1356ae0ccf5963399b9dafc302e1416d942d05df6e2fafc4a5fca88abbbd85"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2172,4 +2174,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-12","version":494,"window":{"from":"2026-12-11","to":"2026-12-22"}}
+},"updatedAt":"2026-12-12","version":495,"window":{"from":"2026-12-11","to":"2026-12-22"}}
