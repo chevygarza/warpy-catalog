@@ -369,6 +369,7 @@
 "spain-vs-chile-women-2026":"eventos/spain-vs-chile-women-2026.json",
 "spider-man-beyond-the-spider-verse-2027":"eventos/spider-man-beyond-the-spider-verse-2027.json",
 "spirit-awards-2027-2027":"eventos/spirit-awards-2027-2027.json",
+"spring-equinox-2027-2027":"eventos/spring-equinox-2027-2027.json",
 "spyro-a-realm-beyond-2027":"eventos/spyro-a-realm-beyond-2027.json",
 "star-wars-50th-anniversary-sets-2027":"eventos/star-wars-50th-anniversary-sets-2027.json",
 "star-wars-celebration-2027-2027":"eventos/star-wars-celebration-2027-2027.json",
@@ -1587,6 +1588,7 @@
 "eventos/spain-vs-chile-women-2026.json":"a4723082f2fcef1225a9f7f8c66e05b50194b86551bd9c75b5608e7192de95b4",
 "eventos/spider-man-beyond-the-spider-verse-2027.json":"4920b870110442de335d829445bfe5441b2ea4e063fc8ba296aec75a194516de",
 "eventos/spirit-awards-2027-2027.json":"37cec930c0de12a2bc9ce95323047d71f0588dc29acbd4139b402a2b911906b2",
+"eventos/spring-equinox-2027-2027.json":"b137d925576ae9a289b06cc5129713bfeafd1cb166e9f234423d5085f7b0c340",
 "eventos/spyro-a-realm-beyond-2027.json":"85ad31bd7893b94cac59ac74e419ed7cd55ea3a068b6ac34ff7df33ddc149119",
 "eventos/star-wars-50th-anniversary-sets-2027.json":"93e3545e8eb7be249d63c844b0857ea6d766bac246d7e0d515c9370dd999a342",
 "eventos/star-wars-celebration-2027-2027.json":"79bbdf3fe041b27c53a9c3590c8aa3e58351904837edd509ec96c030bfad2ccc",
@@ -1696,7 +1698,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"00e6607a42ba1c56e379be47c5fe5c547aef13fcafa2d72b160249aabe37b56a",
-"ventana.json":"106b6dee547683a758207cd5721c463a15a1295fda5cab355a29423e4b53d3c8"
+"ventana.json":"2dd47da824069cc97b4f11518ad73264d4dc7fa2ecc1440eb5551cd774facb34"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2176,4 +2178,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-12","version":498,"window":{"from":"2026-12-11","to":"2026-12-22"}}
+},"updatedAt":"2026-12-12","version":499,"window":{"from":"2026-12-11","to":"2026-12-22"}}
