@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+  "checkedAt": "2026-12-12T13:09:29.005291+00:00",
   "status": "degraded",
   "sources": {
     "f1": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "temporada terminada (23 partidos pasados; sigue resoluble)",
       "primaryVerified": true,
@@ -13,9 +13,9 @@
       "overrideDecisions": []
     },
     "mlb": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -25,9 +25,9 @@
       "overrideDecisions": []
     },
     "lmb": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -35,9 +35,9 @@
       "overrideDecisions": []
     },
     "nfl": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -45,9 +45,9 @@
       "overrideDecisions": []
     },
     "nba": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -55,9 +55,9 @@
       "overrideDecisions": []
     },
     "liga-mx": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [
         "anuncio ap2026-cuartos-toluca-atlas-ida: pasó su día (2026-11-25) sin que ESPN lo listara; se quita",
         "anuncio ap2026-cuartos-rayados-america-ida: pasó su día (2026-11-25) sin que ESPN lo listara; se quita",
@@ -78,9 +78,9 @@
       "overrideDecisions": []
     },
     "la-liga": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -88,9 +88,9 @@
       "overrideDecisions": []
     },
     "premier-league": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -98,9 +98,9 @@
       "overrideDecisions": []
     },
     "champions-league": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -108,9 +108,9 @@
       "overrideDecisions": []
     },
     "mls": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -130,14 +130,14 @@
             "time": "19:00"
           },
           "since": "2026-12-11",
-          "ready": false
+          "ready": true
         }
       ]
     },
     "leagues-cup": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -145,9 +145,9 @@
       "overrideDecisions": []
     },
     "concachampions": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -155,9 +155,9 @@
       "overrideDecisions": []
     },
     "copa-del-rey": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -165,9 +165,9 @@
       "overrideDecisions": []
     },
     "supercopa-espana": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -175,9 +175,9 @@
       "overrideDecisions": []
     },
     "uefa-super-cup": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -185,9 +185,9 @@
       "overrideDecisions": []
     },
     "campeones-cup": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -195,9 +195,9 @@
       "overrideDecisions": []
     },
     "campeon-de-campeones": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -205,9 +205,9 @@
       "overrideDecisions": []
     },
     "carabao-cup": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -215,9 +215,9 @@
       "overrideDecisions": []
     },
     "europa-league": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -225,9 +225,9 @@
       "overrideDecisions": []
     },
     "fa-cup": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -235,9 +235,9 @@
       "overrideDecisions": []
     },
     "club-world-cup": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -245,9 +245,9 @@
       "overrideDecisions": []
     },
     "selecciones": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [
         "anuncio nl-2026-cuartos-jam-mex-ida: pasó su día (2026-11-14) sin que ESPN lo listara; se quita",
         "anuncio nl-2026-cuartos-mex-jam-vuelta: pasó su día (2026-11-17) sin que ESPN lo listara; se quita"
@@ -258,9 +258,9 @@
       "overrideDecisions": []
     },
     "conciertos-monterrey": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -268,9 +268,9 @@
       "overrideDecisions": []
     },
     "conciertos-cdmx": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -278,9 +278,9 @@
       "overrideDecisions": []
     },
     "conciertos-guadalajara": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -288,9 +288,9 @@
       "overrideDecisions": []
     },
     "conciertos-tijuana": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -298,9 +298,9 @@
       "overrideDecisions": []
     },
     "conciertos-los-angeles": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -308,9 +308,9 @@
       "overrideDecisions": []
     },
     "conciertos-houston": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -318,9 +318,9 @@
       "overrideDecisions": []
     },
     "conciertos-dallas": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -328,9 +328,9 @@
       "overrideDecisions": []
     },
     "conciertos-chicago": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -338,9 +338,9 @@
       "overrideDecisions": []
     },
     "conciertos-miami": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -348,9 +348,9 @@
       "overrideDecisions": []
     },
     "conciertos-new-york": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -358,9 +358,9 @@
       "overrideDecisions": []
     },
     "conciertos-phoenix": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -368,9 +368,9 @@
       "overrideDecisions": []
     },
     "conciertos-san-antonio": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -378,9 +378,9 @@
       "overrideDecisions": []
     },
     "cultura-monterrey": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -388,9 +388,9 @@
       "overrideDecisions": []
     },
     "cultura-cdmx": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -398,9 +398,9 @@
       "overrideDecisions": []
     },
     "cultura-guadalajara": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -408,9 +408,9 @@
       "overrideDecisions": []
     },
     "cultura-tijuana": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -418,9 +418,9 @@
       "overrideDecisions": []
     },
     "cultura-eeuu": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -428,9 +428,9 @@
       "overrideDecisions": []
     },
     "conciertos-buenos-aires": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -438,9 +438,9 @@
       "overrideDecisions": []
     },
     "conciertos-sao-paulo": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -448,9 +448,9 @@
       "overrideDecisions": []
     },
     "conciertos-rio-de-janeiro": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -458,9 +458,9 @@
       "overrideDecisions": []
     },
     "conciertos-santiago-cl": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -468,9 +468,9 @@
       "overrideDecisions": []
     },
     "conciertos-bogota": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -478,9 +478,9 @@
       "overrideDecisions": []
     },
     "conciertos-lima": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -488,9 +488,9 @@
       "overrideDecisions": []
     },
     "series-estrenos": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -498,9 +498,9 @@
       "overrideDecisions": []
     },
     "anime-estrenos": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [
         "AniList: Shangri-La Frontier Season 3 dice 2027-01-10 pero su episodio 1 es el 2027-01-17; gana el horario"
       ],
@@ -510,9 +510,9 @@
       "overrideDecisions": []
     },
     "ufc": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -520,9 +520,9 @@
       "overrideDecisions": []
     },
     "asuetos-mexico": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [
         "Nager.Date no coincide el 2027-04-30; gana la ley",
         "Nager.Date no coincide el 2027-05-01; gana la ley",
@@ -534,9 +534,9 @@
       "overrideDecisions": []
     },
     "feriados-eeuu": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -544,9 +544,9 @@
       "overrideDecisions": []
     },
     "reportes-trimestrales": {
-      "checkedAt": "2026-12-11T23:09:36.538219+00:00",
+      "checkedAt": "2026-12-12T13:09:29.005291+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T23:09:36.538219+00:00",
+      "lastSuccessAt": "2026-12-12T13:09:29.005291+00:00",
       "warnings": [
         "sin reporte en el horizonte: AMX, AMZN, FMX, KO, MCD, MELI, NVDA, SONY, SPOT, WMT"
       ],
@@ -565,31 +565,31 @@
     }
   ],
   "cadenceHours": 12,
-  "catalogVersion": 491,
+  "catalogVersion": 492,
   "espn": {
-    "requests": 25,
-    "empty": 0,
-    "skipped": 162,
-    "carried": 11,
+    "requests": 108,
+    "empty": 76,
+    "skipped": 85,
+    "carried": 5,
     "budget": 200,
     "cap": 150,
     "blocked": null,
     "blockedRuns": 0,
     "months": {
       "basketball/nba|2026-12": {
-        "at": "2026-12-11T23:09:46.387757+00:00",
+        "at": "2026-12-12T13:09:36.838327+00:00",
         "n": 203
       },
       "basketball/nba|2027-01": {
-        "at": "2026-12-11T23:09:47.591632+00:00",
+        "at": "2026-12-12T13:09:37.545477+00:00",
         "n": 236
       },
       "basketball/nba|2027-02": {
-        "at": "2026-12-11T13:09:53.284601+00:00",
+        "at": "2026-12-12T13:09:38.725662+00:00",
         "n": 169
       },
       "basketball/nba|2027-03": {
-        "at": "2026-12-11T13:09:54.132685+00:00",
+        "at": "2026-12-12T13:09:39.498461+00:00",
         "n": 232
       },
       "basketball/nba|2027-04": {
@@ -605,23 +605,23 @@
         "n": 0
       },
       "football/nfl|2026-12": {
-        "at": "2026-12-11T23:09:42.117718+00:00",
+        "at": "2026-12-12T13:09:33.286542+00:00",
         "n": 62
       },
       "football/nfl|2027-01": {
-        "at": "2026-12-11T23:09:43.117221+00:00",
+        "at": "2026-12-12T13:09:34.040447+00:00",
         "n": 43
       },
       "football/nfl|2027-02": {
-        "at": "2026-12-11T23:09:44.211813+00:00",
+        "at": "2026-12-12T13:09:34.914768+00:00",
         "n": 1
       },
       "soccer/afc.asian.cup|2026-12": {
-        "at": "2026-12-11T13:11:07.535153+00:00",
+        "at": "2026-12-12T13:11:13.595198+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2027-01": {
-        "at": "2026-12-11T23:10:21.806743+00:00",
+        "at": "2026-12-12T13:11:14.548023+00:00",
         "n": 40
       },
       "soccer/afc.asian.cup|2027-02": {
@@ -629,7 +629,7 @@
         "n": 0
       },
       "soccer/afc.asian.cup|2027-03": {
-        "at": "2026-12-05T13:12:04.753786+00:00",
+        "at": "2026-12-12T13:11:15.087400+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2027-04": {
@@ -637,19 +637,19 @@
         "n": 0
       },
       "soccer/afc.cupq|2026-12": {
-        "at": "2026-12-11T13:11:10.213952+00:00",
+        "at": "2026-12-12T13:11:15.551564+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-01": {
-        "at": "2026-12-11T13:11:10.809901+00:00",
+        "at": "2026-12-12T13:11:16.350886+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-02": {
-        "at": "2026-12-05T13:12:08.092943+00:00",
+        "at": "2026-12-12T13:11:17.337341+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-03": {
-        "at": "2026-12-05T13:12:09.174795+00:00",
+        "at": "2026-12-12T13:11:18.122002+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-04": {
@@ -657,19 +657,19 @@
         "n": 0
       },
       "soccer/caf.nations_qual|2026-12": {
-        "at": "2026-12-11T13:11:03.853789+00:00",
+        "at": "2026-12-12T13:11:10.790434+00:00",
         "n": 0
       },
       "soccer/caf.nations_qual|2027-01": {
-        "at": "2026-12-11T13:11:05.336236+00:00",
+        "at": "2026-12-12T13:11:11.892324+00:00",
         "n": 0
       },
       "soccer/caf.nations_qual|2027-02": {
-        "at": "2026-12-05T13:12:00.697711+00:00",
+        "at": "2026-12-12T13:11:12.520672+00:00",
         "n": 0
       },
       "soccer/caf.nations_qual|2027-03": {
-        "at": "2026-12-11T23:10:20.585428+00:00",
+        "at": "2026-12-12T13:11:13.122573+00:00",
         "n": 48
       },
       "soccer/caf.nations_qual|2027-04": {
@@ -677,19 +677,19 @@
         "n": 0
       },
       "soccer/caf.nations|2026-12": {
-        "at": "2026-12-11T13:11:02.513811+00:00",
+        "at": "2026-12-12T13:11:07.661296+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-01": {
-        "at": "2026-12-11T13:11:03.175151+00:00",
+        "at": "2026-12-12T13:11:08.510076+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-02": {
-        "at": "2026-12-05T13:11:57.151903+00:00",
+        "at": "2026-12-12T13:11:09.338630+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-03": {
-        "at": "2026-12-05T13:11:57.760012+00:00",
+        "at": "2026-12-12T13:11:09.874146+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-04": {
@@ -697,11 +697,11 @@
         "n": 0
       },
       "soccer/campeones.cup|2026-12": {
-        "at": "2026-12-11T13:10:21.894314+00:00",
+        "at": "2026-12-12T13:10:06.641073+00:00",
         "n": 0
       },
       "soccer/campeones.cup|2027-01": {
-        "at": "2026-12-11T13:10:22.776745+00:00",
+        "at": "2026-12-12T13:10:07.591898+00:00",
         "n": 0
       },
       "soccer/campeones.cup|2027-02": {
@@ -741,11 +741,11 @@
         "n": 0
       },
       "soccer/concacaf.champions|2026-12": {
-        "at": "2026-12-11T13:10:11.523006+00:00",
+        "at": "2026-12-12T13:09:57.005109+00:00",
         "n": 0
       },
       "soccer/concacaf.champions|2027-01": {
-        "at": "2026-12-11T13:10:12.403672+00:00",
+        "at": "2026-12-12T13:09:58.134991+00:00",
         "n": 0
       },
       "soccer/concacaf.champions|2027-02": {
@@ -769,19 +769,19 @@
         "n": 0
       },
       "soccer/concacaf.gold|2026-12": {
-        "at": "2026-12-11T13:10:54.509237+00:00",
+        "at": "2026-12-12T13:10:53.596841+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-01": {
-        "at": "2026-12-11T13:10:55.712858+00:00",
+        "at": "2026-12-12T13:10:54.582544+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-02": {
-        "at": "2026-12-05T13:11:39.590563+00:00",
+        "at": "2026-12-12T13:10:55.201778+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-03": {
-        "at": "2026-12-05T13:11:40.347623+00:00",
+        "at": "2026-12-12T13:10:56.276301+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-04": {
@@ -789,11 +789,11 @@
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2026-12": {
-        "at": "2026-12-11T13:10:09.087011+00:00",
+        "at": "2026-12-12T13:09:55.228791+00:00",
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2027-01": {
-        "at": "2026-12-11T13:10:09.955133+00:00",
+        "at": "2026-12-12T13:09:55.786712+00:00",
         "n": 0
       },
       "soccer/concacaf.leagues.cup|2027-02": {
@@ -829,19 +829,19 @@
         "n": 0
       },
       "soccer/concacaf.nations.league|2026-12": {
-        "at": "2026-12-11T13:10:41.180442+00:00",
+        "at": "2026-12-12T13:10:28.890529+00:00",
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-01": {
-        "at": "2026-12-11T13:10:42.239006+00:00",
+        "at": "2026-12-12T13:10:29.533740+00:00",
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-02": {
-        "at": "2026-12-05T13:11:08.606266+00:00",
+        "at": "2026-12-12T13:10:30.442957+00:00",
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-03": {
-        "at": "2026-12-11T23:10:19.665640+00:00",
+        "at": "2026-12-12T13:10:31.308119+00:00",
         "n": 6
       },
       "soccer/concacaf.nations.league|2027-04": {
@@ -849,19 +849,19 @@
         "n": 0
       },
       "soccer/conmebol.america|2026-12": {
-        "at": "2026-12-11T13:10:56.789582+00:00",
+        "at": "2026-12-12T13:10:56.910120+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-01": {
-        "at": "2026-12-11T13:10:57.613194+00:00",
+        "at": "2026-12-12T13:10:58.073774+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-02": {
-        "at": "2026-12-05T13:11:43.250777+00:00",
+        "at": "2026-12-12T13:10:59.159008+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-03": {
-        "at": "2026-12-05T13:11:44.356477+00:00",
+        "at": "2026-12-12T13:10:59.811375+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-04": {
@@ -869,19 +869,19 @@
         "n": 0
       },
       "soccer/eng.1|2026-12": {
-        "at": "2026-12-11T23:09:54.036307+00:00",
+        "at": "2026-12-12T13:09:46.918948+00:00",
         "n": 60
       },
       "soccer/eng.1|2027-01": {
-        "at": "2026-12-11T23:09:55.191205+00:00",
+        "at": "2026-12-12T13:09:48.046506+00:00",
         "n": 49
       },
       "soccer/eng.1|2027-02": {
-        "at": "2026-12-11T13:10:02.605638+00:00",
+        "at": "2026-12-12T13:09:48.991951+00:00",
         "n": 41
       },
       "soccer/eng.1|2027-03": {
-        "at": "2026-12-11T13:10:03.443371+00:00",
+        "at": "2026-12-12T13:09:49.914407+00:00",
         "n": 30
       },
       "soccer/eng.1|2027-04": {
@@ -897,11 +897,11 @@
         "n": 0
       },
       "soccer/eng.fa|2026-12": {
-        "at": "2026-12-11T23:10:13.191839+00:00",
+        "at": "2026-12-12T13:10:16.410467+00:00",
         "n": 20
       },
       "soccer/eng.fa|2027-01": {
-        "at": "2026-12-11T23:10:13.783676+00:00",
+        "at": "2026-12-12T13:10:17.684383+00:00",
         "n": 32
       },
       "soccer/eng.fa|2027-02": {
@@ -921,11 +921,11 @@
         "n": 0
       },
       "soccer/eng.league_cup|2026-12": {
-        "at": "2026-12-11T23:10:08.510625+00:00",
+        "at": "2026-12-12T13:10:11.560149+00:00",
         "n": 4
       },
       "soccer/eng.league_cup|2027-01": {
-        "at": "2026-12-11T13:10:27.347747+00:00",
+        "at": "2026-12-12T13:10:12.746828+00:00",
         "n": 0
       },
       "soccer/eng.league_cup|2027-02": {
@@ -941,19 +941,19 @@
         "n": 0
       },
       "soccer/esp.1|2026-12": {
-        "at": "2026-12-11T23:09:51.477215+00:00",
+        "at": "2026-12-12T13:09:43.037405+00:00",
         "n": 33
       },
       "soccer/esp.1|2027-01": {
-        "at": "2026-12-11T23:09:52.104837+00:00",
+        "at": "2026-12-12T13:09:43.766583+00:00",
         "n": 50
       },
       "soccer/esp.1|2027-02": {
-        "at": "2026-12-11T13:09:58.795308+00:00",
+        "at": "2026-12-12T13:09:44.701288+00:00",
         "n": 38
       },
       "soccer/esp.1|2027-03": {
-        "at": "2026-12-11T13:09:59.428439+00:00",
+        "at": "2026-12-12T13:09:45.202039+00:00",
         "n": 30
       },
       "soccer/esp.1|2027-04": {
@@ -969,11 +969,11 @@
         "n": 0
       },
       "soccer/esp.copa_del_rey|2026-12": {
-        "at": "2026-12-11T23:10:03.518674+00:00",
+        "at": "2026-12-12T13:09:59.597426+00:00",
         "n": 44
       },
       "soccer/esp.copa_del_rey|2027-01": {
-        "at": "2026-12-11T13:10:15.440351+00:00",
+        "at": "2026-12-12T13:10:00.814054+00:00",
         "n": 0
       },
       "soccer/esp.copa_del_rey|2027-02": {
@@ -993,19 +993,19 @@
         "n": 0
       },
       "soccer/esp.super_cup|2026-12": {
-        "at": "2026-12-11T13:10:17.210597+00:00",
+        "at": "2026-12-12T13:10:02.363434+00:00",
         "n": 0
       },
       "soccer/esp.super_cup|2027-01": {
-        "at": "2026-12-11T13:10:18.215826+00:00",
+        "at": "2026-12-12T13:10:02.829441+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2026-12": {
-        "at": "2026-12-11T13:10:34.222869+00:00",
+        "at": "2026-12-12T13:10:19.001315+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2027-01": {
-        "at": "2026-12-11T13:10:35.133226+00:00",
+        "at": "2026-12-12T13:10:20.223802+00:00",
         "n": 0
       },
       "soccer/fifa.cwc|2027-02": {
@@ -1033,19 +1033,19 @@
         "n": 0
       },
       "soccer/fifa.friendly|2026-12": {
-        "at": "2026-12-11T23:10:16.612354+00:00",
+        "at": "2026-12-12T13:10:21.495734+00:00",
         "n": 3
       },
       "soccer/fifa.friendly|2027-01": {
-        "at": "2026-12-11T23:10:17.682970+00:00",
+        "at": "2026-12-12T13:10:22.469977+00:00",
         "n": 2
       },
       "soccer/fifa.friendly|2027-02": {
-        "at": "2026-12-05T13:11:00.223655+00:00",
+        "at": "2026-12-12T13:10:23.682080+00:00",
         "n": 0
       },
       "soccer/fifa.friendly|2027-03": {
-        "at": "2026-12-05T13:11:01.256320+00:00",
+        "at": "2026-12-12T13:10:24.836373+00:00",
         "n": 0
       },
       "soccer/fifa.friendly|2027-04": {
@@ -1053,19 +1053,19 @@
         "n": 0
       },
       "soccer/fifa.worldq.afc|2026-12": {
-        "at": "2026-12-11T13:10:48.839654+00:00",
+        "at": "2026-12-12T13:10:42.801202+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-01": {
-        "at": "2026-12-11T13:10:49.795315+00:00",
+        "at": "2026-12-12T13:10:43.933302+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-02": {
-        "at": "2026-12-05T13:11:24.780911+00:00",
+        "at": "2026-12-12T13:10:44.625193+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-03": {
-        "at": "2026-12-05T13:11:25.749114+00:00",
+        "at": "2026-12-12T13:10:45.668366+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-04": {
@@ -1073,19 +1073,19 @@
         "n": 0
       },
       "soccer/fifa.worldq.caf|2026-12": {
-        "at": "2026-12-11T13:10:50.377193+00:00",
+        "at": "2026-12-12T13:10:46.535621+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-01": {
-        "at": "2026-12-11T13:10:51.376323+00:00",
+        "at": "2026-12-12T13:10:47.360042+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-02": {
-        "at": "2026-12-05T13:11:29.437830+00:00",
+        "at": "2026-12-12T13:10:48.661444+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-03": {
-        "at": "2026-12-05T13:11:30.151663+00:00",
+        "at": "2026-12-12T13:10:49.202194+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-04": {
@@ -1093,19 +1093,19 @@
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2026-12": {
-        "at": "2026-12-11T13:10:43.812661+00:00",
+        "at": "2026-12-12T13:10:32.135471+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-01": {
-        "at": "2026-12-11T13:10:44.369460+00:00",
+        "at": "2026-12-12T13:10:33.157151+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-02": {
-        "at": "2026-12-05T13:11:12.156009+00:00",
+        "at": "2026-12-12T13:10:33.741340+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-03": {
-        "at": "2026-12-05T13:11:12.728269+00:00",
+        "at": "2026-12-12T13:10:34.655808+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-04": {
@@ -1113,19 +1113,19 @@
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2026-12": {
-        "at": "2026-12-11T13:10:45.174432+00:00",
+        "at": "2026-12-12T13:10:35.147575+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-01": {
-        "at": "2026-12-11T13:10:46.110494+00:00",
+        "at": "2026-12-12T13:10:35.796128+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-02": {
-        "at": "2026-12-05T13:11:16.330296+00:00",
+        "at": "2026-12-12T13:10:36.965334+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-03": {
-        "at": "2026-12-05T13:11:17.515593+00:00",
+        "at": "2026-12-12T13:10:37.780232+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-04": {
@@ -1133,19 +1133,19 @@
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2026-12": {
-        "at": "2026-12-11T13:10:52.405710+00:00",
+        "at": "2026-12-12T13:10:50.113708+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-01": {
-        "at": "2026-12-11T13:10:53.293047+00:00",
+        "at": "2026-12-12T13:10:51.167123+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-02": {
-        "at": "2026-12-05T13:11:34.695029+00:00",
+        "at": "2026-12-12T13:10:51.732985+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-03": {
-        "at": "2026-12-05T13:11:35.826739+00:00",
+        "at": "2026-12-12T13:10:52.536654+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-04": {
@@ -1153,19 +1153,19 @@
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2026-12": {
-        "at": "2026-12-11T13:10:46.721732+00:00",
+        "at": "2026-12-12T13:10:38.698283+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-01": {
-        "at": "2026-12-11T13:10:47.897860+00:00",
+        "at": "2026-12-12T13:10:39.912078+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-02": {
-        "at": "2026-12-05T13:11:20.372472+00:00",
+        "at": "2026-12-12T13:10:40.479812+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-03": {
-        "at": "2026-12-05T13:11:21.236766+00:00",
+        "at": "2026-12-12T13:10:41.561160+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-04": {
@@ -1173,15 +1173,15 @@
         "n": 0
       },
       "soccer/mex.1|2026-12": {
-        "at": "2026-12-11T23:09:49.546718+00:00",
+        "at": "2026-12-12T13:09:41.091293+00:00",
         "n": 6
       },
       "soccer/mex.campeon|2026-12": {
-        "at": "2026-12-11T13:10:24.169552+00:00",
+        "at": "2026-12-12T13:10:09.267555+00:00",
         "n": 0
       },
       "soccer/mex.campeon|2027-01": {
-        "at": "2026-12-11T13:10:24.768088+00:00",
+        "at": "2026-12-12T13:10:10.403273+00:00",
         "n": 0
       },
       "soccer/mex.campeon|2027-02": {
@@ -1213,11 +1213,11 @@
         "n": 0
       },
       "soccer/uefa.champions|2026-12": {
-        "at": "2026-12-11T23:09:57.226525+00:00",
+        "at": "2026-12-12T13:09:51.151608+00:00",
         "n": 18
       },
       "soccer/uefa.champions|2027-01": {
-        "at": "2026-12-11T23:09:58.244106+00:00",
+        "at": "2026-12-12T13:09:52.033835+00:00",
         "n": 36
       },
       "soccer/uefa.champions|2027-02": {
@@ -1241,11 +1241,11 @@
         "n": 0
       },
       "soccer/uefa.europa|2026-12": {
-        "at": "2026-12-11T23:10:10.725524+00:00",
+        "at": "2026-12-12T13:10:14.068012+00:00",
         "n": 18
       },
       "soccer/uefa.europa|2027-01": {
-        "at": "2026-12-11T23:10:11.499430+00:00",
+        "at": "2026-12-12T13:10:14.874283+00:00",
         "n": 36
       },
       "soccer/uefa.europa|2027-02": {
@@ -1269,39 +1269,39 @@
         "n": 0
       },
       "soccer/uefa.euroq|2026-12": {
-        "at": "2026-12-11T13:11:00.941319+00:00",
+        "at": "2026-12-12T13:11:05.015528+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2027-01": {
-        "at": "2026-12-11T13:11:01.846043+00:00",
+        "at": "2026-12-12T13:11:05.496523+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2027-02": {
-        "at": "2026-12-05T13:11:52.949851+00:00",
+        "at": "2026-12-12T13:11:06.475884+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2027-03": {
-        "at": "2026-12-05T13:11:53.485770+00:00",
-        "n": 0
+        "at": "2026-12-12T13:11:07.093665+00:00",
+        "n": 24
       },
       "soccer/uefa.euroq|2027-04": {
         "at": "2026-12-09T23:10:39.716929+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2026-12": {
-        "at": "2026-12-11T13:10:58.875290+00:00",
+        "at": "2026-12-12T13:11:00.782018+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-01": {
-        "at": "2026-12-11T13:11:00.119432+00:00",
+        "at": "2026-12-12T13:11:01.990340+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-02": {
-        "at": "2026-12-05T13:11:47.569795+00:00",
+        "at": "2026-12-12T13:11:02.787380+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-03": {
-        "at": "2026-12-05T13:11:48.667098+00:00",
+        "at": "2026-12-12T13:11:03.814424+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-04": {
@@ -1309,19 +1309,19 @@
         "n": 0
       },
       "soccer/uefa.nations|2026-12": {
-        "at": "2026-12-11T13:10:37.800466+00:00",
+        "at": "2026-12-12T13:10:25.864762+00:00",
         "n": 0
       },
       "soccer/uefa.nations|2027-01": {
-        "at": "2026-12-11T13:10:38.950813+00:00",
+        "at": "2026-12-12T13:10:26.546492+00:00",
         "n": 0
       },
       "soccer/uefa.nations|2027-02": {
-        "at": "2026-12-05T13:11:04.357279+00:00",
+        "at": "2026-12-12T13:10:27.517796+00:00",
         "n": 0
       },
       "soccer/uefa.nations|2027-03": {
-        "at": "2026-12-11T23:10:18.465319+00:00",
+        "at": "2026-12-12T13:10:28.304571+00:00",
         "n": 24
       },
       "soccer/uefa.nations|2027-04": {
@@ -1329,11 +1329,11 @@
         "n": 0
       },
       "soccer/uefa.super_cup|2026-12": {
-        "at": "2026-12-11T13:10:19.950808+00:00",
+        "at": "2026-12-12T13:10:04.118315+00:00",
         "n": 0
       },
       "soccer/uefa.super_cup|2027-01": {
-        "at": "2026-12-11T13:10:20.542363+00:00",
+        "at": "2026-12-12T13:10:04.920684+00:00",
         "n": 0
       },
       "soccer/uefa.super_cup|2027-02": {
@@ -1365,7 +1365,7 @@
         "n": 0
       },
       "soccer/usa.1|2026-12": {
-        "at": "2026-12-11T23:09:59.961555+00:00",
+        "at": "2026-12-12T13:09:53.360588+00:00",
         "n": 10
       }
     }
@@ -7201,7 +7201,7 @@
     }
   },
   "editorial": {
-    "checked": 290,
+    "checked": 282,
     "confirmed": [
       "super-bowl-lxi-2027",
       "super-bowl-lxii-2028",
@@ -7272,7 +7272,6 @@
       "forza-horizon-6-2027",
       "the-beekeeper-2-2027",
       "spaceballs-2-2027",
-      "paranormal-activity-8-2027",
       "blair-witch-2027",
       "24-jump-street-2027",
       "black-panther-3-2028",
@@ -7280,11 +7279,8 @@
       "python-3-16-2027",
       "oktoberfest-2027-2027",
       "tokyo-game-show-2027-2027",
-      "in-waves-2026",
       "fleetwood-mac-the-chain-2027",
       "werwulf-2026",
-      "zero-a-d-the-birth-of-christ-2026",
-      "path-of-exile-2-2026",
       "air-jordan-11-space-jam-2026",
       "ray-gunn-2026",
       "artificial-2026",
@@ -7302,7 +7298,6 @@
       "anything-but-ghosts-2027",
       "new-york-comic-con-2027-2027",
       "fight-for-84-2027",
-      "the-debut-2026",
       "wrestlepalooza-2026-2026",
       "danganronpa-22-2027",
       "titan-quest-ii-2027",
@@ -7394,7 +7389,9 @@
       "kingdom-hearts-iv-2027",
       "tomb-raider-catalyst-2028",
       "the-witcher-iv-2028",
+      "further-mis-adventures-of-cliff-booth-2026",
       "tmnt-mutant-mayhem-2-2027",
+      "charlie-vs-the-chocolate-factory-2027",
       "ghost-market-2028",
       "the-beatles-2028",
       "days-of-thunder-2-2028",
@@ -7412,7 +7409,6 @@
       "quadrantids-2027",
       "lyrids-2027",
       "perseids-2027",
-      "tyson-fury-vs-anthony-joshua-2026",
       "oceans-eleven-prequel-2027",
       "gremlins-3-2028",
       "aaa-guerra-de-titanes-2026",
@@ -7450,7 +7446,6 @@
       "opening-night-live-2027-2027",
       "dmitry-bivol-vs-callum-smith-2026",
       "jaron-ennis-vs-josh-kelly-2027",
-      "clarissa-2026",
       "river-2027",
       "aew-dynasty-2027-2027",
       "emerald-city-comic-con-2027-2027",
@@ -7492,18 +7487,15 @@
     ],
     "blocked": [
       "oscars-2027",
-      "further-mis-adventures-of-cliff-booth-2026",
-      "charlie-vs-the-chocolate-factory-2027",
       "mon-laferte-2026",
       "mon-laferte-2026-2",
-      "caifanes-2026",
       "caifanes-2026-2",
       "enjambre-2026-2",
+      "paranormal-activity-8-2027",
       "afi-life-achievement-award-tom-cruise-2027",
       "fire-mario-bowser-s-castle-2027",
       "batman-returns-batmobile-duck-2027",
       "the-joker-wall-art-comic-cover-2027",
-      "gorillaz-2026",
       "berlinale-2027-2027",
       "clock-tower-2027"
     ],
@@ -7537,7 +7529,6 @@
         "incredibles-3-2028",
         "ghost-rider-2028",
         "forza-horizon-6-2027",
-        "paranormal-activity-8-2027",
         "werwulf-2026",
         "children-of-blood-and-bone-2027",
         "the-comeback-king-2027",
@@ -7564,7 +7555,7 @@
         "the-witcher-iv-2028",
         "gremlins-3-2028"
       ],
-      "asked": 110
+      "asked": 107
     }
   },
   "wikidata": {
@@ -7610,22 +7601,40 @@
   "autopoblado": {
     "modo": "on",
     "modoCalendarios": "on",
-    "corrio": "2026-12-11T23:09+00:00",
-    "entraron": [],
-    "esperan": 0,
-    "pendientes": {
-      "game:injustice 3": {
-        "sello": [
-          "2027-04-27",
-          null
-        ],
-        "visto": "2026-12-11T23:09+00:00",
+    "corrio": "2026-12-12T13:09+00:00",
+    "entraron": [
+      {
+        "id": "injustice-3-2027",
         "title": "Injustice 3",
+        "date": "2027-04-27",
         "source": "https://en.wikipedia.org/wiki/Injustice_3",
         "cita": "Wikipedia (cita www.gematsu.com) y Wikidata Q142462295: 2027-04-27"
       }
-    },
+    ],
+    "esperan": 0,
+    "pendientes": {},
     "propuestos": [
+      {
+        "id": "anual:golden-globes",
+        "title": "Golden Globes",
+        "date": null,
+        "source": "https://goldenglobes.com/",
+        "motivo": "más de una fecha posible: 2027-01-05, 2027-01-10"
+      },
+      {
+        "id": "anual:pax-east",
+        "title": "PAX East",
+        "date": null,
+        "source": "https://east.paxsite.com/",
+        "motivo": "más de una fecha posible: 2027-04-21, 2027-04-22"
+      },
+      {
+        "id": "anual:c2e2",
+        "title": "C2E2",
+        "date": null,
+        "source": "https://www.c2e2.com/",
+        "motivo": "más de una fecha posible: 2027-04-29, 2027-04-30"
+      },
       {
         "id": "movie:you deserve each other",
         "title": "You Deserve Each Other",
@@ -7761,6 +7770,38 @@
         "source": "https://en.wikipedia.org/wiki/Clutch_(video_game)",
         "motivo": "Wikidata todavía no trae el día",
         "wikis": 6
+      },
+      {
+        "id": "cal:box:Soro vs Liddard",
+        "title": "Soro vs Liddard",
+        "date": "2026-12-12",
+        "source": "https://www.matchroomboxing.com/events/monte-carlo-showdown-vii/",
+        "motivo": "box: lo decide José",
+        "venue": "Salle des Étoiles, Monte Carlo, Monaco"
+      },
+      {
+        "id": "cal:box:Miller vs Yoka",
+        "title": "Miller vs Yoka",
+        "date": "2026-12-20",
+        "source": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
+        "motivo": "box: lo decide José",
+        "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana"
+      },
+      {
+        "id": "cal:box:Barboza vs Duarte",
+        "title": "Barboza vs Duarte",
+        "date": "2027-01-23",
+        "source": "https://www.goldenboy.com/events/",
+        "motivo": "box: lo decide José",
+        "venue": "Honda Center, Anaheim, CA"
+      },
+      {
+        "id": "cal:box:Dubois vs Han",
+        "title": "Dubois vs Han",
+        "date": "2027-02-20",
+        "source": "https://www.mostvaluablepromotions.com/event/mvpw-09-dubois-vs-han/",
+        "motivo": "box: lo decide José",
+        "venue": "GECU Arena at the Don Haskins Center, El Paso, TX"
       }
     ],
     "cambios": [
@@ -7802,94 +7843,94 @@
       }
     },
     "leido": {
-      "grammy": "2026-12-11",
-      "golden-globes": "2026-12-11",
-      "goya": "2026-12-11",
+      "grammy": "2026-12-12",
+      "golden-globes": "2026-12-12",
+      "goya": "2026-12-12",
       "emmy": "2026-12-10",
-      "critics-choice": "2026-12-11",
-      "sag": "2026-12-11",
-      "lo-nuestro": "2026-12-11",
-      "brit": "2026-12-11",
-      "latin-grammy": "2026-12-09",
+      "critics-choice": "2026-12-12",
+      "sag": "2026-12-12",
+      "lo-nuestro": "2026-12-12",
+      "brit": "2026-12-12",
+      "latin-grammy": "2026-12-12",
       "tony": "2026-12-10",
-      "ariel": "2026-12-09",
+      "ariel": "2026-12-12",
       "cannes": "2026-12-10",
-      "sundance": "2026-12-11",
-      "berlinale": "2026-12-11",
+      "sundance": "2026-12-12",
+      "berlinale": "2026-12-12",
       "venice": "2026-12-10",
       "tiff": "2026-12-10",
       "san-sebastian": "2026-12-10",
       "morelia": "2026-12-10",
-      "vive-latino": "2026-12-11",
-      "edc-mexico": "2026-12-11",
+      "vive-latino": "2026-12-12",
+      "edc-mexico": "2026-12-12",
       "edc-las-vegas": "2026-12-10",
       "lollapalooza": "2026-12-10",
-      "lolla-chile": "2026-12-11",
-      "lolla-brasil": "2026-12-11",
-      "lolla-argentina": "2026-12-11",
+      "lolla-chile": "2026-12-12",
+      "lolla-brasil": "2026-12-12",
+      "lolla-argentina": "2026-12-12",
       "tomorrowland": "2026-12-10",
-      "ultra": "2026-12-11",
+      "ultra": "2026-12-12",
       "primavera-sound": "2026-12-10",
       "mad-cool": "2026-12-10",
       "glastonbury": "2026-12-10",
       "governors-ball": "2026-12-10",
       "stagecoach": "2026-12-10",
-      "ceremonia": "2026-12-11",
-      "corona-capital": "2026-12-09",
-      "pal-norte": "2026-12-11",
+      "ceremonia": "2026-12-12",
+      "corona-capital": "2026-12-12",
+      "pal-norte": "2026-12-12",
       "flow-fest": "2026-11-30",
       "rock-in-rio": "2026-12-10",
-      "fil": "2026-12-11",
+      "fil": "2026-12-12",
       "cervantino": "2026-12-10",
-      "sxsw": "2026-12-11",
+      "sxsw": "2026-12-12",
       "anime-expo": "2026-12-10",
       "sdcc": "2026-12-10",
       "nycc": "2026-12-10",
       "ccxp-mexico": "2026-12-10",
-      "cal:wwe": "2026-12-11",
-      "cal:aew": "2026-12-11",
-      "cal:espacio": "2026-12-11",
+      "cal:wwe": "2026-12-12",
+      "cal:aew": "2026-12-12",
+      "cal:espacio": "2026-12-12",
       "cal:eclipses": "2026-12-09",
-      "cal:matchroom": "2026-12-11",
-      "cal:goldenboy": "2026-12-11",
-      "cal:mvp": "2026-12-11",
-      "la-mole": "2026-12-11",
+      "cal:matchroom": "2026-12-12",
+      "cal:goldenboy": "2026-12-12",
+      "cal:mvp": "2026-12-12",
+      "la-mole": "2026-12-12",
       "d23": "2026-12-10",
-      "star-wars-celebration": "2026-12-11",
+      "star-wars-celebration": "2026-12-12",
       "gamescom": "2026-12-10",
       "summer-game-fest": "2026-12-10",
-      "gdc": "2026-12-11",
-      "pax-east": "2026-12-11",
+      "gdc": "2026-12-12",
+      "pax-east": "2026-12-12",
       "pax-west": "2026-12-10",
       "tgs": "2026-12-10",
       "evo": "2026-12-10",
-      "blizzcon": "2026-12-09",
-      "twitchcon": "2026-12-09",
-      "ces": "2026-12-11",
-      "mwc": "2026-12-11",
+      "blizzcon": "2026-12-12",
+      "twitchcon": "2026-12-12",
+      "ces": "2026-12-12",
+      "mwc": "2026-12-12",
       "ifa": "2026-12-10",
       "computex": "2026-12-10",
       "google-io": "2026-12-10",
       "wwdc": "2026-12-10",
       "ms-build": "2026-12-10",
-      "ms-ignite": "2026-12-09",
-      "gtc": "2026-12-11",
-      "reinvent": "2026-12-11",
+      "ms-ignite": "2026-12-12",
+      "gtc": "2026-12-12",
+      "reinvent": "2026-12-12",
       "meta-connect": "2026-12-10",
-      "web-summit": "2026-12-09",
-      "talent-land": "2026-12-09",
+      "web-summit": "2026-12-12",
+      "talent-land": "2026-12-12",
       "triplemania": "2026-12-10",
-      "wondercon": "2026-12-11",
-      "c2e2": "2026-12-11",
-      "eccc": "2026-12-11",
+      "wondercon": "2026-12-12",
+      "c2e2": "2026-12-12",
+      "eccc": "2026-12-12",
       "dragon-con": "2026-12-10",
-      "manga-barcelona": "2026-12-11",
+      "manga-barcelona": "2026-12-12",
       "sonar": "2026-12-10",
       "bbk-live": "2026-12-10",
       "fib": "2026-12-10",
       "outside-lands": "2026-12-10",
-      "spirit-awards": "2026-12-11",
-      "ny-auto-show": "2026-12-11"
+      "spirit-awards": "2026-12-12",
+      "ny-auto-show": "2026-12-12"
     },
     "errores": []
   },
@@ -7903,12 +7944,12 @@
       "finance": 8,
       "official": 79,
       "provider": 1,
-      "reference": 84,
+      "reference": 85,
       "social": 9,
-      "tickets": 509,
+      "tickets": 497,
       "watch": 30
     },
-    "sinTipo": 85,
+    "sinTipo": 83,
     "fuentes": {
       "migrados": 0,
       "atajosQuitados": 0
@@ -8172,7 +8213,7 @@
     "sinCorto": []
   },
   "standings": {
-    "asOf": "2026-12-11T23:09:36Z",
+    "asOf": "2026-12-12T13:09:29Z",
     "calls": 8,
     "leagues": {
       "liga-mx": {
@@ -8209,23 +8250,23 @@
       }
     },
     "fetched": {
-      "liga-mx": "2026-12-11/pm",
+      "liga-mx": "2026-12-12/am",
       "liga-expansion": "2026-11-23/pm",
-      "premier-league": "2026-12-11/pm",
-      "la-liga": "2026-12-11/pm",
-      "mls": "2026-12-11/pm",
+      "premier-league": "2026-12-12/am",
+      "la-liga": "2026-12-12/am",
+      "mls": "2026-12-12/am",
       "brasileirao": "2026-11-23/pm",
       "liga-argentina": "2026-11-23/pm",
-      "champions-league": "2026-12-11/pm",
-      "nfl": "2026-12-11/pm",
-      "nba": "2026-12-11/pm",
-      "mlb": "2026-12-11/pm"
+      "champions-league": "2026-12-12/am",
+      "nfl": "2026-12-12/am",
+      "nba": "2026-12-12/am",
+      "mlb": "2026-12-12/am"
     },
     "teams": 206
   },
   "trailers": {
-    "games": 66,
-    "calls": 0,
+    "games": 67,
+    "calls": 3,
     "checked": {
       "gta-vi": "2026-10-13",
       "marvels-wolverine": "2026-10-13",
@@ -8281,9 +8322,10 @@
       "romancing-saga-3-destinies-united-2027": "2026-12-10",
       "atelier-karia-the-night-kingdom-the-guide-of-memories-2027": "2026-12-11",
       "the-apothecary-diaries-the-false-imperial-brother-2027": "2026-12-11",
-      "pax-west-2027-2027": "2026-12-05",
-      "twitchcon-2027-2027": "2026-12-05",
-      "the-eminence-in-shadow-phantom-echoes-2027": "2026-12-07"
+      "pax-west-2027-2027": "2026-12-12",
+      "twitchcon-2027-2027": "2026-12-12",
+      "the-eminence-in-shadow-phantom-echoes-2027": "2026-12-07",
+      "injustice-3-2027": "2026-12-12"
     },
     "verified": "2026-12-08",
     "removed": [],
@@ -8297,6 +8339,7 @@
       "fate-extra-record-2027",
       "gamescom-2027-2027",
       "gdc-2027-2027",
+      "injustice-3-2027",
       "opening-night-live-2027-2027",
       "pax-east-2027-2027",
       "pax-west-2027-2027",
@@ -8353,12 +8396,12 @@
   },
   "archive": {
     "status": "ok",
-    "rows": 2842,
+    "rows": 2843,
     "months": {
       "2026-09": 927,
       "2026-10": 890,
       "2026-11": 819,
-      "2026-12": 206
+      "2026-12": 207
     },
     "events": {
       "brasileirao": 114,
@@ -8376,7 +8419,7 @@
       "liga-mx": 112,
       "mlb": 385,
       "mls": 206,
-      "nba": 422,
+      "nba": 423,
       "nfl": 194,
       "premier-league": 120,
       "selecciones": 475
@@ -8386,11 +8429,11 @@
     "correctedCount": 0,
     "corrected": [],
     "skipped": {},
-    "facts": 176,
+    "facts": 190,
     "cards": 739,
     "write": {
       "status": "ok",
-      "rows": 2842,
+      "rows": 2843,
       "new": 1,
       "monthsWritten": [
         "2026-12"
@@ -8405,7 +8448,7 @@
       "zones": 353
     },
     "events": 108,
-    "occurrences": 4709,
+    "occurrences": 4695,
     "unmatched": {
       "Netflix": 10,
       "Apple TV": 6,
@@ -8946,7 +8989,7 @@
     "note": "Cobertura explícita: una fecha editorial sin API no se anuncia como verificada."
   },
   "gaps": {
-    "checkedOn": "2026-12-11",
+    "checkedOn": "2026-12-12",
     "minPerCategory": 5,
     "minFacts": 2,
     "categories": [],
@@ -9045,16 +9088,6 @@
       {
         "id": "fight-for-84-2027",
         "title": "Fight for '84",
-        "have": 0
-      },
-      {
-        "id": "the-debut-2026",
-        "title": "The Debut",
-        "have": 0
-      },
-      {
-        "id": "clarissa-2026",
-        "title": "Clarissa",
         "have": 0
       },
       {
@@ -9398,6 +9431,11 @@
         "have": 0
       },
       {
+        "id": "injustice-3-2027",
+        "title": "Injustice 3",
+        "have": 0
+      },
+      {
         "id": "dmitry-bivol-vs-callum-smith-2026",
         "title": "Dmitry Bivol vs Callum Smith",
         "have": 1
@@ -9406,31 +9444,23 @@
     "confirmDates": [],
     "reviewDates": [
       {
-        "id": "mon-laferte-2026",
-        "title": "Mon Laferte",
-        "date": "2026-12-15",
+        "id": "caifanes-2026-2",
+        "title": "Caifanes",
+        "date": "2026-12-12",
         "needs": [
           "confirmar"
         ]
       },
       {
-        "id": "mon-laferte-2026-2",
-        "title": "Mon Laferte",
-        "date": "2026-12-16",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "asteroid-apophis-flyby-2029",
-        "title": "Asteroid Apophis Flyby",
-        "date": "2029-04-13",
+        "id": "enjambre-2026-2",
+        "title": "Enjambre",
+        "date": "2026-12-17",
         "needs": [
           "confirmar"
         ]
       }
     ],
-    "reviewPending": 127,
+    "reviewPending": 123,
     "datesAsked": {
       "a-minecraft-movie-squared-2027": "2026-10-03",
       "a-quiet-place-part-iii-2027": "2026-10-03",
@@ -9466,7 +9496,7 @@
       "buen-fin-2026": "2026-11-04",
       "c2e2-2027-2027": "2026-12-06",
       "caifanes-2026": "2026-11-21",
-      "caifanes-2026-2": "2026-11-21",
+      "caifanes-2026-2": "2026-12-12",
       "call-of-duty-2028": "2026-10-11",
       "call-of-duty-modern-warfare-4-2026": "2026-09-26",
       "camilo-2027": "2026-12-01",
@@ -9506,7 +9536,7 @@
       "emanuel-navarrete-vs-o-shaquie-foster-2026": "2026-10-22",
       "emerald-city-comic-con-2027-2027": "2026-12-01",
       "enjambre-2026": "2026-10-07",
-      "enjambre-2026-2": "2026-11-21",
+      "enjambre-2026-2": "2026-12-12",
       "eurovision-2027": "2026-10-21",
       "expo-2030-riyadh": "2026-11-23",
       "f1-season-2027": "2026-12-01",
@@ -9710,56 +9740,56 @@
       "zelda-ocarina-of-time-2026": "2026-09-23",
       "zz-top-2026": "2026-10-30"
     },
-    "total": 90
+    "total": 88
   },
   "frescura": {
     "movies": {
       "ultimo": "2026-12-09",
-      "dias": 2,
+      "dias": 3,
       "atrasada": false
     },
     "gaming": {
-      "ultimo": "2026-11-30",
-      "dias": 11,
+      "ultimo": "2026-12-12",
+      "dias": 0,
       "atrasada": false
     },
     "tech": {
       "ultimo": "2026-11-28",
-      "dias": 13,
+      "dias": 14,
       "atrasada": false
     },
     "launches": {
       "ultimo": "2026-12-07",
-      "dias": 4,
+      "dias": 5,
       "atrasada": false
     },
     "space": {
       "ultimo": "2026-11-27",
-      "dias": 14,
-      "atrasada": false
+      "dias": 15,
+      "atrasada": true
     },
     "culture": {
       "ultimo": "2026-12-07",
-      "dias": 4,
+      "dias": 5,
       "atrasada": false
     },
     "music": {
       "ultimo": "2026-12-09",
-      "dias": 2,
+      "dias": 3,
       "atrasada": false
     },
     "sports": {
       "ultimo": "2026-12-03",
-      "dias": 8,
+      "dias": 9,
       "atrasada": false
     }
   },
   "duplicates": {
-    "checkedOn": "2026-12-11",
+    "checkedOn": "2026-12-12",
     "total": 0,
     "items": []
   },
-  "refreshChangedAt": "2026-12-11T23:17:08.063063+00:00",
+  "refreshChangedAt": "2026-12-12T13:16:17.463285+00:00",
   "homeZones": {
     "espn:basketball:1": "America/New_York",
     "espn:basketball:10": "America/Chicago",
@@ -10232,7 +10262,7 @@
     "espn:soccer:454": "Europe/Moscow",
     "espn:soccer:455": "Europe/Athens",
     "espn:soccer:456": "Europe/Riga",
-    "espn:soccer:457": "Europe/Bratislava",
+    "espn:soccer:457": "Europe/Kyiv",
     "espn:soccer:458": "Europe/Helsinki",
     "espn:soccer:459": "Europe/Brussels",
     "espn:soccer:460": "Europe/Vilnius",
@@ -10443,10 +10473,10 @@
     "mlb:baseball:158": "America/Chicago"
   },
   "size": {
-    "eventsJsonBytes": 2402265,
-    "eventsJsonIndentedBytes": 3917102,
-    "events": 475,
-    "occurrences": 4983,
+    "eventsJsonBytes": 2408728,
+    "eventsJsonIndentedBytes": 3928270,
+    "events": 476,
+    "occurrences": 4993,
     "limits": {
       "warnMemoryIndented": 4000000,
       "oldWidgetsEstimate": 4900000,
@@ -10455,9 +10485,9 @@
       "warnPiece": 2000000,
       "capPiece": 3000000
     },
-    "widgetFiles": 1217,
+    "widgetFiles": 1218,
     "teamCards": 739,
-    "indexBytes": 169357,
+    "indexBytes": 170355,
     "largestPiece": {
       "name": "eventos/mlb.json",
       "bytes": 706598
@@ -10465,5 +10495,5 @@
     "warnings": [],
     "status": "ok"
   },
-  "publishedAt": "2026-12-11T23:19:15.548512+00:00"
+  "publishedAt": "2026-12-12T13:17:47.186031+00:00"
 }
