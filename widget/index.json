@@ -161,6 +161,7 @@
 "fate-extra-record-2027":"eventos/fate-extra-record-2027.json",
 "fathers-day-us-2027":"eventos/fathers-day-us-2027.json",
 "fedora-linux-45-2026":"eventos/fedora-linux-45-2026.json",
+"fedora-linux-46-2027":"eventos/fedora-linux-46-2027.json",
 "feriados-eeuu":"eventos/feriados-eeuu.json",
 "fib-benicassim-2027-2027":"eventos/fib-benicassim-2027-2027.json",
 "fifa-world-cup-2030":"eventos/fifa-world-cup-2030.json",
@@ -1382,6 +1383,7 @@
 "eventos/fate-extra-record-2027.json":"316efd1e731fcd3c1c0b9be907006b589f14093941069b9e842b9dd70c2e6a04",
 "eventos/fathers-day-us-2027.json":"5c13d7a9b07631bbfa19285430b6654a1a5a72aaa50c064504860f343c9ad6dd",
 "eventos/fedora-linux-45-2026.json":"5cafec9fb4e722300e9cfb679967e6b3042fdcc73295ac1323b080eafd491f33",
+"eventos/fedora-linux-46-2027.json":"fdaa181fc5f919acfabc94433ff64fe6318372a52f11d13164b50f9206baf23c",
 "eventos/feriados-eeuu.json":"081db68e4f4ed5c91e5490cba1a3ec6925e1b77fe28bbd26e22580a5a5652335",
 "eventos/fib-benicassim-2027-2027.json":"de42676c115a7f6d1fd94fa6783c4376582b62af0475f4c754c4e98844f869ef",
 "eventos/fifa-world-cup-2030.json":"81bc1782ae486a2d39ff62d68c6ca0000b0ea3b04a244bd4d3e33516314ed862",
@@ -1702,7 +1704,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"789932ea439fcc9dd28ecf4a4e367c727c58335086cb005624f56348c4e9bfa9",
-"ventana.json":"0029b2ea9c82981912088b12d41d1b5c194bd634d30b286f8c4e6021006b7d19"
+"ventana.json":"c94421bbad741e822349b5c540fcb68a656b9d9e9c4097c90288905f439d40d9"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2176,4 +2178,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-13","version":506,"window":{"from":"2026-12-12","to":"2026-12-23"}}
+},"updatedAt":"2026-12-13","version":507,"window":{"from":"2026-12-12","to":"2026-12-23"}}
