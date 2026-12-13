@@ -250,6 +250,7 @@
 "liga-expansion":"eventos/liga-expansion.json",
 "liga-mx":"eventos/liga-mx.json",
 "liga-mx-apertura-2026-final":"eventos/liga-mx-apertura-2026-final.json",
+"liga-mx-clausura-2027-jornada-1":"eventos/liga-mx-clausura-2027-jornada-1.json",
 "lilo-and-stitch-2-2028":"eventos/lilo-and-stitch-2-2028.json",
 "lmb":"eventos/lmb.json",
 "lollapalooza-argentina-2027-2027":"eventos/lollapalooza-argentina-2027-2027.json",
@@ -1471,6 +1472,7 @@
 "eventos/liga-argentina.json":"7e45d36f2967052e3c0290c234cf4174c28cd2bf1c3b66c65f5acee7f33624e1",
 "eventos/liga-expansion.json":"f3cd05ac57bcce2cf51089f3f32988601625e20bb79ebb2e0f401a43543cfd6b",
 "eventos/liga-mx-apertura-2026-final.json":"7f5bb0f998d4ce8c313e9f55abbd72ab5f5d034bbb9a91b6edc4b19c84063277",
+"eventos/liga-mx-clausura-2027-jornada-1.json":"67935e4d33c8cfc067835a1453fc5a7ffd47e60b7e31ec6a087c69bb76118d32",
 "eventos/liga-mx.json":"16fafd764760b76fd38917dc2c6cb47bc5517a522f2f756918a0917b3ce84d05",
 "eventos/lilo-and-stitch-2-2028.json":"2abc9beec6de48019062239217cbea9a5a16e362a6b24b8ff16b3c3631bcd448",
 "eventos/lmb.json":"6adee1b87817f829c01c1c6e61fa04f34aa3fbf3c517f26c029f61f4cf0d5576",
@@ -1704,7 +1706,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"789932ea439fcc9dd28ecf4a4e367c727c58335086cb005624f56348c4e9bfa9",
-"ventana.json":"c94421bbad741e822349b5c540fcb68a656b9d9e9c4097c90288905f439d40d9"
+"ventana.json":"a5f063d5199d7552f5c82739f3276f853b4ddf54c6bffbf3f04d0e2e8b73ad66"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2178,4 +2180,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-13","version":507,"window":{"from":"2026-12-12","to":"2026-12-23"}}
+},"updatedAt":"2026-12-13","version":508,"window":{"from":"2026-12-12","to":"2026-12-23"}}
