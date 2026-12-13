@@ -51,6 +51,7 @@
 "bilbao-bbk-live-2027-2027":"eventos/bilbao-bbk-live-2027-2027.json",
 "billboard-latin-music-awards-2026-2026":"eventos/billboard-latin-music-awards-2026-2026.json",
 "black-friday-2026":"eventos/black-friday-2026.json",
+"black-hat-usa-2027-2027":"eventos/black-hat-usa-2027-2027.json",
 "black-panther-3-2028":"eventos/black-panther-3-2028.json",
 "blair-witch-2027":"eventos/blair-witch-2027.json",
 "brasileirao":"eventos/brasileirao.json",
@@ -1270,6 +1271,7 @@
 "eventos/bilbao-bbk-live-2027-2027.json":"02e4e69243f4b603f71b9add793d332f58f490b976b62c69ee956ed2ae07df9a",
 "eventos/billboard-latin-music-awards-2026-2026.json":"bd9b3c52f5c6422aed7027b3889634c2ce61c4e97b3931ded7ec0f2e56b91113",
 "eventos/black-friday-2026.json":"0fc2429a0d1eab3b9549e1741971ea1884f65bb63c327048bef4ec7ece511e4e",
+"eventos/black-hat-usa-2027-2027.json":"9bbe55ae359120508621a32c7d8c5d14e7b007d3eda0b8c3c38b363de7431da2",
 "eventos/black-panther-3-2028.json":"02b46b55f86d5f675c9fe3d5c2ac0b548869cef2d032dd3653db56c35dc5bc35",
 "eventos/blair-witch-2027.json":"5abfc3417d0e07cc5d1e4e5eb2a85a6033225cb793d1c649a183b6c7b0843106",
 "eventos/brasileirao.json":"f1aa717a3c5c37524014bd0173676f5d0a7698edf6fc6f8ee5f2f2111f0591c8",
@@ -1698,7 +1700,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"b1971e744195467468a5345bd7d46017874016c42fb9bfe9bde1e083eb50752b",
 "teams.json":"789932ea439fcc9dd28ecf4a4e367c727c58335086cb005624f56348c4e9bfa9",
-"ventana.json":"100afb3672b87a6f0b5a5f9c766b6123c5df6e9b9067d22ef5133c7f5159ee8f"
+"ventana.json":"745dbd198d18ba40d32e7aa4b0b862f9697bffa2da2e9f6eaa4299a8531c6cc5"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2172,4 +2174,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-13","version":504,"window":{"from":"2026-12-12","to":"2026-12-23"}}
+},"updatedAt":"2026-12-13","version":505,"window":{"from":"2026-12-12","to":"2026-12-23"}}
