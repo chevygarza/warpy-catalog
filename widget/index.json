@@ -351,6 +351,7 @@
 "river-2027":"eventos/river-2027.json",
 "road-house-2-2027":"eventos/road-house-2-2027.json",
 "romancing-saga-3-destinies-united-2027":"eventos/romancing-saga-3-destinies-united-2027.json",
+"rosalia-the-lux-tour-live-from-miami-2026":"eventos/rosalia-the-lux-tour-live-from-miami-2026.json",
 "royal-rumble-2027-2027":"eventos/royal-rumble-2027-2027.json",
 "rugby-world-cup-2027":"eventos/rugby-world-cup-2027.json",
 "ryder-cup-2027":"eventos/ryder-cup-2027.json",
@@ -1574,6 +1575,7 @@
 "eventos/river-2027.json":"a0d9e03e72ad27af17a993172bb5e31bca5c5554fa8cd6e57743167086841dfb",
 "eventos/road-house-2-2027.json":"b1e067bd9183e2c92677c3ee3c0e7890437023e00405108efe8d5924f04db5f6",
 "eventos/romancing-saga-3-destinies-united-2027.json":"b1f4ddda967e839155fad5e944f64a169694d246850551d8a6205b73e9236548",
+"eventos/rosalia-the-lux-tour-live-from-miami-2026.json":"7bc04ed3c679d9c5e1cf871f26d947e787dc8cda248625c3f896f181a9741733",
 "eventos/royal-rumble-2027-2027.json":"a960429687241eef8ae22fdeca3ced12d6d2644fdbb6c5a721d532d4ce5e9a56",
 "eventos/rugby-world-cup-2027.json":"c08ab25546614fb8d351f7da6a68d50beebe827ff6bfb003ac648ef29c6b7c98",
 "eventos/ryder-cup-2027.json":"f6cb96a92c35529636d09fb4b3852068911c3977daed801bbc222309fc68c978",
@@ -1706,7 +1708,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"0b08d42e60ab9455d2ad32a873a88eb80938cf4705b11b4d5df91c9c5439bf36",
-"ventana.json":"4e342e2a24e954a264acc4fafa069fe5171bc1dd905e8a4136cbada068dd42a0"
+"ventana.json":"c4dea281f97bc5967a69a4d086b19515579aeacb9d351c5b7faea97b7f3bd9bd"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2169,4 +2171,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-15","version":514,"window":{"from":"2026-12-14","to":"2026-12-25"}}
+},"updatedAt":"2026-12-15","version":515,"window":{"from":"2026-12-14","to":"2026-12-25"}}
