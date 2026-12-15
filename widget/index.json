@@ -354,6 +354,7 @@
 "rosalia-the-lux-tour-live-from-miami-2026":"eventos/rosalia-the-lux-tour-live-from-miami-2026.json",
 "royal-rumble-2027-2027":"eventos/royal-rumble-2027-2027.json",
 "rugby-world-cup-2027":"eventos/rugby-world-cup-2027.json",
+"ryan-garcia-vs-teofimo-lopez-2027":"eventos/ryan-garcia-vs-teofimo-lopez-2027.json",
 "ryder-cup-2027":"eventos/ryder-cup-2027.json",
 "sagrada-familia-2026":"eventos/sagrada-familia-2026.json",
 "se-regalan-dudas-2026":"eventos/se-regalan-dudas-2026.json",
@@ -1579,6 +1580,7 @@
 "eventos/rosalia-the-lux-tour-live-from-miami-2026.json":"7bc04ed3c679d9c5e1cf871f26d947e787dc8cda248625c3f896f181a9741733",
 "eventos/royal-rumble-2027-2027.json":"a960429687241eef8ae22fdeca3ced12d6d2644fdbb6c5a721d532d4ce5e9a56",
 "eventos/rugby-world-cup-2027.json":"c08ab25546614fb8d351f7da6a68d50beebe827ff6bfb003ac648ef29c6b7c98",
+"eventos/ryan-garcia-vs-teofimo-lopez-2027.json":"f8ce42aae55058ad02e4cc31467698aa8cec5bb769e537161e37485f68e8d3c6",
 "eventos/ryder-cup-2027.json":"f6cb96a92c35529636d09fb4b3852068911c3977daed801bbc222309fc68c978",
 "eventos/sagrada-familia-2026.json":"263b3716165222bd56316174eba36b1aa272bc3e7d2ed1c994b6ad5e45fdc43a",
 "eventos/se-regalan-dudas-2026.json":"50157412f842f48e2c19f7db540b30a4b6740f5fb60ea3a0e8ab412d0ee77bcc",
@@ -1709,7 +1711,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"f3623397178e2e3e554f30eae6d4857973df04ccab6bae9a3c0c572a858b9c0c",
-"ventana.json":"c8e19e80c2bd6d895ec6dd1a82f95c5c052f88a2c9984dbceb0178b23e0067a0"
+"ventana.json":"1d60421f48734a6973ca814a14ef131d2760424451f6ab319c60ec5f20cbad0f"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2185,4 +2187,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-15","version":516,"window":{"from":"2026-12-14","to":"2026-12-25"}}
+},"updatedAt":"2026-12-15","version":517,"window":{"from":"2026-12-14","to":"2026-12-25"}}
