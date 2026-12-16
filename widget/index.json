@@ -1,4 +1,7 @@
 {"events":{
+"2027-merida-pokemon-regional-championships-2027":"eventos/2027-merida-pokemon-regional-championships-2027.json",
+"2027-monterrey-pokemon-regional-championships-2027":"eventos/2027-monterrey-pokemon-regional-championships-2027.json",
+"2027-pokemon-world-championships-2027":"eventos/2027-pokemon-world-championships-2027.json",
 "24-jump-street-2027":"eventos/24-jump-street-2027.json",
 "a-minecraft-movie-squared-2027":"eventos/a-minecraft-movie-squared-2027.json",
 "a-place-in-hell-2027":"eventos/a-place-in-hell-2027.json",
@@ -335,7 +338,9 @@
 "playstation-pulse-2026":"eventos/playstation-pulse-2026.json",
 "pokemon-30th-celebration-set-2026":"eventos/pokemon-30th-celebration-set-2026.json",
 "pokemon-go-tour-2027-2027":"eventos/pokemon-go-tour-2027-2027.json",
+"pokemon-horizons-season-4wonders-ahead-2027":"eventos/pokemon-horizons-season-4wonders-ahead-2027.json",
 "pokemon-tcg-mega-evolutiondelta-reign-2026":"eventos/pokemon-tcg-mega-evolutiondelta-reign-2026.json",
+"pokemon-tcg-mega-evolutionflowing-fists-2027":"eventos/pokemon-tcg-mega-evolutionflowing-fists-2027.json",
 "pokemon-winds-and-waves-2027":"eventos/pokemon-winds-and-waves-2027.json",
 "posadas-2026":"eventos/posadas-2026.json",
 "premier-league":"eventos/premier-league.json",
@@ -1237,6 +1242,9 @@
 "equipos/mlb-baseball-146.json":"ec406025b6e2c10cf542655ca5f5463bc377b2cced93bbc09263fa5f71f74b90",
 "equipos/mlb-baseball-147.json":"4c1e46c87d4f77b3d3323bec98c2dccc5150bb4007258ebc41d31e1e263167e9",
 "equipos/mlb-baseball-158.json":"28382795ca4c52167c7f60799de125427be4cda52f2970737d7091142644c77f",
+"eventos/2027-merida-pokemon-regional-championships-2027.json":"b5a1515cfa955b75c590e5e5fb324e162fb469fffc34be64e3ef980662ed47e3",
+"eventos/2027-monterrey-pokemon-regional-championships-2027.json":"79ba958b09b7d570ac580596df0e6b68ab96d08ddb2b75dd4d1f04c4b9f2f1cc",
+"eventos/2027-pokemon-world-championships-2027.json":"9fcca08cbbac0e75eb0b231c45249fcd188c210ab0eef73779b8e55aff4bb3fe",
 "eventos/24-jump-street-2027.json":"1b7692903bf30186fe374f7b9956912f51d5aa8123fd81a65556cd99cd3d6db9",
 "eventos/a-minecraft-movie-squared-2027.json":"c0545978f1a4aa71f67ad08b9fd0e7a38411a347224b200985251b038352dbfb",
 "eventos/a-place-in-hell-2027.json":"e14c05046c0b487d0c26c35fa3ed674f53b24a5be842427bcd971d903ac1f9e6",
@@ -1573,7 +1581,9 @@
 "eventos/playstation-pulse-2026.json":"90e356370518b320b43707a370d794cabb15caa353bddf3efc6fd0b0cace763a",
 "eventos/pokemon-30th-celebration-set-2026.json":"290d41c090fc118f409434bb9404f78fb7141bd22beb4a37a57d38950ce89dcb",
 "eventos/pokemon-go-tour-2027-2027.json":"4ad8d3d0fcedebbd647eefb5849aeaac7a3cd2fb7b0f3b3ec1ae48f99894c448",
+"eventos/pokemon-horizons-season-4wonders-ahead-2027.json":"21236bd4104f27f100697b563db411e27ccd44e9211a8dac514169f1ebfd6077",
 "eventos/pokemon-tcg-mega-evolutiondelta-reign-2026.json":"79093b98c9f29cde85fe8e1bb95b61a76b8650ddaec2f852676f9a4633387783",
+"eventos/pokemon-tcg-mega-evolutionflowing-fists-2027.json":"ec6f084f4822a1636d83001085ecc1afd8d12e5c2a5bc68a6f9a11468503bbd5",
 "eventos/pokemon-winds-and-waves-2027.json":"239c2dadac659faf061571eec59d0abf1c2e906044ee0e78146e662477b53c7a",
 "eventos/posadas-2026.json":"b2ff8c16a7681ea797da56135db72601f7ad22720248beb3d343eb8244ef3a6c",
 "eventos/premier-league.json":"a9aa779072ca0b2fa1765d1f6edf7830b8d2cb751052568441162a3c83eafa6f",
@@ -1735,7 +1745,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"56ae6d515522ef21df4483676c85a892bc43206089766205d781b92d404e2fc2",
-"ventana.json":"38ae6efe4eea1031372e9d6205dc7c56756fcbfacded2e07173f4274cdd35f6c"
+"ventana.json":"0429cd9014446cf77161f4a1ad5865f42e100bfa1936374a3e6e4a8f2be9e982"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2223,4 +2233,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-16","version":520,"window":{"from":"2026-12-15","to":"2026-12-26"}}
+},"updatedAt":"2026-12-16","version":521,"window":{"from":"2026-12-15","to":"2026-12-26"}}
