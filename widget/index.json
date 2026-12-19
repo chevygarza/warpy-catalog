@@ -239,6 +239,7 @@
 "jaron-ennis-vs-josh-kelly-2027":"eventos/jaron-ennis-vs-josh-kelly-2027.json",
 "javier-rosas-2027":"eventos/javier-rosas-2027.json",
 "john-rambo-2027":"eventos/john-rambo-2027.json",
+"jujutsu-kaisen-season-4-2027":"eventos/jujutsu-kaisen-season-4-2027.json",
 "jumanji-open-world-2026":"eventos/jumanji-open-world-2026.json",
 "juneteenth-2027":"eventos/juneteenth-2027.json",
 "just-picture-it-2027":"eventos/just-picture-it-2027.json",
@@ -1495,6 +1496,7 @@
 "eventos/jaron-ennis-vs-josh-kelly-2027.json":"8ed4a47610b544d474cac3cd14939ca97f41f09156d1e9ea63086997a662f850",
 "eventos/javier-rosas-2027.json":"24f14bb7d0e3b6ca90ecb5e4704659b42ff627ed20ed55d99ad2a67ae89c0845",
 "eventos/john-rambo-2027.json":"693956f5adbf2bef932b25618af4b98d2e8d705b813ee5e381985a86867f37ec",
+"eventos/jujutsu-kaisen-season-4-2027.json":"cec1d5a5dec388d871e313d7d6638710799504954ac1efcdfbebd43d5861e72e",
 "eventos/jumanji-open-world-2026.json":"c341f71633eb11a7327567270823e97735279146ad7b58dd0d087ddabb87fc23",
 "eventos/juneteenth-2027.json":"5716a9c809ad61413b39b5e350d343d0292d0c60761231487b72379bbbdb5a78",
 "eventos/just-picture-it-2027.json":"28eeb7fba9c9de0c08c51d583a32a9bf35340a55c2435dd5df7a720918b17c5e",
@@ -1771,7 +1773,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"f6372d03b3eb136d810ab81d145432734c355d39483ee5b935870f133070cbc2"
+"ventana.json":"7de03fbcbbb65683b7fe2640041d3271485fa65c6d131efb98856b68d8d78f6d"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2242,4 +2244,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-19","version":567,"window":{"from":"2026-12-18","to":"2026-12-29"}}
+},"updatedAt":"2026-12-19","version":568,"window":{"from":"2026-12-18","to":"2026-12-29"}}
