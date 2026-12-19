@@ -236,6 +236,7 @@
 "iphone-duo":"eventos/iphone-duo.json",
 "jake-paul-vs-cedric-doumbe-2026":"eventos/jake-paul-vs-cedric-doumbe-2026.json",
 "jaron-ennis-vs-josh-kelly-2027":"eventos/jaron-ennis-vs-josh-kelly-2027.json",
+"javier-rosas-2027":"eventos/javier-rosas-2027.json",
 "john-rambo-2027":"eventos/john-rambo-2027.json",
 "jumanji-open-world-2026":"eventos/jumanji-open-world-2026.json",
 "juneteenth-2027":"eventos/juneteenth-2027.json",
@@ -1490,6 +1491,7 @@
 "eventos/iphone-duo.json":"94d29ee1f3c5a2839a1d80ba182be1e9a43171bd42fb2c8ef24f220366294ee7",
 "eventos/jake-paul-vs-cedric-doumbe-2026.json":"a296922b99fcc8284abbb40900ebb5406dacc235378c1d1970d35925092ae44f",
 "eventos/jaron-ennis-vs-josh-kelly-2027.json":"8ed4a47610b544d474cac3cd14939ca97f41f09156d1e9ea63086997a662f850",
+"eventos/javier-rosas-2027.json":"24f14bb7d0e3b6ca90ecb5e4704659b42ff627ed20ed55d99ad2a67ae89c0845",
 "eventos/john-rambo-2027.json":"693956f5adbf2bef932b25618af4b98d2e8d705b813ee5e381985a86867f37ec",
 "eventos/jumanji-open-world-2026.json":"c341f71633eb11a7327567270823e97735279146ad7b58dd0d087ddabb87fc23",
 "eventos/juneteenth-2027.json":"5716a9c809ad61413b39b5e350d343d0292d0c60761231487b72379bbbdb5a78",
@@ -1767,7 +1769,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"e18eff16cdd2370600d3ceb38fa4b64b318f3c478ef58470df3c45a071341875",
-"ventana.json":"73c19165be2ce27d27747f5f98c6c0925897e7daf07d3df33a972125b7f4dc2a"
+"ventana.json":"2248dd63a621dabeb1ed3d1e45e9d9a2a58591c85ccac8f105a2ccb755247bc7"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2238,4 +2240,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-19","version":547,"window":{"from":"2026-12-18","to":"2026-12-29"}}
+},"updatedAt":"2026-12-19","version":548,"window":{"from":"2026-12-18","to":"2026-12-29"}}
