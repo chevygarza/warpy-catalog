@@ -1560,7 +1560,7 @@
 "eventos/nba-finals-2027.json":"c77e863095855aae9b9b490e513fe565ec06a94d722475c7a5a8a7932e210a23",
 "eventos/nba.json":"e3d6ec5e19fe308bb1485a5f6ead00b39fde71c3fe296ca7a6a829f9e0d9e1a9",
 "eventos/new-year-2027.json":"1057195ea55d068b5b4ca051f7d5623849d6d7ab2b7161341d8ad0e211c8aea7",
-"eventos/new-york-auto-show-2027-2027.json":"4062cc78487b3cea361e2a55ce14b001428d244614accf92410ab0352c2637c8",
+"eventos/new-york-auto-show-2027-2027.json":"a0bf01cca4c1275e69a5a92d5bb11675a662c641457304cd98896a1006d5acf6",
 "eventos/new-york-comic-con-2027-2027.json":"6c419f5c415c525a63c077b00e1c0228d459ff44d041a0fd3b58d1ae4be6884c",
 "eventos/nfl-kickoff-2026.json":"d25ca00d0ff39d6d1ac344ffc0ecc499bcce804e0a0b0019b1c61bedc505965b",
 "eventos/nfl.json":"6725ca5549f0ce73316acd97d0990af30a350e36f6e44e1cb0538045848f5dbe",
@@ -1769,7 +1769,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"e18eff16cdd2370600d3ceb38fa4b64b318f3c478ef58470df3c45a071341875",
-"ventana.json":"abdf403831efd1ffac4b19e3dba3d3573f10ebf257af95713dcf2aba39105bf0"
+"ventana.json":"abca0ec1b420c789f321e5b0178692b8380a13ef804389bf061cecd60a67cdfb"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2240,4 +2240,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-19","version":552,"window":{"from":"2026-12-18","to":"2026-12-29"}}
+},"updatedAt":"2026-12-19","version":553,"window":{"from":"2026-12-18","to":"2026-12-29"}}
