@@ -437,6 +437,7 @@
 "the-housemaid-s-secret-2027":"eventos/the-housemaid-s-secret-2027.json",
 "the-joker-wall-art-comic-cover-2027":"eventos/the-joker-wall-art-comic-cover-2027.json",
 "the-legend-of-zelda-2027":"eventos/the-legend-of-zelda-2027.json",
+"the-legend-of-zelda-movie-direct-2026":"eventos/the-legend-of-zelda-movie-direct-2026.json",
 "the-man-with-the-bag-2026":"eventos/the-man-with-the-bag-2026.json",
 "the-morning-show-2027":"eventos/the-morning-show-2027.json",
 "the-mummy-4-2027":"eventos/the-mummy-4-2027.json",
@@ -1690,6 +1691,7 @@
 "eventos/the-housemaid-s-secret-2027.json":"c29e6661ec3f9913d21b5a21de1d4a64d4acc2af7e51df7dd38d8e35d998c7eb",
 "eventos/the-joker-wall-art-comic-cover-2027.json":"ac34fd5ba31a7dce97f298beb4951b27442725b98c5aa7a1769361e232b3f616",
 "eventos/the-legend-of-zelda-2027.json":"cd4f96f27e1538499d28569e8df914c295f4dbb07990a0f88ee186ae79d68c5c",
+"eventos/the-legend-of-zelda-movie-direct-2026.json":"11d7a95f1c7a0080b4b56bf358666e2cef2bfff5b92d082d4ac8dafda3d65a76",
 "eventos/the-man-with-the-bag-2026.json":"6d2dc5d1259ff31ccf1b0f7b5b7ea6cb02e280e40f39b8cbfc3c6581b7b5fda1",
 "eventos/the-morning-show-2027.json":"505a2e625154720ea47d5f2321c0d10d8d41660f396d5900048d014ed4093554",
 "eventos/the-mummy-4-2027.json":"562ba10c8ecd154e2a7beb8ae8dfee13c3da44591c2905632fa2df55a60d382e",
@@ -1765,7 +1767,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"e18eff16cdd2370600d3ceb38fa4b64b318f3c478ef58470df3c45a071341875",
-"ventana.json":"e6ae9bb50b86373b2ec7606230e19ee654ccb6366952a621c194984c40b22ab3"
+"ventana.json":"5d99eff33b52fbeaaedce87cea977c2e06b92955bce0f279e2a8c986d66b269b"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2236,4 +2238,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-19","version":544,"window":{"from":"2026-12-18","to":"2026-12-29"}}
+},"updatedAt":"2026-12-19","version":545,"window":{"from":"2026-12-18","to":"2026-12-29"}}
