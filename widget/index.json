@@ -494,6 +494,7 @@
 "werwulf-2026":"eventos/werwulf-2026.json",
 "whalefall-2026":"eventos/whalefall-2026.json",
 "wild-horse-nine-2026":"eventos/wild-horse-nine-2026.json",
+"wild-orchid-2027":"eventos/wild-orchid-2027.json",
 "wildwood-2026":"eventos/wildwood-2026.json",
 "wimbledon-2027":"eventos/wimbledon-2027.json",
 "windows-surface-and-nvidia-rtx-spark-event-2026":"eventos/windows-surface-and-nvidia-rtx-spark-event-2026.json",
@@ -1751,6 +1752,7 @@
 "eventos/werwulf-2026.json":"e45c40927a59b8da624812851a20068037c6ab5c841e1fd02e17ed6013b4372e",
 "eventos/whalefall-2026.json":"449bb620c891c5dcb82113ac85b6c081f0c240300f6510f07f49e4fe9a39dd84",
 "eventos/wild-horse-nine-2026.json":"d6d194408a0dd508f8a8606ab83ce2ea0c380c864d5104434098f6bd40bdaf3d",
+"eventos/wild-orchid-2027.json":"ddfddc731568143fe7455c7df49ad1bc6d2ad781b294ea3aaaf12e668052b241",
 "eventos/wildwood-2026.json":"138a185f4d48840a0f7e7a17a410b610a0bf2df9124ba6f23e510a74137348bf",
 "eventos/wimbledon-2027.json":"575a23a50ccdcaef9888a86ed51e280fb34817c3e8e15f7c29bfdfe9a5a0fd80",
 "eventos/windows-surface-and-nvidia-rtx-spark-event-2026.json":"feac08e9f5e6da6a9e05753c5d2552190f0f7e57eee5faa36c26e12cbc0a3e44",
@@ -1773,7 +1775,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"1955c3634f3912643d5248effe2ec5eaadca8fd69f902588680fa30e3c73c09c"
+"ventana.json":"18c355c40d01f5f612deabb78de8ca0d5ad09bfa6a0ea1a055aa2daf0484f47f"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2244,4 +2246,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-19","version":569,"window":{"from":"2026-12-18","to":"2026-12-29"}}
+},"updatedAt":"2026-12-19","version":570,"window":{"from":"2026-12-18","to":"2026-12-29"}}
