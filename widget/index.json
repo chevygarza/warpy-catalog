@@ -344,6 +344,7 @@
 "phantom-blade-zero-2026":"eventos/phantom-blade-zero-2026.json",
 "pi-day-2027":"eventos/pi-day-2027.json",
 "pimpinela-2027":"eventos/pimpinela-2027.json",
+"play-house-2027":"eventos/play-house-2027.json",
 "playstation-pulse-2026":"eventos/playstation-pulse-2026.json",
 "pokemon-30th-celebration-set-2026":"eventos/pokemon-30th-celebration-set-2026.json",
 "pokemon-go-tour-2027-2027":"eventos/pokemon-go-tour-2027-2027.json",
@@ -1605,6 +1606,7 @@
 "eventos/phantom-blade-zero-2026.json":"a905a3b4aa750c9f00ed6e1571b49dcd3dae4ab5f0733abb8d7309b3ca9e98e0",
 "eventos/pi-day-2027.json":"66082d8e1e6c6ab4409ce78adb0d9d0633cc1e7bcccf1215bfcdadf0e32b1cea",
 "eventos/pimpinela-2027.json":"3e18eacc4e654cbebed723122946e7ef50ebde1655bffcd7fd60630dc2ca173c",
+"eventos/play-house-2027.json":"b993f252c8d655398788a2738a6cd92a386a0cd9da259686682012c1f8b81a6a",
 "eventos/playstation-pulse-2026.json":"90e356370518b320b43707a370d794cabb15caa353bddf3efc6fd0b0cace763a",
 "eventos/pokemon-30th-celebration-set-2026.json":"290d41c090fc118f409434bb9404f78fb7141bd22beb4a37a57d38950ce89dcb",
 "eventos/pokemon-go-tour-2027-2027.json":"4ad8d3d0fcedebbd647eefb5849aeaac7a3cd2fb7b0f3b3ec1ae48f99894c448",
@@ -1781,7 +1783,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"785b8cf12ce874bb3443d3ad44c7cd0446742b375c02d63973befe7aa9dcb7a5"
+"ventana.json":"ec8198c162793a60816c211b3c997fd34c9c853d4df1ea11a5ceb6d71ca29a1d"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2252,4 +2254,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":573,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":574,"window":{"from":"2026-12-19","to":"2026-12-30"}}
