@@ -344,6 +344,7 @@
 "outside-lands-2027-2027":"eventos/outside-lands-2027-2027.json",
 "ozzfest-2027":"eventos/ozzfest-2027.json",
 "pablo-alboran-2026":"eventos/pablo-alboran-2026.json",
+"pandora-2027":"eventos/pandora-2027.json",
 "panic-carefully-2027":"eventos/panic-carefully-2027.json",
 "panteon-rococo-2026":"eventos/panteon-rococo-2026.json",
 "paranormal-activity-8-2027":"eventos/paranormal-activity-8-2027.json",
@@ -1622,6 +1623,7 @@
 "eventos/outside-lands-2027-2027.json":"caf8bac79335696dae42ec4e5631b0d0fef16c016f1e539b308f946ccb2d0184",
 "eventos/ozzfest-2027.json":"45ac5562a8f44b84c302d84a979d215b4507cf2e789467fb598391fae8383489",
 "eventos/pablo-alboran-2026.json":"d1ed4d8ecee7734441c89f0aa4f9e63e7e315e7dbf9519e384df07946a998c86",
+"eventos/pandora-2027.json":"f395e40b1c8336fe0c4c056967d8881537745a394342d8ec01093095fab5869c",
 "eventos/panic-carefully-2027.json":"50101546d748f419e309759d3f1abd78fd378d6ab8cfaca2f7803477ce9f5797",
 "eventos/panteon-rococo-2026.json":"592298f51da5f0bfdc337f6425469c0978b233a4a2c2992773618dc36d847cef",
 "eventos/paranormal-activity-8-2027.json":"f1e9151f0d1ba04219774339272978ef9b327bfda1681d78e22e60b2d4ceb404",
@@ -1815,7 +1817,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"eb4209b50663039312cf512f1a7fb2dfeb78a346fe423f3b43abec3ad8ff6a54",
-"ventana.json":"547e1687722e50a4fcc49bc98b734eb86248f074d2a03090cd36cb5063126fe8"
+"ventana.json":"3e0ce83df2185e512db687cabfb15fde71ed80181cf3cf8aa8004deb9d1c984b"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2286,4 +2288,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":591,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":592,"window":{"from":"2026-12-19","to":"2026-12-30"}}
