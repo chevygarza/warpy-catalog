@@ -277,6 +277,7 @@
 "luis-miguel-2027":"eventos/luis-miguel-2027.json",
 "luis-miguel-2027-10":"eventos/luis-miguel-2027-10.json",
 "luis-miguel-2027-11":"eventos/luis-miguel-2027-11.json",
+"luis-miguel-2027-12":"eventos/luis-miguel-2027-12.json",
 "luis-miguel-2027-2":"eventos/luis-miguel-2027-2.json",
 "luis-miguel-2027-3":"eventos/luis-miguel-2027-3.json",
 "luis-miguel-2027-4":"eventos/luis-miguel-2027-4.json",
@@ -1550,6 +1551,7 @@
 "eventos/lucha-kingdom-2026.json":"3f174624c6bd4bd4972263bad7b75acebaed3dac9b304f40f78c11c2bbecb813",
 "eventos/luis-miguel-2027-10.json":"392a9d2295ab33c894a070a74fcc48c6e93ed72c64248bc6e1bbf795f08e83a1",
 "eventos/luis-miguel-2027-11.json":"680db6c4350110e53399d661c86c7c29cb6d3df9e5021e7d2d5ee0550dc99c94",
+"eventos/luis-miguel-2027-12.json":"6bc4deda5170706cbd3a7cbbf65de8f0bd4677a7afe199ee7455c3a35fe774e4",
 "eventos/luis-miguel-2027-2.json":"fae45421675a461999dcbced6d4cadede544cd52c8a7cb6a4a63ce21270660e9",
 "eventos/luis-miguel-2027-3.json":"ce85ab6e795a94b39ebd9f5d2d3da35c079bedf50b637e1cbcff944d15bd3eac",
 "eventos/luis-miguel-2027-4.json":"5230570a1fd47942875d0a6e885940cd2f700643d40aa41eb7667df6f34d6f9d",
@@ -1807,7 +1809,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"dc947732ea876f8eb48d59effd476fa4c82bc41c3e3e8422fd88c715fa218eb7"
+"ventana.json":"1690d0c20f5e61e1e393b26ba037ecf84c730a51311b9214f0b5daae75838cad"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2278,4 +2280,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":586,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":587,"window":{"from":"2026-12-19","to":"2026-12-30"}}
