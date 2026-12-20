@@ -418,6 +418,7 @@
 "survivor-series-wargames-2026-2026":"eventos/survivor-series-wargames-2026-2026.json",
 "sxsw-2027-2027":"eventos/sxsw-2027-2027.json",
 "talent-land-2027-2027":"eventos/talent-land-2027-2027.json",
+"tame-impala-2027":"eventos/tame-impala-2027.json",
 "tangled-2028":"eventos/tangled-2028.json",
 "tecate-pa-l-norte-2027":"eventos/tecate-pa-l-norte-2027.json",
 "tesla-roadster-2026":"eventos/tesla-roadster-2026.json",
@@ -1680,6 +1681,7 @@
 "eventos/survivor-series-wargames-2026-2026.json":"0bb579852b6e574e421c66fd11789fd47ba49879e6d6c847ab82327a5a32d499",
 "eventos/sxsw-2027-2027.json":"deaae1a141389f56613ef9d0b8ee6067f292e1e9342b9e3dc5a38af21efa073b",
 "eventos/talent-land-2027-2027.json":"39f930f2089d284bc30d33e0d93328a67a76fbdf776518958960c2dbe4ece6aa",
+"eventos/tame-impala-2027.json":"72413a99ec5b2932e497c911be872d1d0c9d746b71a200d57ddd9df14da95a9f",
 "eventos/tangled-2028.json":"df83f51c9d7fdd9d5627c233589a163df81037e739289c4325eab0cba0de5875",
 "eventos/tecate-pa-l-norte-2027.json":"8ec6ab169d268a2f83ba5a8ef093c74a728408f5de722018beaced60374b78ce",
 "eventos/tesla-roadster-2026.json":"a0186cbc6e0a464b5f01c2d41ba28e8b71a77ebda1fd3e971f4266e9797e90a4",
@@ -1783,7 +1785,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"ec8198c162793a60816c211b3c997fd34c9c853d4df1ea11a5ceb6d71ca29a1d"
+"ventana.json":"f744d708281a5359c2a4c96b44fbd17f8f79b755b82cc69e187a913c85b6537f"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2254,4 +2256,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":574,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":575,"window":{"from":"2026-12-19","to":"2026-12-30"}}
