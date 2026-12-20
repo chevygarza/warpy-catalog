@@ -256,6 +256,7 @@
 "la-firma-2026":"eventos/la-firma-2026.json",
 "la-liga":"eventos/la-liga.json",
 "la-mole-2027-2027":"eventos/la-mole-2027-2027.json",
+"la-oreja-de-van-gogh-2027":"eventos/la-oreja-de-van-gogh-2027.json",
 "labor-day-us-2026":"eventos/labor-day-us-2026.json",
 "leagues-cup":"eventos/leagues-cup.json",
 "leap-day-2028":"eventos/leap-day-2028.json",
@@ -1533,6 +1534,7 @@
 "eventos/la-firma-2026.json":"b01391f53714af37b5ec0f33ef5ad6ba830d0a8d9a318ca145a2c8ae3d482ee3",
 "eventos/la-liga.json":"7892e7234dbd9044af86539bca164b1f0424b4ac873d1511d6d0fedce219e224",
 "eventos/la-mole-2027-2027.json":"063b5ac8d1d43ca67cb228efae9529e74473e8add5ac8d496ec8a77e0f9745a0",
+"eventos/la-oreja-de-van-gogh-2027.json":"1740e46a51ae2c5328058bc259d51e235bb788164091d5ea64324ebe46a51b8f",
 "eventos/labor-day-us-2026.json":"144d6b41aae106dee2071e2cc4e8dbf2b1010d25857299b7d28da6956281beac",
 "eventos/leagues-cup.json":"8a344ea78bc19901fed2640e2acdbce582709826a8f543d5db0fcbd81f433edb",
 "eventos/leap-day-2028.json":"172d957179a63facdeed57b6dcc7c9eab1f72398f27d93693a86b3f93e7da000",
@@ -1813,7 +1815,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"eb4209b50663039312cf512f1a7fb2dfeb78a346fe423f3b43abec3ad8ff6a54",
-"ventana.json":"90bd818f66ce6df10de7704de45bb56a0a083a40582996ea06993e6f37634eea"
+"ventana.json":"547e1687722e50a4fcc49bc98b734eb86248f074d2a03090cd36cb5063126fe8"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2284,4 +2286,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":590,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":591,"window":{"from":"2026-12-19","to":"2026-12-30"}}
