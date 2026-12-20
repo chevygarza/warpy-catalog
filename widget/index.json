@@ -276,6 +276,7 @@
 "lucha-kingdom-2026":"eventos/lucha-kingdom-2026.json",
 "luis-miguel-2027":"eventos/luis-miguel-2027.json",
 "luis-miguel-2027-2":"eventos/luis-miguel-2027-2.json",
+"luis-miguel-2027-3":"eventos/luis-miguel-2027-3.json",
 "lunar-new-year-2027":"eventos/lunar-new-year-2027.json",
 "lyrids-2027":"eventos/lyrids-2027.json",
 "macbook-pro-14-m6-2026":"eventos/macbook-pro-14-m6-2026.json",
@@ -1540,6 +1541,7 @@
 "eventos/lp-2026.json":"f38d01d88f48442a41a68007e2b2aff2347b7d848ef7d77ccba94b9b0f02009d",
 "eventos/lucha-kingdom-2026.json":"3f174624c6bd4bd4972263bad7b75acebaed3dac9b304f40f78c11c2bbecb813",
 "eventos/luis-miguel-2027-2.json":"fae45421675a461999dcbced6d4cadede544cd52c8a7cb6a4a63ce21270660e9",
+"eventos/luis-miguel-2027-3.json":"ce85ab6e795a94b39ebd9f5d2d3da35c079bedf50b637e1cbcff944d15bd3eac",
 "eventos/luis-miguel-2027.json":"3a509beae4d1bc4405073034fca83aa4bd541637c719c0c98242512fda4dd308",
 "eventos/lunar-new-year-2027.json":"5c2ac758634bd35382373d47bf95226d1abaebad1fbe8e78d169382b1b177384",
 "eventos/lyrids-2027.json":"181e12152796c85af720a272118d82008fa634a55f5798823bec8644a45231cf",
@@ -1789,7 +1791,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"21579ce78d1a0794b2e1544d467045866585b23e0a7c4082b032a05512cc4439"
+"ventana.json":"ec9bc9b73e93c1cac962580a83e37e50ffd7c1cc771078e153f07309c832e848"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2260,4 +2262,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":577,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":578,"window":{"from":"2026-12-19","to":"2026-12-30"}}
