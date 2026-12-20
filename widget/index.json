@@ -121,6 +121,7 @@
 "david-benavidez-vs-michal-cieslak-2026":"eventos/david-benavidez-vs-michal-cieslak-2026.json",
 "day-drinker-2027":"eventos/day-drinker-2027.json",
 "days-of-thunder-2-2028":"eventos/days-of-thunder-2-2028.json",
+"deep-purple-2027":"eventos/deep-purple-2027.json",
 "devin-haney-vs-liam-paro-2026":"eventos/devin-haney-vs-liam-paro-2026.json",
 "dia-de-la-candelaria-2027":"eventos/dia-de-la-candelaria-2027.json",
 "dia-de-la-constitucion-2027":"eventos/dia-de-la-constitucion-2027.json",
@@ -1397,6 +1398,7 @@
 "eventos/david-benavidez-vs-michal-cieslak-2026.json":"eafb2ca188973a3d672c0024ac2ba8994109649ed532a95ccba5ca1301ba90d1",
 "eventos/day-drinker-2027.json":"c4bd1656220d19462f189add3e86d3c6b92af9b8e2a6d243d2d97a6f07fd7e1f",
 "eventos/days-of-thunder-2-2028.json":"b32d0da1156da228dae33624b1fe9ab816bb19ca381f66674aaba875b7d93f8e",
+"eventos/deep-purple-2027.json":"50f64c8bb428a2fdacf190d048bf77c8f49c70c0a744fa8634659b70f722d0ce",
 "eventos/devin-haney-vs-liam-paro-2026.json":"b400ceb6390d43376cfeed5e4a49c96ebd8eaffa50e55d1b4ba86b5985200bd0",
 "eventos/dia-de-la-candelaria-2027.json":"870e12c3c691cab82b5baf4f1ba00cd3d6955f19b58dae608f61e4e89ba0fd29",
 "eventos/dia-de-la-constitucion-2027.json":"960b2edef747d4976be32ce00fe24e3f5658ebc7945c77fe124f921bdc0bc1ab",
@@ -1811,7 +1813,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"eb4209b50663039312cf512f1a7fb2dfeb78a346fe423f3b43abec3ad8ff6a54",
-"ventana.json":"a3a4f5eebbbe2ecb5f19d6110a1170da58b2521215ae660fc27291f661a29059"
+"ventana.json":"90bd818f66ce6df10de7704de45bb56a0a083a40582996ea06993e6f37634eea"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2282,4 +2284,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-20","version":589,"window":{"from":"2026-12-19","to":"2026-12-30"}}
+},"updatedAt":"2026-12-20","version":590,"window":{"from":"2026-12-19","to":"2026-12-30"}}
