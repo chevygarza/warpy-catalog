@@ -352,6 +352,7 @@
 "pokemon-tcg-mega-evolutionflowing-fists-2027":"eventos/pokemon-tcg-mega-evolutionflowing-fists-2027.json",
 "pokemon-winds-and-waves-2027":"eventos/pokemon-winds-and-waves-2027.json",
 "posadas-2026":"eventos/posadas-2026.json",
+"possession-2027":"eventos/possession-2027.json",
 "premier-league":"eventos/premier-league.json",
 "presidents-day-2027":"eventos/presidents-day-2027.json",
 "pro-and-tell-2026":"eventos/pro-and-tell-2026.json",
@@ -1611,6 +1612,7 @@
 "eventos/pokemon-tcg-mega-evolutionflowing-fists-2027.json":"ec6f084f4822a1636d83001085ecc1afd8d12e5c2a5bc68a6f9a11468503bbd5",
 "eventos/pokemon-winds-and-waves-2027.json":"239c2dadac659faf061571eec59d0abf1c2e906044ee0e78146e662477b53c7a",
 "eventos/posadas-2026.json":"b2ff8c16a7681ea797da56135db72601f7ad22720248beb3d343eb8244ef3a6c",
+"eventos/possession-2027.json":"ee6ba3bb91a251911fbd17c4381d1a895ee83aa2331bc17c46c5b1a4e5e2f44d",
 "eventos/premier-league.json":"4e33c515e9818c4fc13ad514ab0292bc13d975a90c6594febd045a74f956dc2b",
 "eventos/presidents-day-2027.json":"fbf32a4c0e74cd238d3ebdf6ce50af76d37dccc4474a5475add5027355eca5ee",
 "eventos/pro-and-tell-2026.json":"55b9fe0f29453ab0205308998903e1250993327f318e9ce592f32ec6d008b1ea",
@@ -1777,7 +1779,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"b469e6821183e371934ca6020ef50e2d1f98f860353136b2fba2385f63a0b827",
-"ventana.json":"ce96bb4c1911394e3ebfbac0be9a3179d641ce91b916ba985b1ede37fcb2fb3d"
+"ventana.json":"c97ac29315ff09e0c471c25c7f22a4d6307823534945b5c040619e74ff184eb4"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2248,4 +2250,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-19","version":571,"window":{"from":"2026-12-18","to":"2026-12-29"}}
+},"updatedAt":"2026-12-19","version":572,"window":{"from":"2026-12-19","to":"2026-12-30"}}
