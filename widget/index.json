@@ -1583,7 +1583,7 @@
 "eventos/metro-2039-2027.json":"757f7b2623ad98a90036e4d031c1d838f488ddfbf219b5ab34c26fd7c8e44826",
 "eventos/metroid-ravenous-2027.json":"a30c514c0dbece69be0ba5a4adc03dd7a66c07fe84fe906efb7f6b86cfdb77b8",
 "eventos/metroid-ravenous-direct-2027.json":"3b8618febc10776bf964dfb98072073326934bb46b2c71ee3de3d07781da1906",
-"eventos/mlb.json":"c256aa9c3d7f01f178580285943cf935036c0c5f43c5844610559230418dd5b1",
+"eventos/mlb.json":"4961cb2cba583a64d549c2ae8e0ab7b7430084cfc4f14ecdcffcc4894d501692",
 "eventos/mlk-day-2027.json":"99522e6477f01b6e550f72f0625a9c62afda96173838d17da53d777869bdda86",
 "eventos/mls.json":"4e7676eafd239fcf6449a1a4a65ba1bc06985f0c3c3c11f00e519dd564c73065",
 "eventos/molotov-2026.json":"044288008c46a5c50196dd50dd2f56dfb8f6e146f28edaf86c3fc3019077185e",
@@ -1696,7 +1696,7 @@
 "eventos/spain-vs-chile-women-2026.json":"a4723082f2fcef1225a9f7f8c66e05b50194b86551bd9c75b5608e7192de95b4",
 "eventos/spider-man-beyond-the-spider-verse-2027.json":"4920b870110442de335d829445bfe5441b2ea4e063fc8ba296aec75a194516de",
 "eventos/spirit-awards-2027-2027.json":"83bdff698abbaebfe3b20bf50d3e7af4cd7a7b3178095e72dc91c6bc1872da9f",
-"eventos/spring-equinox-2027-2027.json":"1f2e6e4c5bebd36811d93d29c7373c8b89295f700ca54ba365d622d9f09d5871",
+"eventos/spring-equinox-2027-2027.json":"b137d925576ae9a289b06cc5129713bfeafd1cb166e9f234423d5085f7b0c340",
 "eventos/spyro-a-realm-beyond-2027.json":"abc4e3813b7711cc3095ce8d7139fffe9fe4c260da8c07977573de4475f3e5ef",
 "eventos/star-wars-50th-anniversary-sets-2027.json":"93e3545e8eb7be249d63c844b0857ea6d766bac246d7e0d515c9370dd999a342",
 "eventos/star-wars-celebration-2027-2027.json":"79bbdf3fe041b27c53a9c3590c8aa3e58351904837edd509ec96c030bfad2ccc",
@@ -1816,8 +1816,8 @@
 "eventos/zelda-ocarina-of-time-2026.json":"90507e0158b9c5255ff530053b670318b9054881bc13d54028b64b5a4fe147f5",
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
-"teams.json":"83b8955f6346e8961a40abdfe2ef9e8b061a0c4b905a953c8ec89bc37aa62879",
-"ventana.json":"3a1bd4382079fdac4e9f15027f7bf5a8c6a6d28e5dfc3af35eaca885b4b2f718"
+"teams.json":"7efca2c95e63f7449307ec16865bb5d5dafdf8b02c59a19d6c118ae124878ef5",
+"ventana.json":"0c534054a545becf10cdf35aebba8b6724b2573c6f903add138fa66e7e70b295"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2288,4 +2288,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2026-12-21","version":594,"window":{"from":"2026-12-20","to":"2026-12-31"}}
+},"updatedAt":"2026-12-21","version":595,"window":{"from":"2026-12-20","to":"2026-12-31"}}
