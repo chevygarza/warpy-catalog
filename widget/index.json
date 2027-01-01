@@ -465,6 +465,7 @@
 "shiver-2027":"eventos/shiver-2027.json",
 "shrek-5-2027":"eventos/shrek-5-2027.json",
 "siddhartha-2026":"eventos/siddhartha-2026.json",
+"silo-2027":"eventos/silo-2027.json",
 "silvio-rodriguez-2027":"eventos/silvio-rodriguez-2027.json",
 "silvio-rodriguez-2027-2":"eventos/silvio-rodriguez-2027-2.json",
 "skeletons-2027":"eventos/skeletons-2027.json",
@@ -1823,6 +1824,7 @@
 "eventos/shiver-2027.json":"381310f2d7a4e24833623ea1a2e7cbb304bfd0b8ea109ccfa1f2efb6d96468ae",
 "eventos/shrek-5-2027.json":"77b344fc7d47c692846032c9938a519f8c0b22e7f7ee26cab08da3a471723012",
 "eventos/siddhartha-2026.json":"f10e6eca146a12d1396dae99bd1fccb98faea80c2386bd9680e1478c3c3bc1d2",
+"eventos/silo-2027.json":"eb8d3ed1ff90f1532741b0e0e6eac706457ceada12da98998576dd8f6d9f3f2b",
 "eventos/silvio-rodriguez-2027-2.json":"4ac4f8d010d4779224c8b7937d4102916e94b2c1229c329a3b05dcc64d28a8e5",
 "eventos/silvio-rodriguez-2027.json":"cf36a1214ccbe8bcf760d109065cf5491e75341e414e75da0ac1ef5e3e34b9f5",
 "eventos/skeletons-2027.json":"0127b4786c8f72d2645e0ff45382da867b1d84b9a843d9086abe041532021dba",
@@ -1965,7 +1967,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"0d53215c203d7b709938f9f60ed7334fbef91c21974834ad996076990a05739a",
-"ventana.json":"3a56310b46fb9272cee1337682615f6e77208ce6a953ad38351c84f03d08359f"
+"ventana.json":"cd22b147260f6dd3a5846499409323fbf8e7b819862db8b6c8581115fa9f36ef"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2434,4 +2436,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2027-01-01","version":605,"window":{"from":"2026-12-31","to":"2027-01-11"}}
+},"updatedAt":"2027-01-01","version":606,"window":{"from":"2026-12-31","to":"2027-01-11"}}
