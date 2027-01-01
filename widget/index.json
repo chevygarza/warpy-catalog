@@ -1483,7 +1483,7 @@
 "eventos/crawl-2-2027.json":"066b19d9c5184cf3406592c6aa4fd55962c16010da6119120dcc29ff59637c88",
 "eventos/cricket-world-cup-2027.json":"ab81be53426edb8602bd64518284c43ef49248a9ecc5c9bea7edac11bab243a6",
 "eventos/cultura-cdmx.json":"8343e735c4bf11b7afd6a40c3abfeaf74218c35cb8395bb14a92018d5d092c60",
-"eventos/cultura-eeuu.json":"22f05ce5e76392da37a3feda9e1e3cfdc9638175450c3d118029d1e5cb97cb83",
+"eventos/cultura-eeuu.json":"44161f930cecfa7e771498f7a55eff35cb844e5fef991086d177d87e2111bcc7",
 "eventos/cultura-guadalajara.json":"75f03c096b73de68f432a66a4b8fe6f9d548c2bdf10e78865b9ba53cde47e958",
 "eventos/cultura-monterrey.json":"a90ec0152742e6c3aa64b9fb990ce4d5777d552212057b04b27e3bf428769eec",
 "eventos/cygnus-xl-ng-25-2026.json":"49b147bdac1f6d9a756df3d40aa3d3b40c1be7d63435371d5ac5baad6efeab4f",
@@ -1967,7 +1967,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"0d53215c203d7b709938f9f60ed7334fbef91c21974834ad996076990a05739a",
-"ventana.json":"cd22b147260f6dd3a5846499409323fbf8e7b819862db8b6c8581115fa9f36ef"
+"ventana.json":"60898b58fe98a0d5e8625f76846c37b2da76a9ad794406dd7decb89cab442b5e"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2436,4 +2436,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2027-01-01","version":606,"window":{"from":"2026-12-31","to":"2027-01-11"}}
+},"updatedAt":"2027-01-01","version":607,"window":{"from":"2026-12-31","to":"2027-01-11"}}
