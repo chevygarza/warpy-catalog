@@ -245,6 +245,8 @@
 "jujutsu-kaisen-season-4-2027":"eventos/jujutsu-kaisen-season-4-2027.json",
 "jumanji-open-world-2026":"eventos/jumanji-open-world-2026.json",
 "juneteenth-2027":"eventos/juneteenth-2027.json",
+"junior-h-2027":"eventos/junior-h-2027.json",
+"junior-h-2027-2":"eventos/junior-h-2027-2.json",
 "just-picture-it-2027":"eventos/just-picture-it-2027.json",
 "k-pop-the-debut-2027":"eventos/k-pop-the-debut-2027.json",
 "karol-g-2026":"eventos/karol-g-2026.json",
@@ -336,6 +338,7 @@
 "oktoberfest-2027-2027":"eventos/oktoberfest-2027-2027.json",
 "olympics-brisbane-2032":"eventos/olympics-brisbane-2032.json",
 "olympics-la-2028":"eventos/olympics-la-2028.json",
+"one-punch-man-season-3-part-2-2027":"eventos/one-punch-man-season-3-part-2-2027.json",
 "opening-night-live-2027-2027":"eventos/opening-night-live-2027-2027.json",
 "oppo-find-x10-series-global-launch-2026":"eventos/oppo-find-x10-series-global-launch-2026.json",
 "oracle-red-bull-racing-rb22-f1-race-car-2027":"eventos/oracle-red-bull-racing-rb22-f1-race-car-2027.json",
@@ -400,6 +403,7 @@
 "ryan-garcia-vs-teofimo-lopez-2027":"eventos/ryan-garcia-vs-teofimo-lopez-2027.json",
 "ryder-cup-2027":"eventos/ryder-cup-2027.json",
 "sagrada-familia-2026":"eventos/sagrada-familia-2026.json",
+"samsung-the-first-look-2027-2027":"eventos/samsung-the-first-look-2027-2027.json",
 "se-regalan-dudas-2026":"eventos/se-regalan-dudas-2026.json",
 "seasons-2027":"eventos/seasons-2027.json",
 "selecciones":"eventos/selecciones.json",
@@ -1535,6 +1539,8 @@
 "eventos/jujutsu-kaisen-season-4-2027.json":"cec1d5a5dec388d871e313d7d6638710799504954ac1efcdfbebd43d5861e72e",
 "eventos/jumanji-open-world-2026.json":"c341f71633eb11a7327567270823e97735279146ad7b58dd0d087ddabb87fc23",
 "eventos/juneteenth-2027.json":"5716a9c809ad61413b39b5e350d343d0292d0c60761231487b72379bbbdb5a78",
+"eventos/junior-h-2027-2.json":"d1cfba1abe342b657b6274227754e44b60bf7e6b2077c9499aa8c9c50eab47a2",
+"eventos/junior-h-2027.json":"559d11856da0c0dc21f01acd377cf424399c3e05c62cf1cd5ec66406c0277bfb",
 "eventos/just-picture-it-2027.json":"28eeb7fba9c9de0c08c51d583a32a9bf35340a55c2435dd5df7a720918b17c5e",
 "eventos/k-pop-the-debut-2027.json":"50b57a87b38a0564f54c372c5702eb2a852280692bf1040d274ebdb9e06d66f8",
 "eventos/karol-g-2026-2.json":"c9548a289fca273f9b9eac289b24407819e7a08ad62944fa089001c38a79c760",
@@ -1626,6 +1632,7 @@
 "eventos/oktoberfest-2027-2027.json":"4bbe4940f643d7d92e109fe13965878e21358da0b8bcfc13b40e9141bca1aba4",
 "eventos/olympics-brisbane-2032.json":"eb0039a9a54e35f9fa714ffdb23611d196d0265acb30bd894651d5f6b35448c6",
 "eventos/olympics-la-2028.json":"c80c3587a74ccea7bed154c607c77d422fb7a45fda9296f8f00760dc0a73df6a",
+"eventos/one-punch-man-season-3-part-2-2027.json":"7ce3706560c0cff11179bd3468b31212da5dea819ae84b8fb604205a055b487c",
 "eventos/opening-night-live-2027-2027.json":"110679215049323f0b7a7003757e6ef73874687bea63204824d72f9084a88001",
 "eventos/oppo-find-x10-series-global-launch-2026.json":"0aec4b5f61adfee45ed9ac3596658f870349017f951180a88fd6a91dbb023639",
 "eventos/oracle-red-bull-racing-rb22-f1-race-car-2027.json":"37b6ba71830bfcd5acae7f3f0f5c207014a0a85fb4c20713b5e8afd2d1a73bc4",
@@ -1690,6 +1697,7 @@
 "eventos/ryan-garcia-vs-teofimo-lopez-2027.json":"f8ce42aae55058ad02e4cc31467698aa8cec5bb769e537161e37485f68e8d3c6",
 "eventos/ryder-cup-2027.json":"f6cb96a92c35529636d09fb4b3852068911c3977daed801bbc222309fc68c978",
 "eventos/sagrada-familia-2026.json":"263b3716165222bd56316174eba36b1aa272bc3e7d2ed1c994b6ad5e45fdc43a",
+"eventos/samsung-the-first-look-2027-2027.json":"7b165aafc451b5a49f02c9700ae032365181e25a3e9c6ef3478ecf46ec970264",
 "eventos/se-regalan-dudas-2026.json":"50157412f842f48e2c19f7db540b30a4b6740f5fb60ea3a0e8ab412d0ee77bcc",
 "eventos/seasons-2027.json":"177cadebf537dfc540c633f319998c70a5e46d17998f19f09b342ded080a74a3",
 "eventos/selecciones.json":"1f3d47b52cafcf3d36baca5291b76232acfc372e97d3a1bcd95431dc54e4ef8f",
@@ -1829,7 +1837,7 @@
 "eventos/zero-a-d-the-birth-of-christ-2026.json":"fc4b31e08215df753cb8783f8ea31d35c3188c7778f39b49b03040c9e644bd37",
 "eventos/zz-top-2026.json":"ffd39198801c0bcd8f68f0e761e0de778116a6e29f84541fd39c3abcc0c60a1a",
 "teams.json":"0d53215c203d7b709938f9f60ed7334fbef91c21974834ad996076990a05739a",
-"ventana.json":"a677e9ec1e03d8dcc8965903f0c5da126e6752c7a9bbeebed65c851fbdba7ebc"
+"ventana.json":"aed0bc613493e0be770256076aa2e63ea469237cdc139b54f60bd63f18a48b54"
 },"format":1,"teamEvents":{
 "espn:basketball:1":["nba"],
 "espn:basketball:10":["nba"],
@@ -2298,4 +2306,4 @@
 "mlb:baseball:146":["mlb"],
 "mlb:baseball:147":["mlb"],
 "mlb:baseball:158":["mlb"]
-},"updatedAt":"2027-01-01","version":596,"window":{"from":"2026-12-31","to":"2027-01-11"}}
+},"updatedAt":"2027-01-01","version":597,"window":{"from":"2026-12-31","to":"2027-01-11"}}
