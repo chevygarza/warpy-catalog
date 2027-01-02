@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+  "checkedAt": "2027-01-02T03:33:07.891761+00:00",
   "status": "degraded",
   "sources": {
     "f1": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "temporada terminada (23 partidos pasados; sigue resoluble)",
       "primaryVerified": true,
@@ -13,9 +13,9 @@
       "overrideDecisions": []
     },
     "mlb": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -25,29 +25,19 @@
       "overrideDecisions": []
     },
     "lmb": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
-      "status": "quarantined",
-      "lastSuccessAt": "2026-12-21T13:24:24.202180+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
+      "status": "ok",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
-      "overrideDecisions": [],
-      "reason": [
-        {
-          "area": "coherencia",
-          "verdict": "revisar",
-          "subject": "lmb",
-          "detail": "pasó de 1 a 0 fechas por venir (100% menos, el límite es 30%)",
-          "quote": null
-        }
-      ],
-      "heldSince": "2027-01-01T14:43:38.244025+00:00"
+      "overrideDecisions": []
     },
     "nfl": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -55,9 +45,9 @@
       "overrideDecisions": []
     },
     "nba": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -65,9 +55,9 @@
       "overrideDecisions": []
     },
     "liga-mx": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [
         "anuncio ap2026-cuartos-toluca-atlas-ida: pasó su día (2026-11-25) sin que ESPN lo listara; se quita",
         "anuncio ap2026-cuartos-rayados-america-ida: pasó su día (2026-11-25) sin que ESPN lo listara; se quita",
@@ -94,9 +84,9 @@
       "overrideDecisions": []
     },
     "la-liga": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -104,9 +94,9 @@
       "overrideDecisions": []
     },
     "premier-league": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -114,9 +104,9 @@
       "overrideDecisions": []
     },
     "champions-league": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -124,9 +114,9 @@
       "overrideDecisions": []
     },
     "mls": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -134,9 +124,9 @@
       "overrideDecisions": []
     },
     "leagues-cup": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -144,9 +134,9 @@
       "overrideDecisions": []
     },
     "concachampions": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [
         "Cartaginés vs Inter Miami: sin zona para None, None; hora en UTC"
       ],
@@ -156,9 +146,9 @@
       "overrideDecisions": []
     },
     "copa-del-rey": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -166,9 +156,9 @@
       "overrideDecisions": []
     },
     "supercopa-espana": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -176,9 +166,9 @@
       "overrideDecisions": []
     },
     "uefa-super-cup": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -186,9 +176,9 @@
       "overrideDecisions": []
     },
     "campeones-cup": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -196,9 +186,9 @@
       "overrideDecisions": []
     },
     "campeon-de-campeones": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -206,9 +196,9 @@
       "overrideDecisions": []
     },
     "carabao-cup": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -216,9 +206,9 @@
       "overrideDecisions": []
     },
     "europa-league": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -226,9 +216,9 @@
       "overrideDecisions": []
     },
     "fa-cup": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -236,9 +226,9 @@
       "overrideDecisions": []
     },
     "club-world-cup": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -246,9 +236,9 @@
       "overrideDecisions": []
     },
     "selecciones": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [
         "anuncio nl-2026-cuartos-jam-mex-ida: pasó su día (2026-11-14) sin que ESPN lo listara; se quita",
         "anuncio nl-2026-cuartos-mex-jam-vuelta: pasó su día (2026-11-17) sin que ESPN lo listara; se quita"
@@ -259,298 +249,140 @@
       "overrideDecisions": []
     },
     "conciertos-monterrey": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: a más de 90 días en recinto de menos de 15000: 8",
-        "no entró: letra C · Acoustic 4 vs Zona Roja · 2027-01-30 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · Tributo a Pink Floyd · 2027-02-06 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · Desde El Patio Western Club · 2027-02-12 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · MC Aese · 2027-02-19 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · Finde · 2027-02-26 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · Desierto Drive · 2027-03-13 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · EMJAY · 2027-03-20 · Foro Corona Monterrey, Monterrey",
-        "no entró: letra C · Daniel Migraña · 2027-02-20 · Foro Corona Monterrey, Monterrey",
-        "no entró: recinto chico · Anuel AA · 2027-04-08 · Estadio Banorte, Monterrey",
-        "no entró: recinto chico · Juntos · 2027-04-24 · Estadio Banorte, Monterrey",
-        "no entró: recinto chico · Gipsy Kings by André Reyes · 2027-05-07 · Escenario GNP Seguros, Monterrey",
-        "no entró: recinto chico · Midnight Generation · 2027-05-27 · Escenario GNP Seguros, Monterrey",
-        "no entró: recinto chico · Zurdok · 2027-06-12 · Escenario GNP Seguros, Monterrey"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
-      "overrideDecisions": []
+      "overrideDecisions": [
+        {
+          "occId": "jb-16473169",
+          "subject": "conciertos-monterrey · Junior H",
+          "kept": {
+            "date": "2027-01-29",
+            "time": "21:00"
+          },
+          "source": {
+            "date": "2027-02-13",
+            "time": "21:00"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        },
+        {
+          "occId": "jb-17221684",
+          "subject": "conciertos-monterrey · Interpol · The Black Angels",
+          "kept": {
+            "date": "2027-03-09",
+            "time": "21:00"
+          },
+          "source": {
+            "date": "2027-03-09",
+            "time": "19:00"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        }
+      ]
     },
     "conciertos-cdmx": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "Kenshi Yonezu 2027-02-09: ya publicado por una orden de José; se respeta",
-        "Tame Impala 2027-02-27: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-03: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-05: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-06: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-09: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-11: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-12: ya publicado por una orden de José; se respeta",
-        "Luis Miguel 2027-06-14: ya publicado por una orden de José; se respeta",
-        "sede sin aforo conocido: Foro Red Access (México); letra C",
-        "sede sin aforo conocido: Foro Teambro (Ciudad de México); letra C",
-        "sede sin aforo conocido: Foro Red Access (México); letra C",
-        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
-        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
-        "sede sin aforo conocido: Sala Pepsi Black (Ciudad de México); letra C",
-        "sede sin aforo conocido: Mambo Cafe Insurgentes (México); letra C",
-        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
-        "sede sin aforo conocido: Foro Red Access (México); letra C",
-        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
-        "sede sin aforo conocido: Sala Pepsi Black (Ciudad de México); letra C",
-        "sede sin aforo conocido: El Cantoral  (Mexico); letra C",
-        "sede sin aforo conocido: Foro Stelaris Fiesta Americana Reforma (Ciudad de México); letra C",
-        "sede sin aforo conocido: Foro Red Access (México); letra C",
-        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
-        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: GRAN CARPA SANTA FE (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro SOGEM Wilberto Cantón (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Teatro Balderas (Ciudad de México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro San Rafael (CTMF) (México); letra C",
-        "sede sin aforo conocido: Teatro Jorge Negrete (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Teatro Tepeyac (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Centro Cultural Teatro II (México); letra C",
-        "sede sin aforo conocido: Centro Cultural Teatro II (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "sede sin aforo conocido: Nuevo Teatro Libanés (México); letra C",
-        "no entró: a más de 90 días en recinto de menos de 15000: 51",
-        "no entró: letra C · A*Teens · 2027-01-14 · La Maraka, Ciudad de México",
-        "no entró: letra C · A*Teens · 2027-01-15 · La Maraka, Ciudad de México",
-        "no entró: letra C · NEO 5 La Matrix del Retro · 2027-01-16 · Foro Red Access, México",
-        "no entró: letra C · El Haragan · 2027-01-16 · La Maraka, Ciudad de México",
-        "no entró: letra C · Freya Skye · 2027-01-18 · Auditorio BB, Ciudad de México",
-        "no entró: letra C · Milk Love · 2027-01-20 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Transmetal · 2027-01-23 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Eugenia Leon · 2027-01-24 · La Maraka, Ciudad de México",
-        "no entró: letra C · STRANGEHUMAN · 2027-01-24 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Kaia Lana · 2027-01-28 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Rey Ruiz · 2027-01-28 · La Maraka, Ciudad de México",
-        "no entró: letra C · Mono Blanco · 2027-01-29 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Lori Meyers · 2027-01-29 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Los Amigos Invisibles · 2027-01-29 · La Maraka, Ciudad de México",
-        "no entró: letra C · Pate De Fua · 2027-01-30 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Chucho Rivas · 2027-01-30 · Pabellón del Palacio de los Deportes, Ciudad de México",
-        "no entró: letra C · TrendLine · 2027-01-30 · Foro Red Access, México",
-        "no entró: letra C · Los Yonics · 2027-01-31 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Benditos · 2027-02-01 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Saint Levant · 2027-02-02 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Santiago Cruz · 2027-02-04 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Paula Mattheus · 2027-02-04 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Andres Suarez · 2027-02-05 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Ana Sofi W · 2027-02-05 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Gustavo Lara · 2027-02-05 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
-        "no entró: letra C · Eme Malafe · 2027-02-05 · La Maraka, Ciudad de México",
-        "no entró: letra C · Pastilla · 2027-02-06 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Ernesto D´Alessio · 2027-02-06 · El Cantoral , Mexico",
-        "no entró: letra C · Los Planetas · 2027-02-06 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Lorenzo Antonio · 2027-02-06 · La Maraka, Ciudad de México",
-        "no entró: letra C · HESSE KASSEL · 2027-02-10 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Alberto Barros · 2027-02-10 · La Maraka, Ciudad de México",
-        "no entró: letra C · Fernando Delgadillo · 2027-02-11 · Sala Pepsi Black, Ciudad de México",
-        "no entró: letra C · Carlos Cuevas · 2027-02-11 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Joseph Amado · 2027-02-11 · Mambo Cafe Insurgentes, México",
-        "no entró: letra C · Starship · 2027-02-11 · La Maraka, Ciudad de México",
-        "no entró: letra C · Manoella Torres · 2027-02-12 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Aleks Syntek · 2027-02-12 · La Maraka, Ciudad de México",
-        "no entró: letra C · Yolanda Del Rio · 2027-02-13 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Chacho Gaytán · 2027-02-13 · El Cantoral , Mexico",
-        "no entró: letra C · Kabah · 2027-02-13 · La Maraka, Ciudad de México",
-        "no entró: letra C · Jaime Varela · 2027-02-13 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Susana Zabaleta · 2027-02-17 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · JET · 2027-02-17 · Foro Puebla, Ciudad de México",
-        "no entró: letra C · Tren a Marte · 2027-02-18 · Foro Red Access, México",
-        "no entró: letra C · Daniela Spalla · 2027-02-19 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Bohemia 94 · 2027-02-19 · El Cantoral , Mexico",
-        "no entró: letra C · Percance · 2027-02-20 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Rebel Cats · 2027-02-20 · Sala Pepsi Black, Ciudad de México",
-        "no entró: letra C · Don Tetto · 2027-02-20 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Ricardo Caballero · 2027-02-20 · La Maraka, Ciudad de México",
-        "no entró: letra C · Golden Ganga · 2027-02-21 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Esperon · 2027-02-21 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Antonio Orozco · 2027-02-25 · La Maraka, Ciudad de México",
-        "no entró: letra C · Crush 40 · 2027-02-26 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Raul Di Blasio · 2027-02-26 · La Maraka, Ciudad de México",
-        "no entró: letra C · Depedro · 2027-02-27 · Foro Puebla, Ciudad de México",
-        "no entró: letra C · Omar Márquez · 2027-02-27 · El Cantoral , Mexico",
-        "no entró: letra C · Beta · 2027-02-27 · Pabellón del Palacio de los Deportes, Ciudad de México",
-        "no entró: letra C · MexFloyd · 2027-02-28 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Jacinto · 2027-03-05 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Peter Hook and the Light · 2027-03-05 · Pabellón del Palacio de los Deportes, Ciudad de México",
-        "no entró: letra C · Internacional Orquesta La Típica · 2027-03-05 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · SYML · 2027-03-06 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Tai Sosa · 2027-03-06 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Ana Torroja · 2027-03-06 · La Maraka, Ciudad de México",
-        "no entró: letra C · Vilma Palma e Vampiros · 2027-03-09 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Jorge Cuellar · 2027-03-13 · Auditorio BB, Ciudad de México",
-        "no entró: letra C · Nicho Hinojosa · 2027-03-13 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Amaia · 2027-03-17 · El Lunario del Auditorio Nacional, Ciudad de México",
-        "no entró: letra C · Flamencura · 2027-03-19 · Foro Stelaris Fiesta Americana Reforma, Ciudad de México",
-        "no entró: letra C · Dalú · 2027-03-20 · Foro Red Access, México",
-        "no entró: letra C · Poppy · 2027-03-22 · Pabellón del Palacio de los Deportes, Ciudad de México",
-        "no entró: letra C · Julia Wolf · 2027-03-22 · Foro Puebla, Ciudad de México",
-        "no entró: letra C · Leon Bridges · 2027-03-24 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Chuwi · 2027-03-25 · Foro Puebla, Ciudad de México",
-        "no entró: letra C · Lola Índigo · 2027-03-25 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · TOMORA · 2027-03-26 · Pabellón del Palacio de los Deportes, Ciudad de México",
-        "no entró: letra C · Pol Granch · 2027-03-26 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Conociendo Rusia · 2027-03-27 · Auditorio BB, Ciudad de México",
-        "no entró: letra C · Flor Amargo · 2027-03-29 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · Castlevania Orchestral Concert · 2027-03-30 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · No es otra telenovela mexicana · 2027-01-01 · Teatro SOGEM Wilberto Cantón, México",
-        "no entró: letra C · Cirque Du Soleil ECHO · 2027-01-01 · GRAN CARPA SANTA FE, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-01 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Cirque Du Soleil ECHO · 2027-01-02 · GRAN CARPA SANTA FE, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-02 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Perfume de gardenia · 2027-01-02 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Plim plim · 2027-01-03 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Cirque Du Soleil ECHO · 2027-01-03 · GRAN CARPA SANTA FE, México",
-        "no entró: letra C · Perfume de gardenia · 2027-01-03 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-03 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-01-04 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-08 · Teatro Jorge Negrete, México",
-        "no entró: letra C · No es otra telenovela mexicana · 2027-01-08 · Teatro SOGEM Wilberto Cantón, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-09 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Pachecas después del funeral · 2027-01-09 · Teatro Balderas, Ciudad de México",
-        "no entró: letra C · Qué desastre de función · 2027-01-10 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Pachecas después del funeral · 2027-01-10 · Teatro Balderas, Ciudad de México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-01-11 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-15 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-15 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-16 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-16 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Pachecas después del funeral · 2027-01-16 · Teatro Balderas, Ciudad de México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-17 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-17 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Pachecas después del funeral · 2027-01-17 · Teatro Balderas, Ciudad de México",
-        "no entró: letra C · Teo Gonzalez · 2027-01-17 · La Maraka, Ciudad de México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-01-18 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-22 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-22 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-23 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Santas y Perversas · 2027-01-23 · Teatro Balderas, Ciudad de México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-23 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Margaret Cho · 2027-01-23 · La Maraka, Ciudad de México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-24 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-24 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-01-25 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Qué desastre de función · 2027-01-29 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-29 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-30 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Santas y Perversas · 2027-01-30 · Teatro Balderas, Ciudad de México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-30 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Perfume De Gardenia · 2027-01-31 · Teatro San Rafael (CTMF), México",
-        "no entró: letra C · Qué desastre de función · 2027-01-31 · Teatro Jorge Negrete, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-02-01 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-02-08 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Paco de Miguel · 2027-02-11 · Teatro Metropólitan, Ciudad de México",
-        "no entró: letra C · El show de Nora Velazquez, Chabelita, ay padre · 2027-02-12 · Teatro Tepeyac, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-02-15 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-02-22 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · \"CHUNGO\" Unipersonal de Luis Zahera · 2027-02-26 · Centro Cultural Teatro II, México",
-        "no entró: letra C · \"CHUNGO\" Unipersonal de Luis Zahera · 2027-02-27 · Centro Cultural Teatro II, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-03-01 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-03-08 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Incorregibles · 2027-03-13 · La Maraka, Ciudad de México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-03-15 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-03-22 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · Defendiendo al cavernícola · 2027-03-29 · Nuevo Teatro Libanés, México",
-        "no entró: letra C · La Habitacion Roja · 2027-04-01 · Teatro Metropólitan, Ciudad de México",
-        "no entró: recinto chico · Victor Mendivil · 2027-04-23 · Palacio de los Deportes, Ciudad de México",
-        "no entró: recinto chico · Phoebe Bridgers · 2027-05-13 · Palacio de los Deportes, Ciudad de México"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
-      "overrideDecisions": []
+      "overrideDecisions": [
+        {
+          "occId": "jb-17228682",
+          "subject": "conciertos-cdmx · Ana Gabriel",
+          "kept": {
+            "date": "2027-02-11",
+            "time": "21:00"
+          },
+          "source": {
+            "date": "2027-02-11",
+            "time": "13:00"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        },
+        {
+          "occId": "tm-G5dVZ_pCYjU30",
+          "subject": "conciertos-cdmx · Pimpinela",
+          "kept": {
+            "date": "2027-05-09",
+            "time": "19:00"
+          },
+          "source": {
+            "date": "2027-02-13",
+            "time": "20:30"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        }
+      ]
     },
     "conciertos-guadalajara": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "sede sin aforo conocido: Estadio Panamericano Charros de Jalisco (Zapopan); letra C",
-        "no entró: a más de 90 días en recinto de menos de 15000: 14",
-        "no entró: letra C · La Esfinge · 2027-01-15 · Teatro Diana, Guadalajara",
-        "no entró: letra C · La Esfinge · 2027-01-16 · Teatro Diana, Guadalajara",
-        "no entró: letra C · Avatar · 2027-01-22 · Teatro Estudio Cavaret, Zapopan",
-        "no entró: letra C · Carlos Sadness · 2027-01-29 · Teatro Diana, Guadalajara",
-        "no entró: letra C · Motel · 2027-02-12 · C3 Stage GDL, Guadalajara",
-        "no entró: letra C · Despechadas · 2027-02-14 · Teatro Galerías, Zapopan",
-        "no entró: letra C · UNDERTALE Symphony · 2027-02-19 · Teatro Diana, Guadalajara",
-        "no entró: letra C · Benny Ibarra · 2027-02-20 · Teatro Diana, Guadalajara",
-        "no entró: letra C · Midnight Generation · 2027-02-20 · Teatro Estudio Cavaret, Zapopan",
-        "no entró: letra C · Odisseo · 2027-03-06 · Teatro Diana, Guadalajara",
-        "no entró: letra C · EMJAY · 2027-03-06 · C3 Stage GDL, Guadalajara",
-        "no entró: letra C · Golden Ganga · 2027-03-06 · Teatro Estudio Cavaret, Zapopan",
-        "no entró: letra C · Vilma Palma e Vampiros · 2027-03-14 · Teatro Estudio Cavaret, Zapopan",
-        "no entró: letra C · Conociendo Rusia · 2027-03-20 · Conjunto de Artes Escénicas, Zapopan",
-        "no entró: letra C · SOFI TUKKER · 2027-03-24 · Teatro Estudio Cavaret, Zapopan",
-        "no entró: letra C · Ke Personajes · 2027-03-28 · Teatro Estudio Cavaret, Zapopan",
-        "no entró: recinto chico · Anuel AA · 2027-04-15 · Coliseo GNP Seguros, Zapopan"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
-      "overrideConflicts": [
-        "conciertos-guadalajara · Earth, Wind & Fire Experience: la fuente dice 2027-03-11 21:00, se queda 2027-03-11 21:00 (Telegram; campos: status)"
-      ],
-      "overrideDecisions": []
+      "overrideConflicts": [],
+      "overrideDecisions": [
+        {
+          "occId": "jb-16416680",
+          "subject": "conciertos-guadalajara · Junior H",
+          "kept": {
+            "date": "2027-01-23",
+            "time": "21:00"
+          },
+          "source": {
+            "date": "2027-01-08",
+            "time": "21:00"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        },
+        {
+          "occId": "jb-17096724",
+          "subject": "conciertos-guadalajara · Junior H",
+          "kept": {
+            "date": "2027-01-24",
+            "time": "20:00"
+          },
+          "source": {
+            "date": "2027-01-29",
+            "time": "20:00"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        },
+        {
+          "occId": "jb-17221674",
+          "subject": "conciertos-guadalajara · Interpol · The Black Angels",
+          "kept": {
+            "date": "2027-03-02",
+            "time": "21:00"
+          },
+          "source": {
+            "date": "2027-03-02",
+            "time": "19:00"
+          },
+          "since": "2027-01-02",
+          "ready": false
+        }
+      ]
     },
     "conciertos-tijuana": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -558,311 +390,89 @@
       "overrideDecisions": []
     },
     "conciertos-los-angeles": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 1181",
-        "no entró: a más de 90 días en recinto de menos de 15000: 15",
-        "no entró: letra B · Jodeci · 2027-01-09 · YouTube Theater, Inglewood",
-        "no entró: letra B · Joyce Manor · 2027-01-23 · Kia Forum, Inglewood",
-        "no entró: letra B · FLO · 2027-01-27 · YouTube Theater, Inglewood",
-        "no entró: letra B · AYYBO · 2027-01-29 · Shrine Auditorium, Los Angeles",
-        "no entró: letra B · Mau P · 2027-01-30 · BMO Stadium, Los Angeles",
-        "no entró: letra B · Hassan Shamaizadeh · 2027-01-30 · YouTube Theater, Inglewood",
-        "no entró: letra B · Christine D'Clario · 2027-02-02 · YouTube Theater, Inglewood",
-        "no entró: letra B · Kenshi Yonezu · 2027-02-06 · Kia Forum, Inglewood",
-        "no entró: letra B · YG · 2027-02-11 · Intuit Dome, Inglewood",
-        "no entró: letra B · Don Omar · 2027-02-12 · Intuit Dome, Inglewood",
-        "no entró: letra B · Los Tucanes De Tijuana · 2027-02-13 · Intuit Dome, Inglewood",
-        "no entró: letra B · La Arrolladora Banda Limón · 2027-02-13 · Honda Center, Anaheim",
-        "no entró: letra B · Pablo Alboran · 2027-02-18 · YouTube Theater, Inglewood",
-        "no entró: letra B · Karan Aujla · 2027-02-19 · Crypto.com Arena, Los Angeles",
-        "no entró: letra B · Conjunto Primavera · 2027-02-19 · YouTube Theater, Inglewood",
-        "no entró: letra B · Morat · 2027-02-26 · Intuit Dome, Inglewood",
-        "no entró: letra B · Kenia Os · 2027-02-27 · YouTube Theater, Inglewood",
-        "no entró: letra B · 2hollis · 2027-03-05 · Kia Forum, Inglewood",
-        "no entró: letra B · Stevie B · 2027-03-06 · YouTube Theater, Inglewood",
-        "no entró: letra B · Intocable · 2027-03-06 · Intuit Dome, Inglewood",
-        "no entró: letra B · A · 2027-03-07 · YouTube Theater, Inglewood",
-        "no entró: letra B · Grupo Cañaveral · 2027-03-20 · YouTube Theater, Inglewood",
-        "no entró: letra B · Lupillo Rivera · 2027-03-27 · Honda Center, Anaheim",
-        "no entró: letra B · Xscape · 2027-04-01 · YouTube Theater, Inglewood",
-        "no entró: letra B · Cazzu · 2027-04-25 · Kia Forum, Inglewood",
-        "no entró: letra B · Cleo Sol · 2027-04-28 · Kia Forum, Inglewood",
-        "no entró: letra B · Josiah Queen · 2027-04-29 · Honda Center, Anaheim",
-        "no entró: letra B · Reel Big Fish · 2027-05-08 · Hollywood Bowl, Los Angeles",
-        "no entró: letra B · Interpol · 2027-05-14 · BMO Stadium, Los Angeles",
-        "no entró: letra B · Panchiko · 2027-05-14 · Kia Forum, Inglewood",
-        "no entró: letra B · Snoh Aalegra · 2027-05-15 · Kia Forum, Inglewood",
-        "tope de 20 giras y 40 fechas lejanas por ciudad: quedaron fuera 8: Calvin Harris (5), A Perfect Circle, Matchbox Twenty, Third Eye Blind"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-houston": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 317",
-        "no entró: a más de 90 días en recinto de menos de 15000: 18",
-        "no entró: letra B · Twilight In Concert · 2027-01-20 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · Star Wars · 2027-01-22 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · Alan Walker · 2027-01-23 · 713 Music Hall, Houston",
-        "no entró: letra B · La La Land In Concert · 2027-02-06 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · Gipsy Kings featuring Nicolas Reyes · 2027-02-09 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · THE LEGEND OF KORRA IN CONCERT · 2027-02-11 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · TOBYMAC · 2027-02-12 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · Chuyin · 2027-02-18 · 713 Music Hall, Houston",
-        "no entró: letra B · La Mafia · 2027-02-19 · 713 Music Hall, Houston",
-        "no entró: letra B · Pablo Alboran · 2027-02-20 · 713 Music Hall, Houston",
-        "no entró: letra B · Kenia Os · 2027-02-24 · 713 Music Hall, Houston",
-        "no entró: letra B · Tobe Nwigwe · 2027-02-27 · 713 Music Hall, Houston",
-        "no entró: letra B · Swervedriver · 2027-03-05 · 713 Music Hall, Houston",
-        "no entró: letra B · New Order · 2027-03-10 · Toyota Center, Houston",
-        "no entró: letra B · Yuridia · 2027-03-11 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · Anthony Hamilton · 2027-03-12 · Toyota Center, Houston",
-        "no entró: letra B · Morat · 2027-03-13 · Smart Financial Centre, Sugar Land",
-        "no entró: letra B · Dancing with the Stars · 2027-03-14 · Toyota Center, Houston",
-        "no entró: letra B · NEEDTOBREATHE · 2027-03-20 · 713 Music Hall, Houston",
-        "no entró: letra B · Death Cab for Cutie · 2027-03-22 · 713 Music Hall, Houston",
-        "no entró: letra B · Stephen Wilson Jr. · 2027-03-27 · 713 Music Hall, Houston",
-        "no entró: letra B · BigXthaPlug · 2027-03-30 · 713 Music Hall, Houston",
-        "no entró: letra B · Turnpike Troubadours · 2027-04-03 · Cynthia Woods Mitchell Pavilion, The Woodlands",
-        "no entró: letra B · Ying Yang Twins · 2027-04-10 · Toyota Center, Houston",
-        "no entró: letra B · Jhene Aiko · 2027-04-24 · Toyota Center, Houston",
-        "no entró: letra B · Deftones · 2027-05-08 · Cynthia Woods Mitchell Pavilion, The Woodlands"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-dallas": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 418",
-        "no entró: a más de 90 días en recinto de menos de 15000: 31",
-        "no entró: letra B · Kenny G · 2027-01-15 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Joe · 2027-01-16 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Alan Walker · 2027-01-22 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Pancho Barraza · 2027-01-29 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Live Nation Lawn Pass · 2027-02-01 · Dos Equis Pavilion, Dallas",
-        "no entró: letra B · Karan Aujla · 2027-02-03 · American Airlines Center, Dallas",
-        "no entró: letra B · FLO · 2027-02-03 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · WayV · 2027-02-09 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Keyshia Cole · 2027-02-12 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · TOBYMAC · 2027-02-13 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Los Tigres del Norte · 2027-02-13 · Ariat Arena, Fort Worth",
-        "no entró: letra B · La Energia Nortena · 2027-02-13 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Chuyin · 2027-02-19 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Dru Hill · 2027-02-20 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Pablo Alboran · 2027-02-21 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · A · 2027-02-28 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Rain City Drive · 2027-03-05 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Alexander Babu · 2027-03-05 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Cardenales de Nuevo León · 2027-03-06 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Don Omar · 2027-03-06 · Ariat Arena, Fort Worth",
-        "no entró: letra B · New Order · 2027-03-07 · Ariat Arena, Fort Worth",
-        "no entró: letra B · Yuridia · 2027-03-12 · Dos Equis Pavilion, Dallas",
-        "no entró: letra B · Morat · 2027-03-12 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Ricardo Arjona · 2027-03-12 · Ariat Arena, Fort Worth",
-        "no entró: letra B · Anthony Hamilton · 2027-03-13 · Ariat Arena, Fort Worth",
-        "no entró: letra B · Greta Van Fleet · 2027-03-15 · Ariat Arena, Fort Worth",
-        "no entró: letra B · Dancing with the Stars · 2027-03-16 · American Airlines Center, Dallas",
-        "no entró: letra B · Roger Waters Presents LEGACY · 2027-03-18 · Texas Trust CU Theatre, Grand Prairie",
-        "no entró: letra B · Los Gemelos De Sinaloa · 2027-03-19 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · La Mafia · 2027-03-20 · The Pavilion at Toyota Music Factory, Irving",
-        "no entró: letra B · Deftones · 2027-05-05 · Dos Equis Pavilion, Dallas",
-        "no entró: letra B · Randy Houser · 2027-05-21 · Dos Equis Pavilion, Dallas"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-chicago": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 994",
-        "no entró: a más de 90 días en recinto de menos de 15000: 33",
-        "no entró: letra B · KATSEYE · 2027-01-06 · United Center, Chicago",
-        "no entró: letra B · The Roots · 2027-01-15 · The Salt Shed, Chicago",
-        "no entró: letra B · Twinsick · 2027-01-22 · The Salt Shed, Chicago",
-        "no entró: letra B · The Red Clay Strays · 2027-01-28 · Allstate Arena, Rosemont",
-        "no entró: letra B · Live Nation Lawn Pass · 2027-02-01 · Credit Union 1 Amphitheatre, Tinley Park",
-        "no entró: letra B · 2hollis · 2027-02-09 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Karan Aujla · 2027-02-13 · United Center, Chicago",
-        "no entró: letra B · FLO · 2027-02-19 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Dancing with the Stars · 2027-02-19 · Allstate Arena, Rosemont",
-        "no entró: letra B · Chelsea Cutler · 2027-02-19 · The Salt Shed, Chicago",
-        "no entró: letra B · Level Up · 2027-02-20 · The Salt Shed, Chicago",
-        "no entró: letra B · Stella Lefty · 2027-02-20 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Polyphia · 2027-02-25 · Aragon Ballroom, Chicago",
-        "no entró: letra B · CHVRCHES · 2027-02-25 · The Salt Shed, Chicago",
-        "no entró: letra B · Alan Walker · 2027-02-26 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Don Omar · 2027-02-26 · Allstate Arena, Rosemont",
-        "no entró: letra B · MERSIV · 2027-02-27 · The Salt Shed, Chicago",
-        "no entró: letra B · Dimitri Vegas & Like Mike · 2027-02-27 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Cory Wong · 2027-03-05 · The Salt Shed, Chicago",
-        "no entró: letra B · Kompany · 2027-03-05 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Dei V · 2027-03-11 · Aragon Ballroom, Chicago",
-        "no entró: letra B · Dashboard Confessional · 2027-03-12 · The Salt Shed, Chicago",
-        "no entró: letra B · Jhene Aiko · 2027-03-21 · United Center, Chicago",
-        "no entró: letra B · Dayseeker · 2027-03-26 · The Salt Shed, Chicago",
-        "no entró: letra B · Waka Flocka Flame · 2027-03-26 · Wintrust Arena, Chicago",
-        "no entró: letra B · Lucky Daye · 2027-03-27 · The Salt Shed, Chicago",
-        "no entró: letra B · Noga Erez · 2027-03-28 · The Salt Shed, Chicago",
-        "no entró: letra B · Chelo · 2027-04-10 · Allstate Arena, Rosemont",
-        "no entró: letra B · Cleo Sol · 2027-04-21 · United Center, Chicago",
-        "no entró: letra B · Anthony Hamilton · 2027-05-14 · United Center, Chicago",
-        "no entró: letra B · Banda MS · 2027-05-15 · Allstate Arena, Rosemont",
-        "no entró: letra B · Lizzy McAlpine · 2027-06-29 · United Center, Chicago"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-miami": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 235",
-        "no entró: a más de 90 días en recinto de menos de 15000: 7",
-        "no entró: letra B · Air Supply · 2027-01-29 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Cody Jinks · 2027-02-03 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Pablo Alboran · 2027-02-06 · Kaseya Center, Miami",
-        "no entró: letra B · KC & the Sunshine Band · 2027-02-25 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Jason Aldean · 2027-02-27 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Heart · 2027-02-28 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Dancing with the Stars · 2027-03-05 · Amerant Bank Arena, Sunrise",
-        "no entró: letra B · Styx · 2027-03-07 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Jay Wheeler · 2027-03-11 · Kaseya Center, Miami",
-        "no entró: letra B · Don Omar · 2027-03-12 · Kaseya Center, Miami",
-        "no entró: letra B · Kool & the Gang · 2027-03-18 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Morat · 2027-03-20 · Kaseya Center, Miami",
-        "no entró: letra B · Joji · 2027-03-23 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Dei V · 2027-03-25 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Warren Zeiders · 2027-03-26 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Gay Men's Chorus of South Florida · 2027-03-31 · Hard Rock Live, Hollywood",
-        "no entró: letra B · The Fray · 2027-04-01 · Hard Rock Live, Hollywood",
-        "no entró: letra B · Fonseca · 2027-04-10 · Kaseya Center, Miami",
-        "no entró: letra B · Jhene Aiko · 2027-04-14 · Amerant Bank Arena, Sunrise",
-        "no entró: letra B · Phoebe Bridgers · 2027-04-24 · Kaseya Center, Miami",
-        "no entró: letra B · Alejandro Sanz · 2027-05-15 · Kaseya Center, Miami",
-        "no entró: letra B · Gente De Zona · 2027-06-05 · Kaseya Center, Miami"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-new-york": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "Music: 2332 eventos, más de 1000 por consulta; se pide por meses",
-        "no entró: recinto de menos de 5000: 3047",
-        "no entró: a más de 90 días en recinto de menos de 15000: 17",
-        "no entró: letra B · Live Nation Lawn Pass · 2027-02-01 · PNC Bank Arts Center, Holmdel",
-        "no entró: letra B · Karan Aujla · 2027-02-08 · Madison Square Garden, New York",
-        "no entró: letra B · WayV · 2027-02-11 · Infosys Theater at Madison Square Garden, New York",
-        "no entró: letra B · Pablo Alboran · 2027-02-11 · Radio City Music Hall, New York",
-        "no entró: letra B · Kenshi Yonezu · 2027-02-12 · Prudential Center, Newark",
-        "no entró: letra B · Keith Sweat · 2027-02-13 · Barclays Center, Brooklyn",
-        "no entró: letra B · FLO · 2027-02-13 · Radio City Music Hall, New York",
-        "no entró: letra B · Treaty Oak Revival · 2027-02-19 · Prudential Center, Newark",
-        "no entró: letra B · Remi Wolf · 2027-02-27 · Radio City Music Hall, New York",
-        "no entró: letra B · A · 2027-03-05 · Infosys Theater at Madison Square Garden, New York",
-        "no entró: letra B · Mau P · 2027-03-06 · Madison Square Garden, New York",
-        "no entró: letra B · Jay Wheeler · 2027-03-24 · Barclays Center, Brooklyn",
-        "no entró: letra B · Fonseca · 2027-03-25 · Radio City Music Hall, New York",
-        "no entró: letra B · Morat · 2027-04-01 · Barclays Center, Brooklyn",
-        "no entró: letra B · Cleo Sol · 2027-04-13 · Madison Square Garden, New York",
-        "no entró: letra B · Leon Bridges · 2027-05-01 · Madison Square Garden, New York",
-        "no entró: letra B · Alex Warren · 2027-05-05 · UBS Arena, Elmont",
-        "no entró: letra B · Yuri · 2027-05-09 · Prudential Center, Newark",
-        "no entró: letra B · Alejandro Sanz · 2027-05-13 · Barclays Center, Brooklyn",
-        "no entró: letra B · Snoh Aalegra · 2027-05-22 · Barclays Center, Brooklyn",
-        "no entró: letra B · Anthony Santos · 2027-05-29 · Prudential Center, Newark",
-        "no entró: letra B · Stick Figure · 2027-06-20 · Northwell at Jones Beach Theater, Wantagh",
-        "no entró: letra B · Lizzy McAlpine · 2027-06-24 · Madison Square Garden, New York",
-        "no entró: letra B · Banda MS · 2027-06-25 · Prudential Center, Newark",
-        "tope de 20 giras y 40 fechas lejanas por ciudad: quedaron fuera 1: Earth, Wind & Fire",
-        "tope de 40 fechas por ciudad: 1 nuevas esperan lugar"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-phoenix": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 545",
-        "no entró: a más de 90 días en recinto de menos de 15000: 10",
-        "no entró: letra B · Jodeci · 2027-01-15 · Arizona Financial Theatre, Phoenix",
-        "no entró: letra B · The Piano Guys · 2027-01-20 · Arizona Financial Theatre, Phoenix",
-        "no entró: letra B · Pancho Barraza · 2027-01-23 · Desert Diamond Arena, Glendale",
-        "no entró: letra B · Live Nation Lawn Pass · 2027-02-01 · Talking Stick Resort Amphitheatre, Phoenix",
-        "no entró: letra B · Polyphia · 2027-02-05 · Arizona Financial Theatre, Phoenix",
-        "no entró: letra B · Conjunto Primavera · 2027-02-06 · Desert Diamond Arena, Glendale",
-        "no entró: letra B · The Whispers · 2027-02-06 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Los Tucanes De Tijuana · 2027-02-12 · Desert Diamond Arena, Glendale",
-        "no entró: letra B · Yuridia · 2027-02-13 · Arizona Financial Theatre, Phoenix",
-        "no entró: letra B · 2hollis · 2027-03-01 · Arizona Financial Theatre, Phoenix",
-        "no entró: letra B · Elevation Worship · 2027-03-06 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Ella Langley · 2027-03-11 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Chelo · 2027-03-20 · Desert Diamond Arena, Glendale",
-        "no entró: letra B · The Plot In You · 2027-03-23 · Arizona Financial Theatre, Phoenix",
-        "no entró: letra B · Los Parras · 2027-03-27 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Dancing with the Stars · 2027-04-04 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Anthony Hamilton · 2027-04-23 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Yuri · 2027-04-24 · Desert Diamond Arena, Glendale",
-        "no entró: letra B · Jhene Aiko · 2027-04-29 · Mortgage Matchup Center, Phoenix",
-        "no entró: letra B · Josiah Queen · 2027-05-01 · Desert Diamond Arena, Glendale",
-        "no entró: letra B · Deftones · 2027-05-12 · Talking Stick Resort Amphitheatre, Phoenix",
-        "no entró: letra B · Stick Figure · 2027-06-03 · Talking Stick Resort Amphitheatre, Phoenix",
-        "no entró: letra B · Live Nation Premium Seating · 2027-06-16 · Talking Stick Resort Amphitheatre, Phoenix"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-san-antonio": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "no entró: recinto de menos de 5000: 152",
-        "no entró: a más de 90 días en recinto de menos de 15000: 1",
-        "no entró: letra B · TOBYMAC · 2027-03-12 · Freeman Coliseum, San Antonio",
-        "no entró: letra B · Dancing with the Stars · 2027-03-13 · Frost Bank Center, San Antonio",
-        "no entró: letra B · Phoebe Bridgers · 2027-05-04 · Frost Bank Center, San Antonio",
-        "no entró: letra B · Deftones · 2027-05-06 · Frost Bank Center, San Antonio"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "cultura-monterrey": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -870,7 +480,7 @@
       "overrideDecisions": []
     },
     "cultura-cdmx": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "quarantined",
       "lastSuccessAt": "2026-12-21T13:24:24.202180+00:00",
       "warnings": [],
@@ -882,13 +492,6 @@
         {
           "area": "fechas",
           "verdict": "revisar",
-          "subject": "cultura-cdmx · Perfume De Gardenia",
-          "detail": "2026-12-05 → 2027-01-02 (28 días)",
-          "quote": null
-        },
-        {
-          "area": "fechas",
-          "verdict": "revisar",
           "subject": "cultura-cdmx · Las Leonas",
           "detail": "2026-12-19 → 2027-01-02 (14 días)",
           "quote": null
@@ -897,9 +500,9 @@
       "heldSince": "2027-01-01T14:43:38.244025+00:00"
     },
     "cultura-guadalajara": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -907,9 +510,9 @@
       "overrideDecisions": []
     },
     "cultura-tijuana": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "no se publica",
       "primaryVerified": true,
@@ -917,22 +520,19 @@
       "overrideDecisions": []
     },
     "cultura-eeuu": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
-      "warnings": [
-        "obra fija, no es gira (CU14): Hamilton (NY) · Richard Rodgers Theatre, New York",
-        "obra fija, no es gira (CU14): Hamilton (NY) · Richard Rodgers Theatre-NY, New York"
-      ],
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
+      "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
       "overrideConflicts": [],
       "overrideDecisions": []
     },
     "conciertos-buenos-aires": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -940,9 +540,9 @@
       "overrideDecisions": []
     },
     "conciertos-sao-paulo": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -950,9 +550,9 @@
       "overrideDecisions": []
     },
     "conciertos-rio-de-janeiro": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -960,9 +560,9 @@
       "overrideDecisions": []
     },
     "conciertos-santiago-cl": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -970,9 +570,9 @@
       "overrideDecisions": []
     },
     "conciertos-bogota": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -980,9 +580,9 @@
       "overrideDecisions": []
     },
     "conciertos-lima": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -990,9 +590,9 @@
       "overrideDecisions": []
     },
     "series-estrenos": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -1000,22 +600,23 @@
       "overrideDecisions": []
     },
     "anime-estrenos": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [
-        "AniList: Shangri-La Frontier Season 3 dice 2027-01-10 pero su episodio 1 es el 2027-01-17; gana el horario",
-        "cambio confirmado en dos revisiones: Hirayasumi · Premiere 2027-01-09 → 2027-01-09"
+        "AniList se contradice: Shangri-La Frontier Season 3 estrena el 2027-01-10, pero su horario pone el episodio 1 el 2027-01-17; se publica el 2027-01-10. Confírmalo en https://anime.shangrilafrontier.com/"
       ],
       "outcome": "publicada",
       "primaryVerified": true,
-      "overrideConflicts": [],
+      "overrideConflicts": [
+        "anime-estrenos · Shangri-La Frontier Season 3 · Premiere: la fuente dice 2027-01-10 17:00, se queda 2027-01-10 17:00 (Telegram; campos: status)"
+      ],
       "overrideDecisions": []
     },
     "ufc": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -1023,9 +624,9 @@
       "overrideDecisions": []
     },
     "asuetos-mexico": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [
         "Nager.Date no coincide el 2027-04-30; gana la ley",
         "Nager.Date no coincide el 2027-05-01; gana la ley",
@@ -1038,9 +639,9 @@
       "overrideDecisions": []
     },
     "feriados-eeuu": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -1048,13 +649,11 @@
       "overrideDecisions": []
     },
     "reportes-trimestrales": {
-      "checkedAt": "2027-01-01T14:43:38.244025+00:00",
+      "checkedAt": "2027-01-02T03:33:07.891761+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T14:43:38.244025+00:00",
+      "lastSuccessAt": "2027-01-02T03:33:07.891761+00:00",
       "warnings": [
-        "sin reporte en el horizonte: KO, NKE, SPOT",
-        "Coca-Cola quarterly earnings (2027-02-09): ya no está en la fuente; se queda una corrida más y se quita si sigue sin aparecer",
-        "Spotify quarterly earnings (2027-02-09): ya no está en la fuente; se queda una corrida más y se quita si sigue sin aparecer"
+        "sin reporte en el horizonte: KO, NKE, SPOT"
       ],
       "outcome": "publicada",
       "primaryVerified": true,
@@ -1064,49 +663,53 @@
   },
   "findings": [
     {
-      "area": "coherencia",
-      "verdict": "revisar",
-      "subject": "lmb",
-      "detail": "pasó de 1 a 0 fechas por venir (100% menos, el límite es 30%)",
-      "quote": null
-    },
-    {
-      "area": "fechas",
-      "verdict": "revisar",
-      "subject": "cultura-cdmx · Perfume De Gardenia",
-      "detail": "2026-12-05 → 2027-01-02 (28 días)",
-      "quote": null
-    },
-    {
       "area": "fechas",
       "verdict": "revisar",
       "subject": "cultura-cdmx · Las Leonas",
       "detail": "2026-12-19 → 2027-01-02 (14 días)",
       "quote": null
+    },
+    {
+      "area": "fuente",
+      "verdict": "revisar",
+      "subject": "the-revenge-of-la-llorona-2027",
+      "detail": "la fuente ya no respalda la fecha publicada desde 2027-01-01: posible aplazamiento; dile a Cronos «edita <evento> a la fecha nueva» o no hagas nada si sigue igual"
+    },
+    {
+      "area": "fuente",
+      "verdict": "revisar",
+      "subject": "samsung-the-first-look-2027-2027",
+      "detail": "la fuente lleva dos corridas inaccesible (desde 2027-01-01)"
+    },
+    {
+      "area": "fuente",
+      "verdict": "revisar",
+      "subject": "omar-courtz-2027-2",
+      "detail": "la fuente lleva dos corridas inaccesible (desde 2027-01-01)"
     }
   ],
   "cadenceHours": 12,
-  "catalogVersion": 609,
+  "catalogVersion": 610,
   "espn": {
-    "requests": 212,
-    "empty": 160,
-    "skipped": 27,
-    "carried": 0,
+    "requests": 64,
+    "empty": 27,
+    "skipped": 160,
+    "carried": 15,
     "budget": 200,
     "cap": 150,
     "blocked": null,
     "blockedRuns": 0,
     "months": {
       "basketball/nba|2026-12": {
-        "at": "2027-01-01T14:43:48.193569+00:00",
+        "at": "2027-01-02T03:33:16.693391+00:00",
         "n": 203
       },
       "basketball/nba|2027-01": {
-        "at": "2027-01-01T14:43:49.612154+00:00",
+        "at": "2027-01-02T03:33:18.315650+00:00",
         "n": 236
       },
       "basketball/nba|2027-02": {
-        "at": "2027-01-01T14:43:50.908962+00:00",
+        "at": "2027-01-02T03:33:19.273740+00:00",
         "n": 169
       },
       "basketball/nba|2027-03": {
@@ -1126,15 +729,15 @@
         "n": 0
       },
       "football/nfl|2026-12": {
-        "at": "2027-01-01T14:43:44.336334+00:00",
+        "at": "2027-01-02T03:33:12.856624+00:00",
         "n": 62
       },
       "football/nfl|2027-01": {
-        "at": "2027-01-01T14:43:45.616943+00:00",
+        "at": "2027-01-02T03:33:13.630507+00:00",
         "n": 43
       },
       "football/nfl|2027-02": {
-        "at": "2027-01-01T14:43:46.238805+00:00",
+        "at": "2027-01-02T03:33:14.764793+00:00",
         "n": 1
       },
       "soccer/afc.asian.cup|2026-12": {
@@ -1142,7 +745,7 @@
         "n": 0
       },
       "soccer/afc.asian.cup|2027-01": {
-        "at": "2027-01-01T14:47:30.691733+00:00",
+        "at": "2027-01-02T03:34:27.130673+00:00",
         "n": 40
       },
       "soccer/afc.asian.cup|2027-02": {
@@ -1150,11 +753,11 @@
         "n": 0
       },
       "soccer/afc.asian.cup|2027-03": {
-        "at": "2026-12-19T13:11:43.196008+00:00",
+        "at": "2027-01-02T03:34:27.934038+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2027-04": {
-        "at": "2026-12-16T17:23:55.974421+00:00",
+        "at": "2027-01-02T03:34:28.447532+00:00",
         "n": 0
       },
       "soccer/afc.asian.cup|2027-05": {
@@ -1174,11 +777,11 @@
         "n": 0
       },
       "soccer/afc.cupq|2027-03": {
-        "at": "2026-12-19T13:11:46.105401+00:00",
+        "at": "2027-01-02T03:34:29.081016+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-04": {
-        "at": "2026-12-16T17:23:56.751303+00:00",
+        "at": "2027-01-02T03:34:30.062189+00:00",
         "n": 0
       },
       "soccer/afc.cupq|2027-05": {
@@ -1198,11 +801,11 @@
         "n": 0
       },
       "soccer/caf.nations_qual|2027-03": {
-        "at": "2027-01-01T14:47:27.509583+00:00",
+        "at": "2027-01-02T03:34:25.582421+00:00",
         "n": 48
       },
       "soccer/caf.nations_qual|2027-04": {
-        "at": "2026-12-16T17:23:54.208020+00:00",
+        "at": "2027-01-02T03:34:26.250966+00:00",
         "n": 0
       },
       "soccer/caf.nations_qual|2027-05": {
@@ -1222,11 +825,11 @@
         "n": 0
       },
       "soccer/caf.nations|2027-03": {
-        "at": "2026-12-19T13:11:36.789362+00:00",
+        "at": "2027-01-02T03:34:23.717468+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-04": {
-        "at": "2026-12-16T17:23:52.695632+00:00",
+        "at": "2027-01-02T03:34:24.305440+00:00",
         "n": 0
       },
       "soccer/caf.nations|2027-05": {
@@ -1286,7 +889,7 @@
         "n": 0
       },
       "soccer/concacaf.champions|2027-02": {
-        "at": "2027-01-01T14:45:02.198464+00:00",
+        "at": "2027-01-02T03:33:40.484620+00:00",
         "n": 22
       },
       "soccer/concacaf.champions|2027-03": {
@@ -1318,11 +921,11 @@
         "n": 0
       },
       "soccer/concacaf.gold|2027-03": {
-        "at": "2026-12-19T13:11:23.961398+00:00",
+        "at": "2027-01-02T03:34:14.780016+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-04": {
-        "at": "2026-12-16T13:13:13.073243+00:00",
+        "at": "2027-01-02T03:34:16.168461+00:00",
         "n": 0
       },
       "soccer/concacaf.gold|2027-05": {
@@ -1382,11 +985,11 @@
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-03": {
-        "at": "2027-01-01T14:46:34.459247+00:00",
+        "at": "2027-01-02T03:34:00.804086+00:00",
         "n": 6
       },
       "soccer/concacaf.nations.league|2027-04": {
-        "at": "2026-12-16T13:12:53.324055+00:00",
+        "at": "2027-01-02T03:34:02.115706+00:00",
         "n": 0
       },
       "soccer/concacaf.nations.league|2027-05": {
@@ -1406,11 +1009,11 @@
         "n": 0
       },
       "soccer/conmebol.america|2027-03": {
-        "at": "2026-12-19T13:11:27.730069+00:00",
+        "at": "2027-01-02T03:34:17.159239+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-04": {
-        "at": "2026-12-16T17:23:49.057794+00:00",
+        "at": "2027-01-02T03:34:18.648231+00:00",
         "n": 0
       },
       "soccer/conmebol.america|2027-05": {
@@ -1418,15 +1021,15 @@
         "n": 0
       },
       "soccer/eng.1|2026-12": {
-        "at": "2027-01-01T14:44:18.229129+00:00",
+        "at": "2027-01-02T03:33:29.707965+00:00",
         "n": 60
       },
       "soccer/eng.1|2027-01": {
-        "at": "2027-01-01T14:44:19.075116+00:00",
+        "at": "2027-01-02T03:33:30.910414+00:00",
         "n": 49
       },
       "soccer/eng.1|2027-02": {
-        "at": "2027-01-01T14:44:20.209845+00:00",
+        "at": "2027-01-02T03:33:32.231987+00:00",
         "n": 41
       },
       "soccer/eng.1|2027-03": {
@@ -1446,11 +1049,11 @@
         "n": 0
       },
       "soccer/eng.fa|2026-12": {
-        "at": "2027-01-01T14:46:04.748202+00:00",
+        "at": "2027-01-02T03:33:53.980471+00:00",
         "n": 20
       },
       "soccer/eng.fa|2027-01": {
-        "at": "2027-01-01T14:46:05.805585+00:00",
+        "at": "2027-01-02T03:33:55.254423+00:00",
         "n": 32
       },
       "soccer/eng.fa|2027-02": {
@@ -1470,15 +1073,15 @@
         "n": 0
       },
       "soccer/eng.league_cup|2026-12": {
-        "at": "2027-01-01T14:45:50.944753+00:00",
+        "at": "2027-01-02T03:33:47.272554+00:00",
         "n": 4
       },
       "soccer/eng.league_cup|2027-01": {
-        "at": "2027-01-01T14:45:51.857376+00:00",
+        "at": "2027-01-02T03:33:48.206584+00:00",
         "n": 2
       },
       "soccer/eng.league_cup|2027-02": {
-        "at": "2027-01-01T14:45:52.628025+00:00",
+        "at": "2027-01-02T03:33:49.237239+00:00",
         "n": 2
       },
       "soccer/eng.league_cup|2027-03": {
@@ -1490,15 +1093,15 @@
         "n": 0
       },
       "soccer/esp.1|2026-12": {
-        "at": "2027-01-01T14:44:11.083904+00:00",
+        "at": "2027-01-02T03:33:25.238688+00:00",
         "n": 33
       },
       "soccer/esp.1|2027-01": {
-        "at": "2027-01-01T14:44:12.174793+00:00",
+        "at": "2027-01-02T03:33:26.275931+00:00",
         "n": 50
       },
       "soccer/esp.1|2027-02": {
-        "at": "2027-01-01T14:44:12.928094+00:00",
+        "at": "2027-01-02T03:33:27.636876+00:00",
         "n": 38
       },
       "soccer/esp.1|2027-03": {
@@ -1518,11 +1121,11 @@
         "n": 0
       },
       "soccer/esp.copa_del_rey|2026-12": {
-        "at": "2027-01-01T14:45:08.491333+00:00",
+        "at": "2027-01-02T03:33:42.172698+00:00",
         "n": 44
       },
       "soccer/esp.copa_del_rey|2027-01": {
-        "at": "2027-01-01T14:45:09.493009+00:00",
+        "at": "2027-01-02T03:33:43.186063+00:00",
         "n": 8
       },
       "soccer/esp.copa_del_rey|2027-02": {
@@ -1582,11 +1185,11 @@
         "n": 0
       },
       "soccer/fifa.friendly|2026-12": {
-        "at": "2027-01-01T14:46:20.748819+00:00",
+        "at": "2027-01-02T03:33:57.268697+00:00",
         "n": 3
       },
       "soccer/fifa.friendly|2027-01": {
-        "at": "2027-01-01T14:46:21.368236+00:00",
+        "at": "2027-01-02T03:33:58.086530+00:00",
         "n": 5
       },
       "soccer/fifa.friendly|2027-02": {
@@ -1594,7 +1197,7 @@
         "n": 0
       },
       "soccer/fifa.friendly|2027-03": {
-        "at": "2027-01-01T14:46:23.499928+00:00",
+        "at": "2027-01-02T03:33:58.959022+00:00",
         "n": 4
       },
       "soccer/fifa.friendly|2027-04": {
@@ -1618,11 +1221,11 @@
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-03": {
-        "at": "2026-12-19T13:11:12.360952+00:00",
+        "at": "2027-01-02T03:34:08.890199+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-04": {
-        "at": "2026-12-16T13:13:05.472977+00:00",
+        "at": "2027-01-02T03:34:10.164517+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.afc|2027-05": {
@@ -1642,11 +1245,11 @@
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-03": {
-        "at": "2026-12-19T13:11:16.447201+00:00",
+        "at": "2027-01-02T03:34:10.977297+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-04": {
-        "at": "2026-12-16T13:13:07.963429+00:00",
+        "at": "2027-01-02T03:34:12.009633+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.caf|2027-05": {
@@ -1666,11 +1269,11 @@
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-03": {
-        "at": "2026-12-19T13:11:02.529448+00:00",
+        "at": "2027-01-02T03:34:03.324303+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-04": {
-        "at": "2026-12-16T13:12:56.492055+00:00",
+        "at": "2027-01-02T03:34:03.924087+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.concacaf|2027-05": {
@@ -1690,11 +1293,11 @@
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-03": {
-        "at": "2026-12-19T13:11:05.638555+00:00",
+        "at": "2027-01-02T03:34:04.524901+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-04": {
-        "at": "2026-12-16T13:12:59.724117+00:00",
+        "at": "2027-01-02T03:34:05.857129+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.conmebol|2027-05": {
@@ -1714,11 +1317,11 @@
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-03": {
-        "at": "2026-12-19T13:11:19.949450+00:00",
+        "at": "2027-01-02T03:34:12.823698+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-04": {
-        "at": "2026-12-16T13:13:10.650964+00:00",
+        "at": "2027-01-02T03:34:13.961698+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.ofc|2027-05": {
@@ -1738,11 +1341,11 @@
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-03": {
-        "at": "2026-12-19T13:11:09.171993+00:00",
+        "at": "2027-01-02T03:34:07.119957+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-04": {
-        "at": "2026-12-16T13:13:02.461340+00:00",
+        "at": "2027-01-02T03:34:08.081623+00:00",
         "n": 0
       },
       "soccer/fifa.worldq.uefa|2027-05": {
@@ -1750,15 +1353,15 @@
         "n": 0
       },
       "soccer/mex.1|2026-12": {
-        "at": "2027-01-01T14:43:57.617934+00:00",
+        "at": "2027-01-02T03:33:21.356188+00:00",
         "n": 6
       },
       "soccer/mex.1|2027-01": {
-        "at": "2027-01-01T14:43:58.734158+00:00",
+        "at": "2027-01-02T03:33:22.674945+00:00",
         "n": 36
       },
       "soccer/mex.1|2027-02": {
-        "at": "2027-01-01T14:44:00.099294+00:00",
+        "at": "2027-01-02T03:33:23.732856+00:00",
         "n": 36
       },
       "soccer/mex.1|2027-03": {
@@ -1838,11 +1441,11 @@
         "n": 0
       },
       "soccer/uefa.champions|2026-12": {
-        "at": "2027-01-01T14:44:26.454955+00:00",
+        "at": "2027-01-02T03:33:34.192079+00:00",
         "n": 18
       },
       "soccer/uefa.champions|2027-01": {
-        "at": "2027-01-01T14:44:27.451609+00:00",
+        "at": "2027-01-02T03:33:35.634589+00:00",
         "n": 36
       },
       "soccer/uefa.champions|2027-02": {
@@ -1866,11 +1469,11 @@
         "n": 0
       },
       "soccer/uefa.europa|2026-12": {
-        "at": "2027-01-01T14:45:56.751736+00:00",
+        "at": "2027-01-02T03:33:51.127719+00:00",
         "n": 18
       },
       "soccer/uefa.europa|2027-01": {
-        "at": "2027-01-01T14:45:58.078677+00:00",
+        "at": "2027-01-02T03:33:52.277234+00:00",
         "n": 36
       },
       "soccer/uefa.europa|2027-02": {
@@ -1906,11 +1509,11 @@
         "n": 0
       },
       "soccer/uefa.euroq|2027-03": {
-        "at": "2027-01-01T14:47:17.147210+00:00",
+        "at": "2027-01-02T03:34:21.433161+00:00",
         "n": 24
       },
       "soccer/uefa.euroq|2027-04": {
-        "at": "2026-12-16T17:23:51.559582+00:00",
+        "at": "2027-01-02T03:34:22.355001+00:00",
         "n": 0
       },
       "soccer/uefa.euroq|2027-05": {
@@ -1930,11 +1533,11 @@
         "n": 0
       },
       "soccer/uefa.euro|2027-03": {
-        "at": "2026-12-19T13:11:30.627905+00:00",
+        "at": "2027-01-02T03:34:19.644959+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-04": {
-        "at": "2026-12-16T17:23:49.998759+00:00",
+        "at": "2027-01-02T03:34:20.469026+00:00",
         "n": 0
       },
       "soccer/uefa.euro|2027-05": {
@@ -1954,7 +1557,7 @@
         "n": 0
       },
       "soccer/uefa.nations|2027-03": {
-        "at": "2027-01-01T14:46:29.103322+00:00",
+        "at": "2027-01-02T03:33:59.720561+00:00",
         "n": 24
       },
       "soccer/uefa.nations|2027-04": {
@@ -2002,7 +1605,7 @@
         "n": 0
       },
       "soccer/usa.1|2026-12": {
-        "at": "2027-01-01T14:44:34.646802+00:00",
+        "at": "2027-01-02T03:33:37.084593+00:00",
         "n": 10
       },
       "soccer/usa.1|2027-01": {
@@ -2010,7 +1613,7 @@
         "n": 0
       },
       "soccer/usa.1|2027-02": {
-        "at": "2027-01-01T14:44:36.761372+00:00",
+        "at": "2027-01-02T03:33:37.849791+00:00",
         "n": 28
       },
       "soccer/usa.1|2027-03": {
@@ -6288,7 +5891,7 @@
     }
   },
   "editorial": {
-    "checked": 310,
+    "checked": 403,
     "confirmed": [
       "super-bowl-lxi-2027",
       "super-bowl-lxii-2028",
@@ -6367,7 +5970,7 @@
       "oktoberfest-2027-2027",
       "tokyo-game-show-2027-2027",
       "fleetwood-mac-the-chain-2027",
-      "star-wars-50th-anniversary-sets-2027",
+      "amanda-serrano-vs-skye-falzon-2027",
       "children-of-blood-and-bone-2027",
       "ananta-2027",
       "the-comeback-king-2027",
@@ -6415,15 +6018,12 @@
       "elimination-chamber-2027-2027",
       "the-summer-i-turned-pretty-the-movie-2027",
       "voltron-2027",
-      "aew-revolution-2027-2027",
-      "the-morning-show-2027",
       "road-house-2-2027",
       "injustice-3-2027",
       "lords-of-the-fallen-ii-2027",
       "back-4-blood-2-2027",
       "metroid-ravenous-direct-2027",
       "clutch-2027",
-      "warhammer-40-000-dark-heresy-2027",
       "the-take-2027",
       "wrestlemania-43-2027-2027",
       "pokemon-tcg-mega-evolutionflowing-fists-2027",
@@ -6435,7 +6035,11 @@
       "tomorrow-and-tomorrow-and-tomorrow-2027",
       "play-house-2027",
       "tame-impala-2027",
-      "luis-miguel-2027-7"
+      "luis-miguel-2027-7",
+      "daniel-dubois-vs-joseph-parker-2027",
+      "presumed-innocent-2027",
+      "alex-ubago-2027",
+      "silo-2027"
     ],
     "unconfirmed": [
       "fifa-world-cup-2030",
@@ -6448,7 +6052,6 @@
       "tour-de-france-2027",
       "f1-season-2027",
       "nba-finals-2027",
-      "new-year-2027",
       "lunar-new-year-2027",
       "ramadan-2027",
       "valentines-2027",
@@ -6499,10 +6102,6 @@
       "oceans-eleven-prequel-2027",
       "gremlins-3-2028",
       "kenshi-yonezu-2027",
-      "friendship-party-bus-2027",
-      "heartlake-city-shopping-mall-2027",
-      "pet-care-play-center-2027",
-      "amanda-serrano-vs-skye-falzon-2027",
       "tecate-pa-l-norte-2027",
       "ozzfest-2027",
       "golden-globes-2027-2027",
@@ -6542,8 +6141,8 @@
       "twitchcon-2027-2027",
       "camilo-2027",
       "the-eminence-in-shadow-phantom-echoes-2027",
+      "aew-revolution-2027-2027",
       "c2e2-2027-2027",
-      "vought-rising-2027",
       "guadalajara-book-fair-2027-2027",
       "sonar-2027-2027",
       "venice-film-festival-2027-2027",
@@ -6556,12 +6155,14 @@
       "nab-show-2027-2027",
       "fedora-linux-46-2027",
       "liga-mx-clausura-2027-jornada-1",
+      "ryan-garcia-vs-teofimo-lopez-2027",
       "rey-mysterio-s-final-match-2027",
       "carlos-rivera-2027",
       "manuel-turizo-2027",
       "manuel-turizo-2027-2",
       "manuel-turizo-2027-3",
       "pimpinela-2027",
+      "warhammer-40-000-dark-heresy-2027",
       "pokemon-horizons-season-4wonders-ahead-2027",
       "2027-merida-pokemon-regional-championships-2027",
       "2027-monterrey-pokemon-regional-championships-2027",
@@ -6582,41 +6183,144 @@
       "feid-2027",
       "deep-purple-2027",
       "la-oreja-de-van-gogh-2027",
-      "pandora-2027"
+      "pandora-2027",
+      "one-punch-man-season-3-part-2-2027",
+      "the-traitors-2027",
+      "madoka-magica-the-movie-walpurgisnacht-rising-2027",
+      "lindolfo-delgado-vs-arthur-biyarslanov-2027",
+      "edith-marquez-2027",
+      "franco-escamilla-second-show-2027",
+      "jorge-medina-y-josi-cuen-2027",
+      "jorge-medina-y-josi-cuen-2027-2",
+      "los-parras-2027",
+      "marrano-rosa-2027",
+      "joy-2027",
+      "la-caravana-del-rock-roll-2027",
+      "chris-eubank-jr-vs-kell-brook-2027",
+      "interpol-queens-of-the-stone-age-2027",
+      "eden-munoz-2027",
+      "mobile-suit-gundam-rg-xarx-zero-2027",
+      "grupo-ladron-2027",
+      "nsqk-2027",
+      "elefante-reyli-barba-2027",
+      "conjunto-primavera-2027",
+      "deep-purple-2027-3",
+      "la-casetera-2027",
+      "grupo-niche-2027",
+      "espinoza-paz-2027",
+      "wicked-part-one-in-concert-2027",
+      "silvio-rodriguez-2027",
+      "silvio-rodriguez-2027-2",
+      "elias-medina-2027",
+      "gerardo-ortiz-2027",
+      "sonorama-ribera-del-duero-mexico-2027-2027",
+      "el-mundo-de-fede-vigevani-2027",
+      "santos-bravos-2027",
+      "edith-marquez-2027-2",
+      "bronco-2027",
+      "marrano-rosa-2027-2",
+      "caifanes-2027",
+      "caifanes-2027-2",
+      "arcano-2027-2027",
+      "kalimba-2027",
+      "remmy-valenzuela-2027",
+      "dan-da-dan-season-3-2027",
+      "that-time-i-got-reincarnated-as-a-slime-season-4-part-3-2027",
+      "banda-el-recodo-2027",
+      "cazzu-2027",
+      "cazzu-2027-2",
+      "rels-b-2027",
+      "spy-x-family-season-4-2027",
+      "ruridragon-2027",
+      "eros-ramazzotti-2027",
+      "this-is-michael-2027",
+      "the-game-awards-2027-2027",
+      "jesse-joy-2027",
+      "alejandra-guzman-2027",
+      "aaa-lucha-libre-worldwide-2027",
+      "freya-skye-2027",
+      "omar-courtz-2027",
+      "la-la-land-in-concert-2027",
+      "binomio-de-oro-de-america-2027",
+      "monica-naranjo-2027",
+      "grandiosas-2027",
+      "los-parras-2027-2",
+      "bronco-2027-2",
+      "la-caravana-del-rock-roll-2027-2",
+      "cornelio-vega-2027",
+      "wicked-part-one-in-concert-2027-2",
+      "pandora-2027-2",
+      "sonora-santanera-y-los-angeles-negros-2027",
+      "la-novena-sinfonia-de-beethoven-2027",
+      "love-the-90-s-2027-2",
+      "i-love-reggaeton-2027-2",
+      "ring-royale-2-2027",
+      "jose-madero-2027",
+      "pandora-2027-3",
+      "wicked-part-one-in-concert-2027-3",
+      "la-casetera-2027-2",
+      "el-komander-2027",
+      "cd9-2027-2",
+      "nsqk-2027-2",
+      "nickelback-2027",
+      "pequenos-musical-2027",
+      "jose-madero-2027-2",
+      "jose-madero-2027-3",
+      "supernova-strikers-eclipse-2027",
+      "ricardo-o-farrill-2027",
+      "this-is-michael-2027-2",
+      "eros-ramazzotti-2027-2"
     ],
-    "open": [],
-    "unreachable": [],
+    "open": [
+      {
+        "id": "the-revenge-of-la-llorona-2027",
+        "kind": "unsupported",
+        "since": "2027-01-01",
+        "detail": "la oración nombra al evento pero trae más de una fecha: no se puede atribuir; fecha sin año cerca ni en la cabecera de la página; Wikidata dice 2027-05-21"
+      },
+      {
+        "id": "samsung-the-first-look-2027-2027",
+        "kind": "unreachable",
+        "since": "2027-01-01"
+      },
+      {
+        "id": "omar-courtz-2027-2",
+        "kind": "unreachable",
+        "since": "2027-01-01"
+      }
+    ],
+    "unreachable": [
+      "samsung-the-first-look-2027-2027",
+      "omar-courtz-2027-2"
+    ],
     "blocked": [
       "oscars-2027",
       "charlie-vs-the-chocolate-factory-2027",
       "afi-life-achievement-award-tom-cruise-2027",
-      "fire-mario-bowser-s-castle-2027",
-      "batman-returns-batmobile-duck-2027",
-      "the-joker-wall-art-comic-cover-2027",
       "berlinale-2027-2027",
       "clock-tower-2027",
       "black-hat-usa-2027-2027",
-      "ryan-garcia-vs-teofimo-lopez-2027",
       "wild-orchid-2027",
       "oracle-red-bull-racing-rb22-f1-race-car-2027",
       "luis-miguel-2027-8",
       "luis-miguel-2027-9",
       "luis-miguel-2027-10",
       "luis-miguel-2027-11",
-      "luis-miguel-2027-12"
+      "luis-miguel-2027-12",
+      "junior-h-2027",
+      "junior-h-2027-2",
+      "saturn-return-2027",
+      "naoya-inoue-vs-bruce-carrington-2027",
+      "i-love-reggaeton-2027",
+      "love-the-90-s-2027",
+      "deep-purple-2027-2",
+      "wu-tang-clan-2027",
+      "don-omar-2027",
+      "don-omar-2027-2",
+      "don-omar-2027-3",
+      "don-omar-2027-4"
     ],
-    "pending": [
-      {
-        "id": "the-revenge-of-la-llorona-2027",
-        "since": "2027-01-01",
-        "detail": "la oración nombra al evento pero trae más de una fecha: no se puede atribuir; la fecha no está en una oración que nombre al evento; Wikidata dice 2027-05-21"
-      },
-      {
-        "id": "animal-friends-2027",
-        "since": "2027-01-01",
-        "detail": "la página trae otras fechas de lanzamiento y el nombre no está junto a esta: no se puede atribuir"
-      }
-    ],
+    "pending": [],
     "secondSource": {
       "confirmed": [
         "avengers-secret-wars",
@@ -6626,6 +6330,7 @@
         "kirby-and-the-world-beyond-2027",
         "mega-man-dual-override-2027",
         "ice-age-boiling-point-2027",
+        "narnia-the-magicians-nephew-2027",
         "gatto-2027",
         "not-alone-2027",
         "star-wars-starfighter-2027",
@@ -6648,6 +6353,7 @@
         "children-of-blood-and-bone-2027",
         "the-comeback-king-2027",
         "day-drinker-2027",
+        "fight-for-84-2027",
         "danganronpa-22-2027",
         "a-place-in-hell-2027",
         "the-catch-2027",
@@ -6669,9 +6375,10 @@
         "tomb-raider-catalyst-2028",
         "the-witcher-iv-2028",
         "gremlins-3-2028",
-        "you-deserve-each-other-2027"
+        "you-deserve-each-other-2027",
+        "saturn-return-2027"
       ],
-      "asked": 129
+      "asked": 217
     }
   },
   "wikidata": {
@@ -6714,52 +6421,43 @@
   "autopoblado": {
     "modo": "on",
     "modoCalendarios": "on",
-    "corrio": "2027-01-01T14:43+00:00",
-    "entraron": [],
-    "esperan": 0,
-    "pendientes": {
-      "movie:comebacker": {
-        "sello": [
-          "2027-07-30",
-          null
-        ],
-        "visto": "2027-01-01T14:43+00:00",
+    "corrio": "2027-01-02T03:33+00:00",
+    "entraron": [
+      {
+        "id": "the-comebacker-2027",
         "title": "The Comebacker",
+        "date": "2027-07-30",
         "source": "https://en.wikipedia.org/wiki/The_Comebacker",
         "cita": "Wikipedia (cita deadline.com) y Wikidata Q141756561: 2027-07-30"
       },
-      "movie:molepeople": {
-        "sello": [
-          "2027-08-27",
-          null
-        ],
-        "visto": "2027-01-01T14:43+00:00",
+      {
+        "id": "molepeople-2027",
         "title": "Molepeople",
+        "date": "2027-08-27",
         "source": "https://en.wikipedia.org/wiki/Molepeople",
         "cita": "Wikipedia (cita deadline.com) y Wikidata Q142667084: 2027-08-27"
+      }
+    ],
+    "esperan": 0,
+    "pendientes": {
+      "anual:ficg": {
+        "sello": [
+          "2027-03-06",
+          "2027-03-13"
+        ],
+        "visto": "2027-01-02T03:33+00:00",
+        "title": "Guadalajara Film Festival 2027",
+        "source": "https://ficg.mx/convocatoria-voluntarios/",
+        "cita": "itamos a participar como voluntarios en nuestra edición 42, la cual se llevará a cabo del 6 al 13 de marzo de 2027. Buscamos personas apasionadas y con entusiasmo por aprende"
       }
     },
     "propuestos": [
       {
-        "id": "anual:tiff",
-        "title": "Toronto Film Festival",
+        "id": "anual:c2e2",
+        "title": "C2E2",
         "date": null,
-        "source": "https://tiff.net/",
-        "motivo": "la página ya no nombra el evento"
-      },
-      {
-        "id": "anual:ifa",
-        "title": "IFA Berlin",
-        "date": null,
-        "source": "https://www.ifa-berlin.com/",
-        "motivo": "más de una fecha posible: 2027-09-03, 2027-09-04"
-      },
-      {
-        "id": "anual:sonar",
-        "title": "Sónar",
-        "date": null,
-        "source": "https://sonar.es/en",
-        "motivo": "más de una fecha posible: 2027-06-17, 2027-06-18"
+        "source": "https://www.c2e2.com/",
+        "motivo": "más de una fecha posible: 2027-04-29, 2027-04-30"
       },
       {
         "id": "anual:golden-globes",
@@ -6807,14 +6505,6 @@
         "source": "https://en.wikipedia.org/wiki/Play_Dead_(2027_film)",
         "motivo": "Wikidata todavía no trae el día",
         "wikis": 5
-      },
-      {
-        "id": "movie:saturn return",
-        "title": "Saturn Return",
-        "date": "2027-02-12",
-        "source": "https://en.wikipedia.org/wiki/Saturn_Return_(2027_film)",
-        "motivo": "Wikidata todavía no trae el día",
-        "wikis": 3
       },
       {
         "id": "movie:bad lieutenant tokyo",
@@ -6923,14 +6613,6 @@
     ],
     "cambios": [
       {
-        "id": "ccxp-mexico-2027-2027",
-        "title": "CCXP Mexico 2027",
-        "catalogo": "2027-04-30",
-        "pagina": "2027-05-01",
-        "source": "https://www.ccxp.mx/",
-        "cita": "# ¡Vuelve el festival más épico del año! ## CCXPMX27. Boletos ya a la venta. 30 de abril, 1 y 2 de mayo de 2027. ## ¡El portal se está abriendo! Descubre la CCX"
-      },
-      {
         "id": "the-revenge-of-la-llorona-2027",
         "title": "The Revenge of La Llorona",
         "catalogo": "2027-02-26",
@@ -6939,15 +6621,14 @@
         "cita": "Wikipedia y Wikidata (Q136466276) dicen 2027-05-21"
       }
     ],
-    "sinSede": [],
-    "sedes": [
+    "sinSede": [
       {
-        "id": "computex-2027",
-        "title": "Computex 2027",
-        "sede": "Taipei Nangang Exhibition Center, Taipéi",
-        "source": "https://www.computextaipei.com.tw/en/index.html"
+        "title": "Guadalajara Film Festival 2027",
+        "source": "https://ficg.mx/convocatoria-voluntarios/",
+        "motivo": "la lista no trae su sede"
       }
     ],
+    "sedes": [],
     "noAbren": {
       "anual:bafta-film": {
         "title": "BAFTA Film Awards",
@@ -6970,119 +6651,120 @@
       "cal:mvp": {
         "title": "Box: mvp",
         "source": "https://www.mostvaluablepromotions.com/events/",
-        "motivo": "el sitio contesta 525",
+        "motivo": "no se entendió (ValueError: sin funciones)",
         "desde": "2027-01-01"
       }
     },
     "leido": {
-      "grammy": "2027-01-01",
-      "golden-globes": "2027-01-01",
-      "goya": "2027-01-01",
+      "grammy": "2027-01-02",
+      "golden-globes": "2027-01-02",
+      "goya": "2027-01-02",
       "emmy": "2027-01-01",
-      "critics-choice": "2027-01-01",
-      "sag": "2026-12-21",
-      "lo-nuestro": "2026-12-21",
-      "brit": "2026-12-21",
-      "latin-grammy": "2026-12-21",
+      "critics-choice": "2027-01-02",
+      "sag": "2027-01-02",
+      "lo-nuestro": "2027-01-02",
+      "brit": "2027-01-02",
+      "latin-grammy": "2027-01-02",
       "tony": "2027-01-01",
-      "ariel": "2026-12-21",
+      "ariel": "2027-01-02",
       "cannes": "2027-01-01",
-      "sundance": "2026-12-21",
-      "berlinale": "2026-12-21",
+      "sundance": "2027-01-02",
+      "berlinale": "2027-01-02",
       "venice": "2027-01-01",
       "tiff": "2027-01-01",
       "san-sebastian": "2027-01-01",
       "morelia": "2027-01-01",
-      "vive-latino": "2026-12-21",
-      "edc-mexico": "2026-12-21",
+      "vive-latino": "2027-01-02",
+      "edc-mexico": "2027-01-02",
       "edc-las-vegas": "2027-01-01",
       "lollapalooza": "2027-01-01",
-      "lolla-chile": "2026-12-21",
-      "lolla-brasil": "2026-12-21",
-      "lolla-argentina": "2026-12-21",
+      "lolla-chile": "2027-01-02",
+      "lolla-brasil": "2027-01-02",
+      "lolla-argentina": "2027-01-02",
       "tomorrowland": "2027-01-01",
-      "ultra": "2026-12-21",
+      "ultra": "2027-01-02",
       "primavera-sound": "2027-01-01",
       "mad-cool": "2027-01-01",
       "glastonbury": "2027-01-01",
       "governors-ball": "2027-01-01",
       "stagecoach": "2027-01-01",
-      "ceremonia": "2026-12-21",
-      "corona-capital": "2026-12-21",
-      "pal-norte": "2026-12-21",
+      "ceremonia": "2027-01-02",
+      "corona-capital": "2027-01-02",
+      "pal-norte": "2027-01-02",
       "flow-fest": "2026-11-30",
       "rock-in-rio": "2027-01-01",
-      "fil": "2026-12-21",
+      "fil": "2027-01-02",
       "cervantino": "2027-01-01",
-      "sxsw": "2026-12-21",
+      "sxsw": "2027-01-02",
       "anime-expo": "2027-01-01",
       "sdcc": "2027-01-01",
       "nycc": "2027-01-01",
       "ccxp-mexico": "2027-01-01",
-      "cal:wwe": "2027-01-01",
-      "cal:aew": "2027-01-01",
-      "cal:espacio": "2027-01-01",
+      "cal:wwe": "2027-01-02",
+      "cal:aew": "2027-01-02",
+      "cal:espacio": "2027-01-02",
       "cal:eclipses": "2027-01-01",
-      "cal:matchroom": "2027-01-01",
-      "cal:goldenboy": "2027-01-01",
+      "cal:matchroom": "2027-01-02",
+      "cal:goldenboy": "2027-01-02",
       "cal:mvp": "2026-12-21",
-      "la-mole": "2026-12-21",
+      "la-mole": "2027-01-02",
       "d23": "2027-01-01",
-      "star-wars-celebration": "2026-12-21",
+      "star-wars-celebration": "2027-01-02",
       "gamescom": "2027-01-01",
       "summer-game-fest": "2027-01-01",
-      "gdc": "2026-12-21",
-      "pax-east": "2026-12-21",
+      "gdc": "2027-01-02",
+      "pax-east": "2027-01-02",
       "pax-west": "2027-01-01",
       "tgs": "2027-01-01",
       "evo": "2027-01-01",
-      "blizzcon": "2026-12-21",
-      "twitchcon": "2026-12-21",
-      "ces": "2026-12-21",
-      "mwc": "2026-12-21",
+      "blizzcon": "2027-01-02",
+      "twitchcon": "2027-01-02",
+      "ces": "2027-01-02",
+      "mwc": "2027-01-02",
       "ifa": "2027-01-01",
       "computex": "2027-01-01",
       "google-io": "2027-01-01",
       "wwdc": "2027-01-01",
       "ms-build": "2027-01-01",
-      "ms-ignite": "2026-12-21",
-      "gtc": "2026-12-21",
-      "reinvent": "2026-12-21",
+      "ms-ignite": "2027-01-02",
+      "gtc": "2027-01-02",
+      "reinvent": "2027-01-02",
       "meta-connect": "2027-01-01",
-      "web-summit": "2026-12-21",
-      "talent-land": "2026-12-21",
+      "web-summit": "2027-01-02",
+      "talent-land": "2027-01-02",
       "triplemania": "2027-01-01",
-      "wondercon": "2026-12-21",
-      "c2e2": "2026-12-21",
-      "eccc": "2026-12-21",
+      "wondercon": "2027-01-02",
+      "c2e2": "2027-01-02",
+      "eccc": "2027-01-02",
       "dragon-con": "2027-01-01",
-      "manga-barcelona": "2026-12-21",
+      "manga-barcelona": "2027-01-02",
       "sonar": "2027-01-01",
       "bbk-live": "2027-01-01",
       "fib": "2027-01-01",
       "outside-lands": "2027-01-01",
-      "spirit-awards": "2026-12-21",
-      "ny-auto-show": "2026-12-21",
-      "game-awards": "2026-12-21"
+      "spirit-awards": "2027-01-02",
+      "ny-auto-show": "2027-01-02",
+      "game-awards": "2027-01-02",
+      "ficg": "2027-01-02"
     },
     "errores": []
   },
   "keywords": 0,
   "subcategories": {
-    "assigned": 0,
+    "assigned": 2,
     "porOmision": []
   },
   "links": {
     "byType": {
-      "finance": 17,
-      "official": 93,
+      "finance": 15,
+      "official": 94,
       "provider": 2,
-      "reference": 79,
-      "social": 9,
-      "tickets": 561,
-      "watch": 52
+      "reference": 81,
+      "social": 10,
+      "tickets": 629,
+      "watch": 55
     },
-    "sinTipo": 92,
+    "sinTipo": 95,
     "fuentes": {
       "migrados": 0,
       "atajosQuitados": 0
@@ -7351,7 +7033,7 @@
     "sinCorto": []
   },
   "standings": {
-    "asOf": "2027-01-01T14:43:38Z",
+    "asOf": "2027-01-02T03:33:07Z",
     "calls": 8,
     "leagues": {
       "liga-mx": {
@@ -7388,23 +7070,23 @@
       }
     },
     "fetched": {
-      "liga-mx": "2027-01-01/am",
+      "liga-mx": "2027-01-01/pm",
       "liga-expansion": "2026-11-23/pm",
-      "premier-league": "2027-01-01/am",
-      "la-liga": "2027-01-01/am",
-      "mls": "2027-01-01/am",
+      "premier-league": "2027-01-01/pm",
+      "la-liga": "2027-01-01/pm",
+      "mls": "2027-01-01/pm",
       "brasileirao": "2026-11-23/pm",
       "liga-argentina": "2026-11-23/pm",
-      "champions-league": "2027-01-01/am",
-      "nfl": "2027-01-01/am",
-      "nba": "2027-01-01/am",
-      "mlb": "2027-01-01/am"
+      "champions-league": "2027-01-01/pm",
+      "nfl": "2027-01-01/pm",
+      "nba": "2027-01-01/pm",
+      "mlb": "2027-01-01/pm"
     },
     "teams": 128
   },
   "trailers": {
-    "games": 76,
-    "calls": 31,
+    "games": 77,
+    "calls": 1,
     "checked": {
       "gta-vi": "2026-10-13",
       "marvels-wolverine": "2026-10-13",
@@ -7472,7 +7154,8 @@
       "2027-merida-pokemon-regional-championships-2027": "2027-01-01",
       "2027-monterrey-pokemon-regional-championships-2027": "2027-01-01",
       "2027-pokemon-world-championships-2027": "2026-12-16",
-      "the-legend-of-zelda-movie-direct-2026": "2027-01-01"
+      "the-legend-of-zelda-movie-direct-2026": "2027-01-01",
+      "the-game-awards-2027-2027": "2027-01-02"
     },
     "verified": "2027-01-01",
     "removed": [],
@@ -7498,6 +7181,7 @@
       "the-duskbloods-2026",
       "the-eminence-in-shadow-phantom-echoes-2027",
       "the-game-awards-2026",
+      "the-game-awards-2027-2027",
       "the-legend-of-zelda-movie-direct-2026",
       "the-witcher-iv-2028",
       "the-wolf-among-us-2-2027",
@@ -7547,13 +7231,13 @@
   },
   "archive": {
     "status": "ok",
-    "rows": 3124,
+    "rows": 3129,
     "months": {
       "2026-09": 927,
       "2026-10": 890,
       "2026-11": 819,
       "2026-12": 484,
-      "2027-01": 4
+      "2027-01": 9
     },
     "events": {
       "brasileirao": 114,
@@ -7571,24 +7255,23 @@
       "liga-mx": 113,
       "mlb": 385,
       "mls": 209,
-      "nba": 573,
+      "nba": 577,
       "nfl": 241,
-      "premier-league": 160,
+      "premier-league": 161,
       "selecciones": 476
     },
-    "added": 121,
+    "added": 5,
     "seedAdded": 0,
     "correctedCount": 0,
     "corrected": [],
     "skipped": {},
-    "facts": 211,
+    "facts": 224,
     "cards": 750,
     "write": {
       "status": "ok",
-      "rows": 3124,
-      "new": 121,
+      "rows": 3129,
+      "new": 5,
       "monthsWritten": [
-        "2026-12",
         "2027-01"
       ]
     }
@@ -7600,8 +7283,8 @@
       "sha256": "7f446a0467fb3bf7734945d0f1b78937859c4dd8c3bc95e96f80df750627d8c5",
       "zones": 353
     },
-    "events": 157,
-    "occurrences": 4679,
+    "events": 250,
+    "occurrences": 4671,
     "unmatched": {
       "Netflix": 17,
       "Crunchyroll": 14,
@@ -7646,20 +7329,7 @@
     }
   },
   "tombstones": {
-    "thinned": [
-      "thanksgiving-2026",
-      "black-friday-2026",
-      "conference-league",
-      "focker-in-law-2026",
-      "hexed-2026",
-      "molotov-2026",
-      "trueno-2026",
-      "corona-capital-2026",
-      "spain-vs-chile-women-2026",
-      "lego-godzilla-2026",
-      "flow-fest-2026-2026",
-      "survivor-series-wargames-2026-2026"
-    ],
+    "thinned": [],
     "total": 100
   },
   "coverage": {
@@ -8212,24 +7882,134 @@
       "feid-2027",
       "deep-purple-2027",
       "la-oreja-de-van-gogh-2027",
-      "pandora-2027"
+      "pandora-2027",
+      "samsung-the-first-look-2027-2027",
+      "one-punch-man-season-3-part-2-2027",
+      "junior-h-2027",
+      "junior-h-2027-2",
+      "the-traitors-2027",
+      "madoka-magica-the-movie-walpurgisnacht-rising-2027",
+      "daniel-dubois-vs-joseph-parker-2027",
+      "lindolfo-delgado-vs-arthur-biyarslanov-2027",
+      "edith-marquez-2027",
+      "franco-escamilla-second-show-2027",
+      "saturn-return-2027",
+      "jorge-medina-y-josi-cuen-2027",
+      "jorge-medina-y-josi-cuen-2027-2",
+      "los-parras-2027",
+      "presumed-innocent-2027",
+      "marrano-rosa-2027",
+      "joy-2027",
+      "la-caravana-del-rock-roll-2027",
+      "chris-eubank-jr-vs-kell-brook-2027",
+      "interpol-queens-of-the-stone-age-2027",
+      "naoya-inoue-vs-bruce-carrington-2027",
+      "i-love-reggaeton-2027",
+      "love-the-90-s-2027",
+      "eden-munoz-2027",
+      "mobile-suit-gundam-rg-xarx-zero-2027",
+      "grupo-ladron-2027",
+      "nsqk-2027",
+      "elefante-reyli-barba-2027",
+      "deep-purple-2027-2",
+      "conjunto-primavera-2027",
+      "deep-purple-2027-3",
+      "la-casetera-2027",
+      "wu-tang-clan-2027",
+      "grupo-niche-2027",
+      "espinoza-paz-2027",
+      "wicked-part-one-in-concert-2027",
+      "silvio-rodriguez-2027",
+      "silvio-rodriguez-2027-2",
+      "elias-medina-2027",
+      "gerardo-ortiz-2027",
+      "sonorama-ribera-del-duero-mexico-2027-2027",
+      "el-mundo-de-fede-vigevani-2027",
+      "santos-bravos-2027",
+      "edith-marquez-2027-2",
+      "bronco-2027",
+      "marrano-rosa-2027-2",
+      "caifanes-2027",
+      "caifanes-2027-2",
+      "arcano-2027-2027",
+      "kalimba-2027",
+      "remmy-valenzuela-2027",
+      "dan-da-dan-season-3-2027",
+      "that-time-i-got-reincarnated-as-a-slime-season-4-part-3-2027",
+      "banda-el-recodo-2027",
+      "cazzu-2027",
+      "cazzu-2027-2",
+      "alex-ubago-2027",
+      "rels-b-2027",
+      "spy-x-family-season-4-2027",
+      "ruridragon-2027",
+      "eros-ramazzotti-2027",
+      "this-is-michael-2027",
+      "don-omar-2027",
+      "don-omar-2027-2",
+      "don-omar-2027-3",
+      "don-omar-2027-4",
+      "the-game-awards-2027-2027",
+      "jesse-joy-2027",
+      "silo-2027",
+      "alejandra-guzman-2027",
+      "aaa-lucha-libre-worldwide-2027",
+      "freya-skye-2027",
+      "omar-courtz-2027",
+      "omar-courtz-2027-2",
+      "la-la-land-in-concert-2027",
+      "binomio-de-oro-de-america-2027",
+      "monica-naranjo-2027",
+      "grandiosas-2027",
+      "los-parras-2027-2",
+      "bronco-2027-2",
+      "la-caravana-del-rock-roll-2027-2",
+      "cornelio-vega-2027",
+      "wicked-part-one-in-concert-2027-2",
+      "pandora-2027-2",
+      "sonora-santanera-y-los-angeles-negros-2027",
+      "la-novena-sinfonia-de-beethoven-2027",
+      "love-the-90-s-2027-2",
+      "i-love-reggaeton-2027-2",
+      "ring-royale-2-2027",
+      "jose-madero-2027",
+      "pandora-2027-3",
+      "wicked-part-one-in-concert-2027-3",
+      "la-casetera-2027-2",
+      "el-komander-2027",
+      "cd9-2027-2",
+      "nsqk-2027-2",
+      "nickelback-2027",
+      "pequenos-musical-2027",
+      "jose-madero-2027-2",
+      "jose-madero-2027-3",
+      "supernova-strikers-eclipse-2027",
+      "ricardo-o-farrill-2027",
+      "this-is-michael-2027-2",
+      "eros-ramazzotti-2027-2"
     ],
     "note": "Cobertura explícita: una fecha editorial sin API no se anuncia como verificada."
   },
   "gaps": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "minPerCategory": 5,
     "minFacts": 2,
     "categories": [
       {
         "category": "launches",
         "name": "Lanzamientos",
-        "count": 12,
+        "count": 5,
         "inTwoWeeks": 3,
         "missing": 2
       }
     ],
     "nextEditions": [
+      {
+        "id": "new-year-2027",
+        "title": "New Year 2027",
+        "ended": "2027-01-01",
+        "category": "holidays"
+      },
       {
         "id": "winter-solstice-2026-2026",
         "title": "Winter Solstice 2026",
@@ -8253,12 +8033,6 @@
         "title": "Wrestlepalooza 2026",
         "ended": "2026-12-12",
         "category": "sports"
-      },
-      {
-        "id": "the-game-awards-2026",
-        "title": "The Game Awards 2026",
-        "ended": "2026-12-10",
-        "category": "gaming"
       },
       {
         "id": "aws-reinvent-2026",
@@ -8343,51 +8117,6 @@
       {
         "id": "opening-night-live-2027-2027",
         "title": "Opening Night Live 2027",
-        "have": 0
-      },
-      {
-        "id": "fight-for-84-2027",
-        "title": "Fight for '84",
-        "have": 0
-      },
-      {
-        "id": "danganronpa-22-2027",
-        "title": "Danganronpa 2×2",
-        "have": 0
-      },
-      {
-        "id": "river-2027",
-        "title": "River",
-        "have": 0
-      },
-      {
-        "id": "titan-quest-ii-2027",
-        "title": "Titan Quest II",
-        "have": 0
-      },
-      {
-        "id": "animal-friends-2027",
-        "title": "Animal Friends",
-        "have": 0
-      },
-      {
-        "id": "fate-extra-record-2027",
-        "title": "Fate/Extra Record",
-        "have": 0
-      },
-      {
-        "id": "tropico-7-2027",
-        "title": "Tropico 7",
-        "have": 0
-      },
-      {
-        "id": "the-rescue-2027",
-        "title": "The Rescue",
-        "have": 0
-      },
-      {
-        "id": "slayground-2027",
-        "title": "Slayground",
         "have": 0
       },
       {
@@ -8618,11 +8347,6 @@
       {
         "id": "c2e2-2027-2027",
         "title": "C2E2 2027",
-        "have": 0
-      },
-      {
-        "id": "vought-rising-2027",
-        "title": "Vought Rising",
         "have": 0
       },
       {
@@ -8886,6 +8610,506 @@
         "have": 0
       },
       {
+        "id": "samsung-the-first-look-2027-2027",
+        "title": "Samsung The First Look 2027",
+        "have": 0
+      },
+      {
+        "id": "one-punch-man-season-3-part-2-2027",
+        "title": "One-Punch Man Season 3 Part 2",
+        "have": 0
+      },
+      {
+        "id": "junior-h-2027",
+        "title": "Junior H",
+        "have": 0
+      },
+      {
+        "id": "junior-h-2027-2",
+        "title": "Junior H",
+        "have": 0
+      },
+      {
+        "id": "madoka-magica-the-movie-walpurgisnacht-rising-2027",
+        "title": "Madoka Magica the Movie: Walpurgisnacht Rising",
+        "have": 0
+      },
+      {
+        "id": "edith-marquez-2027",
+        "title": "Edith Márquez",
+        "have": 0
+      },
+      {
+        "id": "franco-escamilla-second-show-2027",
+        "title": "Franco Escamilla · Second show",
+        "have": 0
+      },
+      {
+        "id": "saturn-return-2027",
+        "title": "Saturn Return",
+        "have": 0
+      },
+      {
+        "id": "jorge-medina-y-josi-cuen-2027",
+        "title": "Jorge Medina y Josi Cuén",
+        "have": 0
+      },
+      {
+        "id": "jorge-medina-y-josi-cuen-2027-2",
+        "title": "Jorge Medina y Josi Cuén",
+        "have": 0
+      },
+      {
+        "id": "los-parras-2027",
+        "title": "Los Parras",
+        "have": 0
+      },
+      {
+        "id": "marrano-rosa-2027",
+        "title": "Marrano Rosa",
+        "have": 0
+      },
+      {
+        "id": "joy-2027",
+        "title": "& Joy",
+        "have": 0
+      },
+      {
+        "id": "la-caravana-del-rock-roll-2027",
+        "title": "La Caravana del Rock & Roll",
+        "have": 0
+      },
+      {
+        "id": "chris-eubank-jr-vs-kell-brook-2027",
+        "title": "Chris Eubank Jr vs Kell Brook",
+        "have": 0
+      },
+      {
+        "id": "interpol-queens-of-the-stone-age-2027",
+        "title": "Interpol · Queens of the Stone Age",
+        "have": 0
+      },
+      {
+        "id": "naoya-inoue-vs-bruce-carrington-2027",
+        "title": "Naoya Inoue vs Bruce Carrington",
+        "have": 0
+      },
+      {
+        "id": "i-love-reggaeton-2027",
+        "title": "I Love Reggaeton",
+        "have": 0
+      },
+      {
+        "id": "love-the-90-s-2027",
+        "title": "Love the 90's",
+        "have": 0
+      },
+      {
+        "id": "eden-munoz-2027",
+        "title": "Edén Muñoz",
+        "have": 0
+      },
+      {
+        "id": "grupo-ladron-2027",
+        "title": "Grupo Ladrón",
+        "have": 0
+      },
+      {
+        "id": "nsqk-2027",
+        "title": "Nsqk",
+        "have": 0
+      },
+      {
+        "id": "elefante-reyli-barba-2027",
+        "title": "Elefante & Reyli Barba",
+        "have": 0
+      },
+      {
+        "id": "deep-purple-2027-2",
+        "title": "Deep Purple",
+        "have": 0
+      },
+      {
+        "id": "conjunto-primavera-2027",
+        "title": "Conjunto Primavera",
+        "have": 0
+      },
+      {
+        "id": "deep-purple-2027-3",
+        "title": "Deep Purple",
+        "have": 0
+      },
+      {
+        "id": "la-casetera-2027",
+        "title": "La Casetera",
+        "have": 0
+      },
+      {
+        "id": "wu-tang-clan-2027",
+        "title": "Wu-Tang Clan",
+        "have": 0
+      },
+      {
+        "id": "grupo-niche-2027",
+        "title": "Grupo Niche",
+        "have": 0
+      },
+      {
+        "id": "espinoza-paz-2027",
+        "title": "Espinoza Paz",
+        "have": 0
+      },
+      {
+        "id": "wicked-part-one-in-concert-2027",
+        "title": "Wicked: Part One in Concert",
+        "have": 0
+      },
+      {
+        "id": "silvio-rodriguez-2027",
+        "title": "Silvio Rodríguez",
+        "have": 0
+      },
+      {
+        "id": "silvio-rodriguez-2027-2",
+        "title": "Silvio Rodríguez",
+        "have": 0
+      },
+      {
+        "id": "elias-medina-2027",
+        "title": "Elías Medina",
+        "have": 0
+      },
+      {
+        "id": "gerardo-ortiz-2027",
+        "title": "Gerardo Ortiz",
+        "have": 0
+      },
+      {
+        "id": "sonorama-ribera-del-duero-mexico-2027-2027",
+        "title": "Sonorama Ribera del Duero México 2027",
+        "have": 0
+      },
+      {
+        "id": "el-mundo-de-fede-vigevani-2027",
+        "title": "El mundo de Fede Vigevani",
+        "have": 0
+      },
+      {
+        "id": "santos-bravos-2027",
+        "title": "Santos Bravos",
+        "have": 0
+      },
+      {
+        "id": "edith-marquez-2027-2",
+        "title": "Edith Márquez",
+        "have": 0
+      },
+      {
+        "id": "bronco-2027",
+        "title": "Bronco",
+        "have": 0
+      },
+      {
+        "id": "marrano-rosa-2027-2",
+        "title": "Marrano Rosa",
+        "have": 0
+      },
+      {
+        "id": "caifanes-2027",
+        "title": "Caifanes",
+        "have": 0
+      },
+      {
+        "id": "caifanes-2027-2",
+        "title": "Caifanes",
+        "have": 0
+      },
+      {
+        "id": "arcano-2027-2027",
+        "title": "Arcano 2027",
+        "have": 0
+      },
+      {
+        "id": "kalimba-2027",
+        "title": "Kalimba",
+        "have": 0
+      },
+      {
+        "id": "remmy-valenzuela-2027",
+        "title": "Remmy Valenzuela",
+        "have": 0
+      },
+      {
+        "id": "dan-da-dan-season-3-2027",
+        "title": "DAN DA DAN Season 3",
+        "have": 0
+      },
+      {
+        "id": "that-time-i-got-reincarnated-as-a-slime-season-4-part-3-2027",
+        "title": "That Time I Got Reincarnated as a Slime Season 4 Part 3",
+        "have": 0
+      },
+      {
+        "id": "banda-el-recodo-2027",
+        "title": "Banda El Recodo",
+        "have": 0
+      },
+      {
+        "id": "cazzu-2027",
+        "title": "Cazzu",
+        "have": 0
+      },
+      {
+        "id": "cazzu-2027-2",
+        "title": "Cazzu",
+        "have": 0
+      },
+      {
+        "id": "alex-ubago-2027",
+        "title": "Álex Ubago",
+        "have": 0
+      },
+      {
+        "id": "rels-b-2027",
+        "title": "Rels B",
+        "have": 0
+      },
+      {
+        "id": "spy-x-family-season-4-2027",
+        "title": "SPY x FAMILY Season 4",
+        "have": 0
+      },
+      {
+        "id": "ruridragon-2027",
+        "title": "RuriDragon",
+        "have": 0
+      },
+      {
+        "id": "eros-ramazzotti-2027",
+        "title": "Eros Ramazzotti",
+        "have": 0
+      },
+      {
+        "id": "this-is-michael-2027",
+        "title": "This Is Michael",
+        "have": 0
+      },
+      {
+        "id": "don-omar-2027",
+        "title": "Don Omar",
+        "have": 0
+      },
+      {
+        "id": "don-omar-2027-2",
+        "title": "Don Omar",
+        "have": 0
+      },
+      {
+        "id": "don-omar-2027-3",
+        "title": "Don Omar",
+        "have": 0
+      },
+      {
+        "id": "don-omar-2027-4",
+        "title": "Don Omar",
+        "have": 0
+      },
+      {
+        "id": "the-game-awards-2027-2027",
+        "title": "The Game Awards 2027",
+        "have": 0
+      },
+      {
+        "id": "jesse-joy-2027",
+        "title": "Jesse & Joy",
+        "have": 0
+      },
+      {
+        "id": "alejandra-guzman-2027",
+        "title": "Alejandra Guzmán",
+        "have": 0
+      },
+      {
+        "id": "aaa-lucha-libre-worldwide-2027",
+        "title": "AAA Lucha Libre Worldwide",
+        "have": 0
+      },
+      {
+        "id": "freya-skye-2027",
+        "title": "Freya Skye",
+        "have": 0
+      },
+      {
+        "id": "omar-courtz-2027",
+        "title": "Omar Courtz",
+        "have": 0
+      },
+      {
+        "id": "omar-courtz-2027-2",
+        "title": "Omar Courtz",
+        "have": 0
+      },
+      {
+        "id": "la-la-land-in-concert-2027",
+        "title": "La La Land in Concert",
+        "have": 0
+      },
+      {
+        "id": "binomio-de-oro-de-america-2027",
+        "title": "Binomio de Oro de América",
+        "have": 0
+      },
+      {
+        "id": "monica-naranjo-2027",
+        "title": "Mónica Naranjo",
+        "have": 0
+      },
+      {
+        "id": "grandiosas-2027",
+        "title": "Grandiosas",
+        "have": 0
+      },
+      {
+        "id": "los-parras-2027-2",
+        "title": "Los Parras",
+        "have": 0
+      },
+      {
+        "id": "bronco-2027-2",
+        "title": "Bronco",
+        "have": 0
+      },
+      {
+        "id": "la-caravana-del-rock-roll-2027-2",
+        "title": "La Caravana del Rock & Roll",
+        "have": 0
+      },
+      {
+        "id": "cornelio-vega-2027",
+        "title": "Cornelio Vega",
+        "have": 0
+      },
+      {
+        "id": "wicked-part-one-in-concert-2027-2",
+        "title": "Wicked: Part One in Concert",
+        "have": 0
+      },
+      {
+        "id": "pandora-2027-2",
+        "title": "Pandora",
+        "have": 0
+      },
+      {
+        "id": "sonora-santanera-y-los-angeles-negros-2027",
+        "title": "Sonora Santanera y Los Ángeles Negros",
+        "have": 0
+      },
+      {
+        "id": "la-novena-sinfonia-de-beethoven-2027",
+        "title": "La Novena Sinfonía de Beethoven",
+        "have": 0
+      },
+      {
+        "id": "love-the-90-s-2027-2",
+        "title": "Love the 90's",
+        "have": 0
+      },
+      {
+        "id": "i-love-reggaeton-2027-2",
+        "title": "I Love Reggaeton",
+        "have": 0
+      },
+      {
+        "id": "ring-royale-2-2027",
+        "title": "Ring Royale 2",
+        "have": 0
+      },
+      {
+        "id": "jose-madero-2027",
+        "title": "José Madero",
+        "have": 0
+      },
+      {
+        "id": "pandora-2027-3",
+        "title": "Pandora",
+        "have": 0
+      },
+      {
+        "id": "wicked-part-one-in-concert-2027-3",
+        "title": "Wicked: Part One in Concert",
+        "have": 0
+      },
+      {
+        "id": "la-casetera-2027-2",
+        "title": "La Casetera",
+        "have": 0
+      },
+      {
+        "id": "el-komander-2027",
+        "title": "El Komander",
+        "have": 0
+      },
+      {
+        "id": "cd9-2027-2",
+        "title": "CD9",
+        "have": 0
+      },
+      {
+        "id": "nsqk-2027-2",
+        "title": "Nsqk",
+        "have": 0
+      },
+      {
+        "id": "nickelback-2027",
+        "title": "Nickelback",
+        "have": 0
+      },
+      {
+        "id": "pequenos-musical-2027",
+        "title": "Pequeños Musical",
+        "have": 0
+      },
+      {
+        "id": "jose-madero-2027-2",
+        "title": "José Madero",
+        "have": 0
+      },
+      {
+        "id": "jose-madero-2027-3",
+        "title": "José Madero",
+        "have": 0
+      },
+      {
+        "id": "supernova-strikers-eclipse-2027",
+        "title": "Supernova Strikers: Eclipse",
+        "have": 0
+      },
+      {
+        "id": "ricardo-o-farrill-2027",
+        "title": "Ricardo O'Farrill",
+        "have": 0
+      },
+      {
+        "id": "this-is-michael-2027-2",
+        "title": "This Is Michael",
+        "have": 0
+      },
+      {
+        "id": "eros-ramazzotti-2027-2",
+        "title": "Eros Ramazzotti",
+        "have": 0
+      },
+      {
+        "id": "the-comebacker-2027",
+        "title": "The Comebacker",
+        "have": 0
+      },
+      {
+        "id": "molepeople-2027",
+        "title": "Molepeople",
+        "have": 0
+      },
+      {
         "id": "clutch-2027",
         "title": "CLUTCH",
         "have": 1
@@ -8939,76 +9163,88 @@
         "id": "luis-miguel-2027-7",
         "title": "Luis Miguel",
         "have": 1
+      },
+      {
+        "id": "the-traitors-2027",
+        "title": "The Traitors",
+        "have": 1
+      },
+      {
+        "id": "mobile-suit-gundam-rg-xarx-zero-2027",
+        "title": "Mobile Suit Gundam RG XARX-ZERO",
+        "have": 1
       }
     ],
     "confirmDates": [],
     "reviewDates": [
       {
-        "id": "fire-mario-bowser-s-castle-2027",
-        "title": "Fire Mario & Bowser's Castle",
-        "date": "2027-01-01",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "batman-returns-batmobile-duck-2027",
-        "title": "Batman Returns Batmobile & Duck",
-        "date": "2027-01-01",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "the-joker-wall-art-comic-cover-2027",
-        "title": "The Joker Wall Art Comic Cover",
-        "date": "2027-01-01",
-        "needs": [
-          "confirmar"
-        ]
-      },
-      {
-        "id": "clock-tower-2027",
-        "title": "Clock Tower",
+        "id": "samsung-the-first-look-2027-2027",
+        "title": "Samsung The First Look 2027",
         "date": "2027-01-04",
         "needs": [
+          "confirmar",
+          "fin"
+        ]
+      },
+      {
+        "id": "one-punch-man-season-3-part-2-2027",
+        "title": "One-Punch Man Season 3 Part 2",
+        "date": "2027-01-09",
+        "needs": [
           "confirmar"
         ]
       },
       {
-        "id": "fuerza-regida-2027",
-        "title": "Fuerza Regida",
+        "id": "the-traitors-2027",
+        "title": "The Traitors",
         "date": "2027-01-14",
         "needs": [
           "confirmar"
         ]
       },
       {
-        "id": "fuerza-regida-2027-2",
-        "title": "Fuerza Regida",
+        "id": "alejandra-guzman-2027",
+        "title": "Alejandra Guzmán",
         "date": "2027-01-15",
         "needs": [
           "confirmar"
         ]
       },
       {
-        "id": "fuerza-regida-2027-3",
-        "title": "Fuerza Regida",
+        "id": "madoka-magica-the-movie-walpurgisnacht-rising-2027",
+        "title": "Madoka Magica the Movie: Walpurgisnacht Rising",
         "date": "2027-01-16",
         "needs": [
           "confirmar"
         ]
       },
       {
-        "id": "kenshi-yonezu-2027",
-        "title": "Kenshi Yonezu",
-        "date": "2027-02-09",
+        "id": "aaa-lucha-libre-worldwide-2027",
+        "title": "AAA Lucha Libre Worldwide",
+        "date": "2027-01-16",
+        "needs": [
+          "confirmar",
+          "fin"
+        ]
+      },
+      {
+        "id": "freya-skye-2027",
+        "title": "Freya Skye",
+        "date": "2027-01-18",
+        "needs": [
+          "confirmar"
+        ]
+      },
+      {
+        "id": "omar-courtz-2027",
+        "title": "Omar Courtz",
+        "date": "2027-01-22",
         "needs": [
           "confirmar"
         ]
       }
     ],
-    "reviewPending": 145,
+    "reviewPending": 240,
     "datesAsked": {
       "2027-merida-pokemon-regional-championships-2027": "2026-12-17",
       "2027-monterrey-pokemon-regional-championships-2027": "2026-12-17",
@@ -9017,6 +9253,7 @@
       "a-quiet-place-part-iii-2027": "2026-10-03",
       "aaa-guerra-de-titanes-2026": "2026-11-30",
       "aaa-heroes-inmortales-2026": "2026-10-19",
+      "aaa-lucha-libre-worldwide-2027": "2027-01-02",
       "actor-awards-2027-2027": "2026-12-21",
       "aew-blood-guts-2026-2026": "2026-10-23",
       "aew-dynasty-2027-2027": "2026-12-20",
@@ -9027,6 +9264,7 @@
       "afi-life-achievement-award-tom-cruise-2027": "2026-12-05",
       "aitana-2026": "2026-10-08",
       "alejandra-guzman-2026": "2026-12-10",
+      "alejandra-guzman-2027": "2027-01-02",
       "alejandro-sanz-2026": "2026-10-07",
       "amanda-serrano-vs-skye-falzon-2027": "2026-12-19",
       "amari-jones-vs-deaundre-pettus-2026": "2026-11-13",
@@ -9105,6 +9343,7 @@
       "flow-fest-2026-2026": "2026-11-26",
       "focker-in-law-2026": "2026-09-27",
       "forza-horizon-6-2027": "2026-10-11",
+      "freya-skye-2027": "2027-01-02",
       "friendship-party-bus-2027": "2026-12-13",
       "frozen-3-2027": "2026-10-05",
       "fuerza-regida-2027": "2027-01-01",
@@ -9170,6 +9409,7 @@
       "lunar-new-year-2027": "2026-12-20",
       "macbook-pro-14-m6-2026": "2026-10-28",
       "macbook-pro-proled-xdr-2026": "2026-10-30",
+      "madoka-magica-the-movie-walpurgisnacht-rising-2027": "2027-01-02",
       "man-of-tomorrow-2027": "2026-10-03",
       "manuel-turizo-2027": "2026-12-16",
       "manuel-turizo-2027-2": "2026-12-16",
@@ -9195,6 +9435,8 @@
       "oktoberfest-2026": "2026-09-23",
       "olympics-brisbane-2032": "2026-12-15",
       "olympics-la-2028": "2026-12-14",
+      "omar-courtz-2027": "2027-01-02",
+      "one-punch-man-season-3-part-2-2027": "2027-01-02",
       "opening-night-live-2027-2027": "2026-12-08",
       "oppo-find-x10-series-global-launch-2026": "2026-10-16",
       "oracle-red-bull-racing-rb22-f1-race-car-2027": "2026-12-21",
@@ -9233,6 +9475,7 @@
       "ryan-garcia-vs-teofimo-lopez-2027": "2026-12-16",
       "ryder-cup-2027": "2026-12-09",
       "sagrada-familia-2026": "2026-10-22",
+      "samsung-the-first-look-2027-2027": "2027-01-02",
       "se-regalan-dudas-2026": "2026-11-28",
       "shrek-5-2027": "2026-10-01",
       "siddhartha-2026": "2026-10-30",
@@ -9276,6 +9519,7 @@
       "the-new-simpsons-movie-2027": "2026-10-04",
       "the-only-living-pickpocket-in-new-york-2026": "2026-10-23",
       "the-revenge-of-la-llorona-2027": "2026-10-19",
+      "the-traitors-2027": "2027-01-02",
       "the-witcher-iv-2028": "2026-12-13",
       "the-wolf-among-us-2-2027": "2026-12-06",
       "tmnt-mutant-mayhem-2-2027": "2026-12-07",
@@ -9316,56 +9560,56 @@
       "zelda-ocarina-of-time-2026": "2026-09-23",
       "zz-top-2026": "2026-10-30"
     },
-    "total": 147
+    "total": 239
   },
   "frescura": {
     "movies": {
-      "ultimo": "2026-12-20",
-      "dias": 12,
+      "ultimo": "2027-01-02",
+      "dias": 0,
       "atrasada": false
     },
     "gaming": {
-      "ultimo": "2026-12-19",
-      "dias": 13,
+      "ultimo": "2027-01-01",
+      "dias": 1,
       "atrasada": false
     },
     "tech": {
-      "ultimo": "2026-12-13",
-      "dias": 19,
-      "atrasada": true
+      "ultimo": "2027-01-01",
+      "dias": 1,
+      "atrasada": false
     },
     "launches": {
       "ultimo": "2026-12-19",
-      "dias": 13,
+      "dias": 14,
       "atrasada": false
     },
     "space": {
       "ultimo": "2026-12-19",
-      "dias": 13,
+      "dias": 14,
       "atrasada": false
     },
     "culture": {
       "ultimo": "2026-12-18",
-      "dias": 14,
-      "atrasada": false
+      "dias": 15,
+      "atrasada": true
     },
     "music": {
-      "ultimo": "2026-12-20",
-      "dias": 12,
+      "ultimo": "2027-01-01",
+      "dias": 1,
       "atrasada": false
     },
     "sports": {
-      "ultimo": "2026-12-15",
-      "dias": 17,
-      "atrasada": true
+      "ultimo": "2027-01-01",
+      "dias": 1,
+      "atrasada": false
     }
   },
   "duplicates": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "total": 0,
     "items": []
   },
-  "refreshChangedAt": "2027-01-01T14:58:02.103681+00:00",
+  "refreshChangedAt": "2027-01-02T03:45:11.718931+00:00",
   "homeZones": {
     "espn:basketball:1": "America/New_York",
     "espn:basketball:10": "America/Chicago",
@@ -10062,10 +10306,10 @@
     "mlb:baseball:158": "America/Chicago"
   },
   "size": {
-    "eventsJsonBytes": 2534808,
-    "eventsJsonIndentedBytes": 4120614,
-    "events": 539,
-    "occurrences": 5188,
+    "eventsJsonBytes": 2626776,
+    "eventsJsonIndentedBytes": 4252628,
+    "events": 645,
+    "occurrences": 5179,
     "limits": {
       "warnMemoryIndented": 4000000,
       "oldWidgetsEstimate": 4900000,
@@ -10074,9 +10318,9 @@
       "warnPiece": 2000000,
       "capPiece": 3000000
     },
-    "widgetFiles": 1292,
+    "widgetFiles": 1398,
     "teamCards": 750,
-    "indexBytes": 182346,
+    "indexBytes": 200198,
     "largestPiece": {
       "name": "eventos/mlb.json",
       "bytes": 707105
@@ -10085,13 +10329,13 @@
       {
         "file": "events.json",
         "measure": "indented",
-        "bytes": 4120614,
-        "published": 2534808,
+        "bytes": 4252628,
+        "published": 2626776,
         "warn": 4000000,
         "limit": 4900000
       }
     ],
     "status": "warn"
   },
-  "publishedAt": "2027-01-01T16:21:41.342337+00:00"
+  "publishedAt": "2027-01-02T03:46:41.617815+00:00"
 }
